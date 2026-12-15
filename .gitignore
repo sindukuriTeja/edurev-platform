@@ -15,3 +15,8 @@ audit-books.json
 
 # Static deployment output
 dist-pages/
+
+# CISCE research originals are not republished
+curriculum-audit/cisce/sources/
+curriculum-audit/cisce/*-extraction.json
+curriculum-audit/cisce/catalogue.json

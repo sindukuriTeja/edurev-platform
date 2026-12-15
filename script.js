@@ -28,7 +28,7 @@ function renderClassPage(classInfo, board) {
     content.innerHTML = `<nav class="class-page-breadcrumb" aria-label="Breadcrumb"><a href="#schools">← All classes</a><span aria-hidden="true">/</span><span>${boardName}</span><span aria-hidden="true">/</span><span>${classInfo.name}</span></nav><div class="class-modal-header"><span class="class-modal-eyebrow">${boardName}${classInfo.academicYear ? " · " + classInfo.academicYear : ""} · Your learning space</span><h1 id="classPageTitle" tabindex="-1">${classInfo.name}</h1><p>${counts.subjects} subjects · ${counts.chapters} chapters · One step at a time.</p></div>
         <div class="class-page-layout"><aside class="class-page-subjects"><h2>Your subjects</h2>
         <label class="subject-search-label" for="subjectSearch">Find a subject</label><input id="subjectSearch" class="subject-search" type="search" placeholder="Search subjects" autocomplete="off">
-        ${board==='cbse'&&classInfo.class>=11?'<label class="subject-search-label" for="subjectGroup">Explore a stream</label><select id="subjectGroup" class="subject-search"><option value="all">All subjects</option><option value="science">Science</option><option value="commerce">Commerce</option><option value="humanities">Humanities</option><option value="additional">Additional electives</option><option value="skills">Skill subjects</option></select>':''}
+        ${(board==='cbse'||board==='icse')&&classInfo.class>=11?'<label class="subject-search-label" for="subjectGroup">Explore a stream</label><select id="subjectGroup" class="subject-search"><option value="all">All subjects</option><option value="science">Science</option><option value="commerce">Commerce</option><option value="humanities">Humanities</option><option value="additional">Additional electives</option><option value="skills">Skill subjects</option></select>':''}
         <p class="subject-filter-status" id="subjectFilterStatus" role="status" aria-live="polite">${counts.subjects} subjects</p>
         <div class="subjects-grid">${classInfo.subjects.map(subject => `<button type="button" class="subject-chip" data-subject-key="${subject.key}" data-groups="${(subject.groups||[]).join(" ")}"><span class="s-icon" aria-hidden="true">${subject.icon}</span><span class="s-name">${subject.name}</span></button>`).join('')}</div></aside>
         <div id="subjectSyllabusArea"><div class="explorer-modal-empty"><h4>Every subject starts a new adventure.</h4><p>Choose a subject above to discover its chapters, lesson notes, practice questions, quizzes, and activities.</p></div></div></div>`;
@@ -44,6 +44,15 @@ function renderClassPage(classInfo, board) {
     };
     document.getElementById('subjectSearch').addEventListener('input',filterSubjects);
     document.getElementById('subjectGroup')?.addEventListener('change',filterSubjects);
+}
+
+
+function curriculumSummary(subject) {
+    if(!subject.academicYear)return '';
+    const cisce=subject.board==='icse';
+    const label=cisce?`${subject.boardLabel} · ${subject.examYear?'Examination '+subject.examYear:'Framework curriculum'} · Class ${subject.grade}`:`CBSE ${subject.academicYear} · Class ${subject.grade}`;
+    const description=cisce?'Syllabus themes, skills and prescribed reading selections. Practice and lesson notes are original supplementary material.':subject.coverage==='units'?'Curriculum learning units and course requirements. These are not published textbook chapters.':'NCERT reference book contents. Topics follow published contents; chapters without a section list open as a whole lesson.';
+    return `<aside class="curriculum-note"><strong>${label}</strong><p>${description}</p><p>${subject.coverageNote?TopicWorkspace.inline(subject.coverageNote):'School choices and assessment requirements follow the official syllabus.'}</p><div class="curriculum-links"><a href="${subject.syllabusUrl}" target="_blank" rel="noopener noreferrer">Official syllabus ↗</a>${(subject.codes||[]).map(code=>`<a href="https://ncert.nic.in/textbook/pdf/${code}ps.pdf" target="_blank" rel="noopener noreferrer">${code} · Book contents ↗</a>`).join('')}${(subject.sourceDocuments||[]).map(doc=>`<a href="${doc.url}" target="_blank" rel="noopener noreferrer">${TopicWorkspace.inline(doc.title)} ↗</a>`).join('')}${cisce&&subject.examYear?`<a href="https://cisce.org/regulations-and-syllabus-${subject.grade<=10?'icse':'isc'}-2027/" target="_blank" rel="noopener noreferrer">Appearing in 2027? Use your examination syllabus ↗</a>`:''}</div></aside>`;
 }
 
 // ===== Show Subject Syllabus =====
@@ -66,7 +75,7 @@ function showSubjectSyllabus(key) {
         const topicsHTML = topics.map((t, ti) => `
             <button type="button" class="topic-item" aria-expanded="false" data-key="${key}" data-ch="${ch.no}" data-ti="${ti}">
                 <span class="topic-dot">•</span>
-                <span class="topic-name">${t}</span>
+                <span class="topic-name">${TopicWorkspace.inline(t)}</span>
                 <span class="topic-toggle" aria-hidden="true">+</span>
             </button>
         `).join('');
@@ -75,7 +84,7 @@ function showSubjectSyllabus(key) {
             <div class="chapter-block">
                 <button type="button" class="chapter-header" aria-expanded="false" aria-controls="chapter-${key}-${ch.no}" data-ch="${ch.no}">
                     <span class="ch-no">${ch.bookChapterNo||ch.no}</span>
-                    <strong>${ch.title}${ch.bookTitle ? `<span class="chapter-book">${TopicWorkspace.inline(ch.bookTitle)}${ch.bookSection ? " · " + ch.bookSection : ""} · ${ch.bookCode ? "Chapter" : "Unit"} ${ch.bookChapterNo}</span>` : ""}</strong>
+                    <strong>${TopicWorkspace.inline(ch.title)}${ch.bookTitle ? `<span class="chapter-book">${TopicWorkspace.inline(ch.bookTitle)}${ch.bookSection ? " · " + ch.bookSection : ""} · ${ch.bookCode ? "Chapter" : "Unit"} ${ch.bookChapterNo}</span>` : ""}</strong>
                     <span class="ch-toggle" aria-hidden="true">▼</span>
                 </button>
                 <div class="chapter-content" id="chapter-${key}-${ch.no}" hidden>
@@ -100,7 +109,7 @@ function showSubjectSyllabus(key) {
 
     area.innerHTML = `
         <div class="syllabus-preview" style="border:2px solid var(--primary);">
-            ${subject.academicYear ? `<aside class="curriculum-note"><strong>CBSE ${subject.academicYear} · Class ${subject.grade}</strong><p>${subject.coverage==='units'?'Curriculum learning units and course requirements. These are not published textbook chapters.':'NCERT reference book contents. Topics follow published contents; chapters without a section list open as a whole lesson.'} Practice is supplementary.</p><p>${subject.coverageNote?TopicWorkspace.inline(subject.coverageNote):'Language choices, stream combinations, electives, practical work and assessed portions follow your school and the official syllabus.'}</p><div class="curriculum-links"><a href="${subject.syllabusUrl}" target="_blank" rel="noopener noreferrer">Official syllabus ↗</a>${subject.codes.map(code=>`<a href="https://ncert.nic.in/textbook/pdf/${code}ps.pdf" target="_blank" rel="noopener noreferrer">${code} · Book contents ↗</a>`).join("")}</div></aside>` : ""}
+            ${curriculumSummary(subject)}
             <h4 style="font-size:1.1rem;margin-bottom:12px;">📖 ${subject.title} ${subject.coverage==='units'?(subject.unitLabel||'Learning Units'):'Syllabus'}${subject.textbook ? ' (' + subject.textbook + ')' : ''}</h4>
             <p style="font-size:0.85rem;color:var(--text-light);margin-bottom:16px;">${subject.coverage==='units'?'Choose a learning unit':'Click a chapter to expand'}, then click a topic to view its 8 learning resources.</p>
             ${(subject.syllabusAreas||[]).map(section=>`<details class="curriculum-note"><summary>${TopicWorkspace.inline(section.title)}</summary><ul>${section.topics.map(t=>`<li>${TopicWorkspace.inline(t)}</li>`).join("")}</ul><a href="${subject.syllabusUrl}" target="_blank" rel="noopener noreferrer">Read the official requirements ↗</a></details>`).join("")}

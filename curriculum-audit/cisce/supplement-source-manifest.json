@@ -1,0 +1,56 @@
+[
+  {
+    "name": "icse-books-2028",
+    "url": "https://cisce.org/wp-content/uploads/2026/04/33.-Appendix-I-List-of-Prescribed-Textbooks.pdf",
+    "status": "downloaded",
+    "bytes": 3447428
+  },
+  {
+    "name": "icse-books-2027",
+    "url": "https://cisce.org/wp-content/uploads/2026/04/34.-Appendix-I-List-of-Prescribed-Books.pdf",
+    "status": "downloaded",
+    "bytes": 2306576
+  },
+  {
+    "name": "isc-books-2028",
+    "url": "https://cisce.org/wp-content/uploads/2026/04/40.-Appendix-I-List-of-Prescribed-Textbooks.pdf",
+    "status": "downloaded",
+    "bytes": 5103390
+  },
+  {
+    "name": "isc-books-2027",
+    "url": "https://cisce.org/wp-content/uploads/2026/04/40.-ISC-Appendix-I-List-of-Prescribed-Textbooks.pdf",
+    "status": "downloaded",
+    "bytes": 2980956
+  },
+  {
+    "name": "icse-languages-2028",
+    "url": "https://cisce.org/wp-content/uploads/2026/04/3.-Second-Languages-1.pdf",
+    "status": "downloaded",
+    "bytes": 4079784
+  },
+  {
+    "name": "icse-languages-2027",
+    "url": "https://cisce.org/wp-content/uploads/2026/04/3.-Second-Languages.pdf",
+    "status": "downloaded",
+    "bytes": 4347947
+  },
+  {
+    "name": "isc-languages-2028",
+    "url": "https://cisce.org/wp-content/uploads/2026/04/4.-Indian-Languages.pdf",
+    "status": "downloaded",
+    "bytes": 4868337
+  },
+  {
+    "name": "isc-languages-2027",
+    "url": "https://cisce.org/wp-content/uploads/2026/04/4.-ISC-Indian-Languages.pdf",
+    "status": "downloaded",
+    "bytes": 3516515
+  },
+  {
+    "name": "language-bifurcation",
+    "url": "https://cisce.org/wp-content/uploads/2026/08/Circular-for-Bifurcation-of-Indian-Languages.pdf",
+    "status": "downloaded",
+    "bytes": 1124468
+  }
+]

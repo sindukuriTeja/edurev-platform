@@ -3,7 +3,7 @@
     'use strict';
     const boards={
         cbse:{name:'CBSE',title:'A strong foundation, every step of the way.',description:'2026–27 · Explore the available core courses, with current NCERT book contents and links to the official CBSE syllabus.'},
-        icse:{name:'ICSE & ISC',title:'Go deeper into every subject.',description:'Find your class and explore its chapters, learning resources, and activities.'},
+        icse:{name:'ICSE & ISC',title:'Go deeper into every subject.',description:'CISCE framework for Classes 1–8 and latest published 2028 examination courses for ICSE and ISC. Explore Hindi, Sanskrit, stream subjects and electives.'},
         state:{name:'State Boards',title:'Make your everyday learning count.',description:'Browse the subjects and chapters currently available in your class.'},
         olympiad:{name:'Olympiads',title:'Big ideas for curious problem solvers.',description:'Discover the Olympiad subjects available for your class and start exploring.'},
         ib:{name:'IB World School',title:'Explore, connect, and think independently.',description:'Discover the PYP, MYP, and DP subjects available at each class level.'}

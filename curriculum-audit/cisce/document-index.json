@@ -1,0 +1,956 @@
+[
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Art",
+    "mirrorPage": "https://docs.aglasem.com/view/3f911ec0-f4b6-11e9-83c9-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Assistant Beauty Therapist",
+    "mirrorPage": "https://docs.aglasem.com/view/addea879-4fdd-4cdf-b654-e33e2e526d6e"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Assistant Hair Stylist",
+    "mirrorPage": "https://docs.aglasem.com/view/4abe974d-85b6-4ed7-868d-8c0b9a51298a"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Auto Service Technician",
+    "mirrorPage": "https://docs.aglasem.com/view/a1b78a17-8481-4506-89ca-8a286040f735"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Basic Data Entry Operator",
+    "mirrorPage": "https://docs.aglasem.com/view/e65d15be-fe7b-445e-96d1-8b41df677497"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Biology",
+    "mirrorPage": "https://docs.aglasem.com/view/3f961362-f4b6-11e9-8408-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Cashier",
+    "mirrorPage": "https://docs.aglasem.com/view/1e594c06-7f3b-431c-a7da-42261ecec01b"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Chemistry",
+    "mirrorPage": "https://docs.aglasem.com/view/b0bac290-f574-11e9-8a0f-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Classical Language",
+    "mirrorPage": "https://docs.aglasem.com/view/3f8fa900-f4b6-11e9-9534-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Commercial Applications",
+    "mirrorPage": "https://docs.aglasem.com/view/0ab307e0-f574-11e9-87a7-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Commercial Studies",
+    "mirrorPage": "https://docs.aglasem.com/view/3f9777ac-f4b6-11e9-a504-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Computer Applications",
+    "mirrorPage": "https://docs.aglasem.com/view/3f9757ae-f4b6-11e9-9240-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Cookery",
+    "mirrorPage": "https://docs.aglasem.com/view/3fb109ec-f4b6-11e9-a685-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Dietetic Aide",
+    "mirrorPage": "https://docs.aglasem.com/view/a1c1645c-9939-4637-a137-d1ef4a4d5500"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Early Years Physical Activity Facilitator",
+    "mirrorPage": "https://docs.aglasem.com/view/050e8c41-5ec8-4ab4-8624-2d1006ef0611"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Economic Applications",
+    "mirrorPage": "https://docs.aglasem.com/view/3faca8d4-f4b6-11e9-968c-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Economics",
+    "mirrorPage": "https://docs.aglasem.com/view/3fb4962a-f4b6-11e9-997d-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "English",
+    "mirrorPage": "https://docs.aglasem.com/view/3fb624f4-f4b6-11e9-a8ee-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Environmental Applications",
+    "mirrorPage": "https://docs.aglasem.com/view/3fb8a1ca-f4b6-11e9-9ccd-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Environmental Science",
+    "mirrorPage": "https://docs.aglasem.com/view/3fc7991e-f4b6-11e9-ac2c-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Fashion Designing",
+    "mirrorPage": "https://docs.aglasem.com/view/3fc55cee-f4b6-11e9-a9e3-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Geography",
+    "mirrorPage": "https://docs.aglasem.com/view/d7e1302a-f574-11e9-9447-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Geography (Thailand)",
+    "mirrorPage": "https://docs.aglasem.com/view/aa4caf94-d4db-4adb-96b5-d6730499c7d4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Health and Physical Education",
+    "mirrorPage": "https://docs.aglasem.com/view/39475b9e-e77b-42ed-a331-3ff46254899d"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Health and Physical Education (Circular with Annexures)",
+    "mirrorPage": "https://docs.aglasem.com/view/00fe89ce-7405-4681-b319-0b98b27902e5"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "History and Civics",
+    "mirrorPage": "https://docs.aglasem.com/view/3fe112f4-f4b6-11e9-950a-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "History and Civics (Thailand)",
+    "mirrorPage": "https://docs.aglasem.com/view/39b319f7-b12f-4089-ac13-c38b86a9c2d7"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Home Science",
+    "mirrorPage": "https://docs.aglasem.com/view/3fefd6d6-f4b6-11e9-ac13-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Hospitality Management",
+    "mirrorPage": "https://docs.aglasem.com/view/af7f97c8-e6d8-11eb-a61a-0a5e36bc6706"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Mass Media and Communication",
+    "mirrorPage": "https://docs.aglasem.com/view/afa2141a-e6d8-11eb-a30e-0a5e36bc6706"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Mathematics",
+    "mirrorPage": "https://docs.aglasem.com/view/3fff2c44-f4b6-11e9-9784-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Modern Foreign Languages Group I",
+    "mirrorPage": "https://docs.aglasem.com/view/49abe20e-014c-11ee-a7cf-0a5e36bc6706"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Modern Foreign Languages Group II",
+    "mirrorPage": "https://docs.aglasem.com/view/4a05cf94-014c-11ee-bf6f-0a5e36bc6706"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Performing Arts",
+    "mirrorPage": "https://docs.aglasem.com/view/401b4550-f4b6-11e9-8479-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Physical Education",
+    "mirrorPage": "https://docs.aglasem.com/view/401e829c-f4b6-11e9-9439-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Physics",
+    "mirrorPage": "https://docs.aglasem.com/view/b0ba297a-f574-11e9-951a-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Robotics and Artificial Intelligence",
+    "mirrorPage": "https://docs.aglasem.com/view/72262b49-d196-43ad-b2cb-e272c7cab6fd"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Second Languages",
+    "mirrorPage": "https://docs.aglasem.com/view/be217c4c-b77e-4e62-8e3a-f4cce43a70fe"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "SUPW and Community Service",
+    "mirrorPage": "https://docs.aglasem.com/view/403b9af8-f4b6-11e9-9b18-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Technical Drawing Applications",
+    "mirrorPage": "https://docs.aglasem.com/view/404265ae-f4b6-11e9-83e2-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2028,
+    "subject": "Yoga",
+    "mirrorPage": "https://docs.aglasem.com/view/404aed82-f4b6-11e9-a533-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Art",
+    "mirrorPage": "https://docs.aglasem.com/view/2e1ae4fc-f4b4-11e9-963c-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Assistant Beauty Therapist",
+    "mirrorPage": "https://docs.aglasem.com/view/de67fa2b-5e8c-44c5-8ccd-2fa66e5895b0"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Assistant Hair Stylist",
+    "mirrorPage": "https://docs.aglasem.com/view/be2c4713-de12-4373-82b9-001119a9b225"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Auto Service Technician",
+    "mirrorPage": "https://docs.aglasem.com/view/28e699cb-06d7-4e5f-889b-3ac0fa95d579"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Basic Data Entry Operator",
+    "mirrorPage": "https://docs.aglasem.com/view/b587945e-f8ee-4257-aa2b-b096052d1e97"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Biology",
+    "mirrorPage": "https://docs.aglasem.com/view/2e2d5f92-f4b4-11e9-be4f-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Cashier",
+    "mirrorPage": "https://docs.aglasem.com/view/5108e06e-ddac-4ae0-a381-be227de984ad"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Chemistry",
+    "mirrorPage": "https://docs.aglasem.com/view/2e2cc6b8-f4b4-11e9-8453-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Classical Language",
+    "mirrorPage": "https://docs.aglasem.com/view/2e28417e-f4b4-11e9-a598-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Commercial Applications",
+    "mirrorPage": "https://docs.aglasem.com/view/2e2ca534-f4b4-11e9-9a67-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Commercial Studies",
+    "mirrorPage": "https://docs.aglasem.com/view/2e455b10-f4b4-11e9-85cd-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Computer Applications",
+    "mirrorPage": "https://docs.aglasem.com/view/2e4fccee-f4b4-11e9-8018-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Cookery",
+    "mirrorPage": "https://docs.aglasem.com/view/2e4aa00c-f4b4-11e9-a1ba-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Dietetic Aide",
+    "mirrorPage": "https://docs.aglasem.com/view/ba67266d-7c6b-4ef9-8483-535a05c49cf9"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Early Years Physical Activity Facilitator",
+    "mirrorPage": "https://docs.aglasem.com/view/3d00452a-816e-4e77-9775-d07afea9731b"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Economic Applications",
+    "mirrorPage": "https://docs.aglasem.com/view/2e4b5498-f4b4-11e9-87aa-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Economics",
+    "mirrorPage": "https://docs.aglasem.com/view/2e5803d2-f4b4-11e9-84e8-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "English",
+    "mirrorPage": "https://docs.aglasem.com/view/2e620de6-f4b4-11e9-85c4-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Environmental Applications",
+    "mirrorPage": "https://docs.aglasem.com/view/fbb2a6aa-f574-11e9-9720-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Environmental Science",
+    "mirrorPage": "https://docs.aglasem.com/view/2e6b1e4a-f4b4-11e9-a435-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Fashion Designing",
+    "mirrorPage": "https://docs.aglasem.com/view/fba8d0ee-f574-11e9-84a9-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "French",
+    "mirrorPage": "https://docs.aglasem.com/view/2e6ba8f6-f4b4-11e9-8250-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Geography",
+    "mirrorPage": "https://docs.aglasem.com/view/2e70f93c-f4b4-11e9-be2b-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Geography (Thailand)",
+    "mirrorPage": "https://docs.aglasem.com/view/ca8ef59a-eb71-41b7-a6ab-54954d2d8b2d"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "History and Civics",
+    "mirrorPage": "https://docs.aglasem.com/view/2e760d82-f4b4-11e9-b985-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "History and Civics (Thailand)",
+    "mirrorPage": "https://docs.aglasem.com/view/a13342d5-98cb-41ef-8b41-89152fa21ce7"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Home Science",
+    "mirrorPage": "https://docs.aglasem.com/view/2e811c5e-f4b4-11e9-82ad-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Hospitality Management",
+    "mirrorPage": "https://docs.aglasem.com/view/3fead488-f4b6-11e9-b67e-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Mass Media and Communication",
+    "mirrorPage": "https://docs.aglasem.com/view/3ff36a80-f4b6-11e9-8a80-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Mathematics",
+    "mirrorPage": "https://docs.aglasem.com/view/2e8fec98-f4b4-11e9-aad1-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Modern Foreign Languages Group I",
+    "mirrorPage": "https://docs.aglasem.com/view/400e15a6-f4b6-11e9-a7a2-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Modern Foreign Languages Group II",
+    "mirrorPage": "https://docs.aglasem.com/view/40053a80-f4b6-11e9-83a2-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Modern Foreign Languages Group III",
+    "mirrorPage": "https://docs.aglasem.com/view/40014880-f4b6-11e9-9b8f-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Performing Arts",
+    "mirrorPage": "https://docs.aglasem.com/view/2e956aba-f4b4-11e9-8d7c-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Physical Education",
+    "mirrorPage": "https://docs.aglasem.com/view/2ea810b6-f4b4-11e9-beaf-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Physics",
+    "mirrorPage": "https://docs.aglasem.com/view/2eadb854-f4b4-11e9-acaa-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Robotics and Artificial Intelligence",
+    "mirrorPage": "https://docs.aglasem.com/view/a4153dba-50eb-4f29-bfdb-805dca99ae82"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Second Languages",
+    "mirrorPage": "https://docs.aglasem.com/view/889e6390-516f-4be3-8a29-b7ae4ec4c0d1"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "SUPW and Community Service",
+    "mirrorPage": "https://docs.aglasem.com/view/2ec628e4-f4b4-11e9-b668-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Technical Drawing Applications",
+    "mirrorPage": "https://docs.aglasem.com/view/2ecc3004-f4b4-11e9-963b-02f21f5619c4"
+  },
+  {
+    "level": "icse",
+    "examYear": 2027,
+    "subject": "Yoga",
+    "mirrorPage": "https://docs.aglasem.com/view/2ed5c31c-f4b4-11e9-9607-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Accountancy",
+    "mirrorPage": "https://docs.aglasem.com/view/5a084fe4-f4c0-11e9-9dcc-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Applied Mathematics",
+    "mirrorPage": "https://docs.aglasem.com/view/af9a979d-3747-491c-9586-e503b92dd05b"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Art",
+    "mirrorPage": "https://docs.aglasem.com/view/59e89906-f4c0-11e9-9a37-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Artificial Intelligence",
+    "mirrorPage": "https://docs.aglasem.com/view/9060bbea-7c8e-448f-a3ef-0fea10f6aa4c"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Biology",
+    "mirrorPage": "https://docs.aglasem.com/view/59fe2320-f4c0-11e9-b2a6-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Biotechnology",
+    "mirrorPage": "https://docs.aglasem.com/view/59f8937e-f4c0-11e9-ac04-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Business Studies",
+    "mirrorPage": "https://docs.aglasem.com/view/5a047de2-f4c0-11e9-81bc-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Chemistry",
+    "mirrorPage": "https://docs.aglasem.com/view/5a13a84e-f4c0-11e9-aa54-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Classical Languages",
+    "mirrorPage": "https://docs.aglasem.com/view/51412958-e6db-11eb-8460-0a5e36bc6706"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Computer Science",
+    "mirrorPage": "https://docs.aglasem.com/view/5a2b101a-f4c0-11e9-b61a-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Economics",
+    "mirrorPage": "https://docs.aglasem.com/view/5a2a67a0-f4c0-11e9-bae6-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Elective English",
+    "mirrorPage": "https://docs.aglasem.com/view/5a235122-f4c0-11e9-bad0-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Electricity and Electronics",
+    "mirrorPage": "https://docs.aglasem.com/view/51c1ebe2-e6db-11eb-8410-0a5e36bc6706"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Engineering Science",
+    "mirrorPage": "https://docs.aglasem.com/view/5a3c445c-f4c0-11e9-bf3f-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "English",
+    "mirrorPage": "https://docs.aglasem.com/view/5a487768-f4c0-11e9-b37a-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Entrepreneurship",
+    "mirrorPage": "https://docs.aglasem.com/view/0b70c094-194b-45ee-9b18-c872b460624a"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Environmental Science",
+    "mirrorPage": "https://docs.aglasem.com/view/5a4b8be2-f4c0-11e9-a21f-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Fashion Designing",
+    "mirrorPage": "https://docs.aglasem.com/view/5a520558-f4c0-11e9-b0c9-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Geography",
+    "mirrorPage": "https://docs.aglasem.com/view/5a56b742-f4c0-11e9-a5db-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Geometrical and Building Drawing",
+    "mirrorPage": "https://docs.aglasem.com/view/5a55213e-f4c0-11e9-a6a6-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Geometrical and Mechanical Drawing",
+    "mirrorPage": "https://docs.aglasem.com/view/5a61128c-f4c0-11e9-b3fc-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Health and Physical Education",
+    "mirrorPage": "https://docs.aglasem.com/view/772dc9de-c66b-4c18-b16a-789d8e22b343"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "History",
+    "mirrorPage": "https://docs.aglasem.com/view/5a703136-f4c0-11e9-8fe1-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Home Science",
+    "mirrorPage": "https://docs.aglasem.com/view/5a72e58e-f4c0-11e9-a936-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Hospitality Management",
+    "mirrorPage": "https://docs.aglasem.com/view/531779c6-e6db-11eb-a1f6-0a5e36bc6706"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Indian Languages",
+    "mirrorPage": "https://docs.aglasem.com/view/19059dcc-e6d5-11eb-9765-0a5e36bc6706"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Legal Studies",
+    "mirrorPage": "https://docs.aglasem.com/view/532ef254-e6db-11eb-ba0d-0a5e36bc6706"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Mass Media and Communication",
+    "mirrorPage": "https://docs.aglasem.com/view/5a88683c-f4c0-11e9-a60f-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Mathematics",
+    "mirrorPage": "https://docs.aglasem.com/view/5a933230-f4c0-11e9-b688-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Modern English",
+    "mirrorPage": "https://docs.aglasem.com/view/bf7e990b-b14c-4529-a292-93e8544e215c"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Modern Foreign Languages",
+    "mirrorPage": "https://docs.aglasem.com/view/5a8ed92e-f4c0-11e9-8d4c-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Music",
+    "mirrorPage": "https://docs.aglasem.com/view/5a95d396-f4c0-11e9-8b8e-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Physical Education",
+    "mirrorPage": "https://docs.aglasem.com/view/5aa7b4c6-f4c0-11e9-babe-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Physics",
+    "mirrorPage": "https://docs.aglasem.com/view/5aae763a-f4c0-11e9-8fd6-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Political Science",
+    "mirrorPage": "https://docs.aglasem.com/view/5ab1c2fe-f4c0-11e9-a10c-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Psychology",
+    "mirrorPage": "https://docs.aglasem.com/view/5ab7ba06-f4c0-11e9-8c08-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Robotics",
+    "mirrorPage": "https://docs.aglasem.com/view/fceb4b59-5075-4190-94e6-abe483c56ba1"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "Sociology",
+    "mirrorPage": "https://docs.aglasem.com/view/5abc9f08-f4c0-11e9-9070-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2028,
+    "subject": "SUPW",
+    "mirrorPage": "https://docs.aglasem.com/view/5aca440a-f4c0-11e9-80cb-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Accountancy",
+    "mirrorPage": "https://docs.aglasem.com/view/b93b37dc-f4bc-11e9-ab60-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Applied Mathematics",
+    "mirrorPage": "https://docs.aglasem.com/view/d033f873-a666-4009-8e9b-57079b0f7dfc"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Art",
+    "mirrorPage": "https://docs.aglasem.com/view/b92ef954-f4bc-11e9-8271-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Artificial Intelligence",
+    "mirrorPage": "https://docs.aglasem.com/view/697a0957-cd7a-4128-8458-e235bd5d5ec6"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Biology",
+    "mirrorPage": "https://docs.aglasem.com/view/b93a178a-f4bc-11e9-95bd-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Biotechnology",
+    "mirrorPage": "https://docs.aglasem.com/view/b936c0e4-f4bc-11e9-a15a-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Business Studies",
+    "mirrorPage": "https://docs.aglasem.com/view/b9563fd2-f4bc-11e9-8dac-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Chemistry",
+    "mirrorPage": "https://docs.aglasem.com/view/b95f5176-f4bc-11e9-b3c2-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Classical Languages",
+    "mirrorPage": "https://docs.aglasem.com/view/b9565990-f4bc-11e9-9b38-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Commerce",
+    "mirrorPage": "https://docs.aglasem.com/view/b96c808a-f4bc-11e9-9e05-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Computer Science",
+    "mirrorPage": "https://docs.aglasem.com/view/b96d2e72-f4bc-11e9-852d-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Economics",
+    "mirrorPage": "https://docs.aglasem.com/view/b97a3824-f4bc-11e9-8a4d-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Elective English",
+    "mirrorPage": "https://docs.aglasem.com/view/b970cf46-f4bc-11e9-90cf-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Electricity and Electronics",
+    "mirrorPage": "https://docs.aglasem.com/view/5a2f0e5e-f4c0-11e9-9599-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Engineering Science",
+    "mirrorPage": "https://docs.aglasem.com/view/b983db90-f4bc-11e9-8763-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "English",
+    "mirrorPage": "https://docs.aglasem.com/view/b988e946-f4bc-11e9-b436-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Environmental Science",
+    "mirrorPage": "https://docs.aglasem.com/view/b9a44826-f4bc-11e9-84d6-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Fashion Designing",
+    "mirrorPage": "https://docs.aglasem.com/view/b9b77cf2-f4bc-11e9-87a1-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Geography",
+    "mirrorPage": "https://docs.aglasem.com/view/b9a2503e-f4bc-11e9-922f-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Geometrical and Building Drawing",
+    "mirrorPage": "https://docs.aglasem.com/view/b9a1b160-f4bc-11e9-916c-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Geometrical and Mechanical Drawing",
+    "mirrorPage": "https://docs.aglasem.com/view/b9a2d3ec-f4bc-11e9-9329-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "History",
+    "mirrorPage": "https://docs.aglasem.com/view/b9ccf550-f4bc-11e9-95b6-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Home Science",
+    "mirrorPage": "https://docs.aglasem.com/view/b9cec9de-f4bc-11e9-9a88-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Hospitality Management",
+    "mirrorPage": "https://docs.aglasem.com/view/5a6d89d6-f4c0-11e9-805a-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Indian Languages",
+    "mirrorPage": "https://docs.aglasem.com/view/5a70959a-f4c0-11e9-baf8-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Legal Studies",
+    "mirrorPage": "https://docs.aglasem.com/view/5a7f8410-f4c0-11e9-8360-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Mass Media and Communication",
+    "mirrorPage": "https://docs.aglasem.com/view/b9cda3f6-f4bc-11e9-a4bb-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Mathematics",
+    "mirrorPage": "https://docs.aglasem.com/view/b9db7648-f4bc-11e9-a659-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Modern English",
+    "mirrorPage": "https://docs.aglasem.com/view/3196cb26-87d9-4230-836e-34c0414335ad"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Modern Foreign Languages",
+    "mirrorPage": "https://docs.aglasem.com/view/b9df2fd6-f4bc-11e9-9aea-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Music",
+    "mirrorPage": "https://docs.aglasem.com/view/b9f2983c-f4bc-11e9-b11e-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Physical Education",
+    "mirrorPage": "https://docs.aglasem.com/view/b9f6d1b8-f4bc-11e9-b511-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Physics",
+    "mirrorPage": "https://docs.aglasem.com/view/b9fe0424-f4bc-11e9-922b-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Political Science",
+    "mirrorPage": "https://docs.aglasem.com/view/ba036bc6-f4bc-11e9-8be7-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Psychology",
+    "mirrorPage": "https://docs.aglasem.com/view/ba01a8ea-f4bc-11e9-9eef-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Robotics",
+    "mirrorPage": "https://docs.aglasem.com/view/d61a8d5b-7a15-40a1-b276-980b8831cc30"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "Sociology",
+    "mirrorPage": "https://docs.aglasem.com/view/ba1f2b9a-f4bc-11e9-b4c4-02f21f5619c4"
+  },
+  {
+    "level": "isc",
+    "examYear": 2027,
+    "subject": "SUPW",
+    "mirrorPage": "https://docs.aglasem.com/view/ba1fd64e-f4bc-11e9-9846-02f21f5619c4"
+  }
+]

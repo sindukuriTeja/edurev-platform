@@ -1435,3 +1435,14 @@ img { max-width: 100%; }
     font-size: 0.8rem;
     font-weight: 600;
 }
+
+/* Keep the navigation controls inside narrow phone viewports. */
+@media(max-width:600px){
+ .nav-container{gap:8px;padding-left:16px;padding-right:16px}
+ .nav-container .logo{gap:6px;font-size:1.15rem;white-space:nowrap;flex-shrink:0}
+ .nav-actions{gap:6px;margin-left:auto}
+ .nav-actions .btn-login,.nav-actions .btn-signup{padding:9px 11px;font-size:.78rem;white-space:nowrap}
+ .mobile-menu-btn{flex-shrink:0;min-width:36px;min-height:44px}
+ .topbar-tagline{display:none}.topbar-inner{justify-content:center}.topbar-links{gap:18px}
+}
+@media(max-width:350px){.nav-container .logo{font-size:1rem}.nav-actions .btn-login,.nav-actions .btn-signup{padding:8px}.nav-container{gap:5px;padding-left:10px;padding-right:10px}}

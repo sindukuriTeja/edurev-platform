@@ -10,7 +10,8 @@
             const board=decodeURIComponent(parts[1]||'');
             const grade=(classData[board]||[]).find(c=>c.class===Number(parts[2]));
             if(!grade)return null;
-            const requested=decodeURIComponent(parts[3]||'');
+            const rawRequested=decodeURIComponent(parts[3]||'');
+            const requested=board==='icse'&&window.CisceCurriculum?CisceCurriculum.resolveAlias(rawRequested):rawRequested;
             const subject=grade.subjects.find(s=>s.key===requested)||grade.subjects.find(s=>s.slug===requested)||grade.subjects.find(s=>requested===s.slug+grade.class)||grade.subjects[0];
             return {board,grade,subject:subject&&subject.key};
         }catch{return null;}
