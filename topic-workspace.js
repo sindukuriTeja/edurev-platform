@@ -22,7 +22,7 @@
     function render({key,chapter,ti,topic,board,resources,skillsHTML=''}){
         const subject=fullSyllabus[key];
         const grade=(classData[board]||[]).find(c=>c.subjects.some(s=>s.key===key));
-        const boardName={cbse:'CBSE',icse:'ICSE / ISC',state:'State Board',ib:'IB',olympiad:'Olympiad'}[board]||board;
+        const boardName={igcse:'Cambridge IGCSE',cbse:'CBSE',icse:'ICSE / ISC',state:'State Board',ib:'IB',olympiad:'Olympiad'}[board]||board;
         const id=`topic-${key}-${chapter.no}-${ti}`;
         const illustration=ActivityVisuals.guide({t:topic,c:chapter.title},SubjectActivities.category(key,subject.title)).html;
         return `<div class="topic-workspace" data-workspace-id="${esc(id)}">

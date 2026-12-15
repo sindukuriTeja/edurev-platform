@@ -37,3 +37,9 @@
     .class-page .topics-list { padding: 6px; }
     .class-page .chapter-body { padding: 0 6px 6px; }
 }
+
+/* Keep the larger Cambridge subject catalogue easy to browse beside the lesson. */
+.class-page #classModalContent[data-board="igcse"] .subjects-grid { max-height: 48vh; overflow-y: auto; overscroll-behavior: contain; padding: 4px; scrollbar-width: thin; }
+@media(max-width:850px) {
+    .class-page #classModalContent[data-board="igcse"] .subjects-grid { max-height: 240px; }
+}

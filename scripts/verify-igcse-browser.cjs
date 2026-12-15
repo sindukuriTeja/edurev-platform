@@ -1,0 +1,25 @@
+const fs=require('fs'),path=require('path'),assert=require('assert/strict');
+const root=process.env.EDULEARN_ROOT||path.resolve(__dirname,'..');
+const {chromium}=require(process.env.PLAYWRIGHT_RUNTIME||'C:/Users/HP/aivorah/wt-e2e-run/node_modules/playwright-core');
+const base=process.env.EDULEARN_URL||'http://127.0.0.1:8091/';
+(async()=>{const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE||'C:/Users/HP/AppData/Local/ms-playwright/chromium-1255/chrome-win64/chrome.exe'});try{
+ const page=await browser.newPage({viewport:{width:1440,height:1050}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base);await page.locator('#curriculum-igcse').click();assert.equal(await page.locator('#igcseClasses .class-card').count(),2);await page.locator('#igcseClasses .class-card').first().click();
+ await page.locator('.chapter-header').first().waitFor();assert.match(page.url(),/#learn\/igcse\/9/);assert.equal(await page.locator('.subject-chip').count(),69);
+ await page.selectOption('#subjectGroup','science');assert.ok(await page.locator('[data-subject-key="igcse_0625_9"]').isVisible());assert.ok(!(await page.locator('[data-subject-key="igcse_0549_9"]').isVisible()));
+ await page.fill('#subjectSearch','Physics');await page.locator('[data-subject-key="igcse_0625_9"]').click();assert.match(await page.locator('.curriculum-note').innerText(),/0625.*2026–2028/);
+ await page.locator('.chapter-header').first().click();await page.locator('.topic-item:visible').first().click();assert.equal(await page.locator('.topic-resource-tab').count(),8);
+ await page.locator('.topic-resource-tab').nth(2).click();assert.match(await page.locator('.res-sol:visible').innerText(),/20 m/);
+ await page.locator('.topic-resource-tab').nth(4).click();assert.ok(await page.locator('.res-wsol:visible').count());
+ await page.locator('.topic-resource-tab').nth(5).click();const answer=await page.locator('.quiz-q').first().getAttribute('data-ans');await page.locator('.quiz-q').first().locator(`[data-oi="${answer}"]`).click();assert.ok(await page.locator('.quiz-opt.correct').count());
+ await page.locator('.topic-resource-tab').nth(7).click();await page.getByRole('button',{name:'Start activity',exact:true}).click();
+ const correct=await page.evaluate(()=>{const key='igcse_0625_9',ch=fullSyllabus[key].chapters[0];return SubjectActivities.build({key,chapter:ch,topic:ch.topics[0]}).lesson.p[0].answer});
+ await page.selectOption('#practiceAnswer',correct);await page.locator('#practiceForm button[type=submit]').click();assert.equal(await page.locator('#practiceAnswered').innerText(),'1');assert.equal(await page.locator('#practiceScore').innerText(),'100');
+ await page.locator('.topic-resource-tab').first().click();await page.locator('.textbook-reader-open').click();assert.ok(await page.locator('#textbookReader').isVisible());assert.match(await page.locator('#textbookLesson').innerText(),/Cambridge IGCSE/);assert.match(await page.locator('#textbookReaderMessage').innerText(),/original textbook PDF is not available/);await page.locator('#pdfViewerClose').click();
+ await page.goto(base+'#learn/igcse/10/igcse_0499_10');await page.locator('.curriculum-note').waitFor();assert.match(await page.locator('.curriculum-note').innerText(),/final assessment June 2027/);
+ await page.goto(base+'#learn/igcse/10/igcse_0580_10');await page.locator('.chapter-header').first().waitFor();assert.equal(await page.locator('.chapter-header').count(),9);await page.locator('.chapter-header').first().click();assert.match(await page.locator('.topics-list').first().innerText(),/E1.18/);
+ const dir=path.join(root,'curriculum-audit/igcse/sources');fs.mkdirSync(dir,{recursive:true});await page.screenshot({path:path.join(dir,'desktop.png')});
+ await page.setViewportSize({width:390,height:844});await page.goto(base+'#learn/igcse/9/igcse_0549_9');await page.locator('.chapter-header').first().waitFor();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Mobile course page fits');await page.screenshot({path:path.join(dir,'mobile.png')});
+ await page.goto(base);await page.locator('#curriculum-igcse').click();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Mobile explorer fits');assert.equal(await page.locator('#igcseClasses .class-card').count(),2);
+ assert.deepEqual(errors,[]);console.log(JSON.stringify({result:'PASS',base,checks:'Actual Chromium: IGCSE explorer, full-page routes, subject search/area filters, official exam years, eight tabs, worked answers, quiz feedback, scored activity, reader truthfulness, Sanskrit withdrawal, Core/Extended maths and mobile layout'}));
+}finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1});

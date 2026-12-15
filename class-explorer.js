@@ -4,6 +4,7 @@
     const boards={
         cbse:{name:'CBSE',title:'A strong foundation, every step of the way.',description:'2026–27 · Explore the available core courses, with current NCERT book contents and links to the official CBSE syllabus.'},
         icse:{name:'ICSE & ISC',title:'Go deeper into every subject.',description:'CISCE framework for Classes 1–8 and latest published 2028 examination courses for ICSE and ISC. Explore Hindi, Sanskrit, stream subjects and electives.'},
+        igcse:{name:'Cambridge IGCSE',title:'Explore your world. Shape your next step.',description:'Two-year secondary courses for Classes 9–10. Browse official syllabus units, subject codes and examination years. Both classes share the complete course: your school chooses the teaching order. A*–G subject options; Cambridge Primary, Lower Secondary and AS & A Levels are separate programmes.'},
         state:{name:'State Boards',title:'Make your everyday learning count.',description:'Browse the subjects and chapters currently available in your class.'},
         olympiad:{name:'Olympiads',title:'Big ideas for curious problem solvers.',description:'Discover the Olympiad subjects available for your class and start exploring.'},
         ib:{name:'IB World School',title:'Explore, connect, and think independently.',description:'Discover the PYP, MYP, and DP subjects available at each class level.'}
@@ -30,7 +31,7 @@
             <span class="explorer-card-top"><span class="explorer-grade" aria-hidden="true">${String(info.class).padStart(2,'0')}</span><span class="explorer-level">${stages[level]}</span></span>
             <span class="class-name explorer-class-name">${escape(info.name)}</span><span class="class-num explorer-sr-only">${info.class}</span>
             <span class="explorer-subjects">${info.subjects.slice(0,3).map(s=>`<span>${escape(s.name)}</span>`).join('')}${counts.subjects>3?`<span class="explorer-more">+${counts.subjects-3}</span>`:''}</span>
-            <span class="explorer-card-footer"><span>${counts.subjects} subjects <span aria-hidden="true">·</span> ${counts.chapters} chapters</span><span class="explorer-card-arrow" aria-hidden="true">↗</span></span>
+            <span class="explorer-card-footer"><span>${counts.subjects} subjects <span aria-hidden="true">·</span> ${counts.chapters} ${boardKey==='igcse'?'units':'chapters'}</span><span class="explorer-card-arrow" aria-hidden="true">↗</span></span>
         </button>`;
     }
     function render() {

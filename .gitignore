@@ -25,3 +25,8 @@ curriculum-audit/cisce/catalogue.json
 textbooks/cisce-import/
 
 __pycache__/
+
+# Cambridge source documents are linked, not republished
+curriculum-audit/igcse/sources/
+curriculum-audit/igcse/headings.json
+curriculum-audit/igcse/catalogue.json
