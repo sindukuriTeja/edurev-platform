@@ -7,10 +7,11 @@
     let current=null, previousFocus=null, fontSize=18;
     const sessionPdfs=new Map(), downloadedPdfs=new Map();
     let pdfRequest=0, pdfAbort=null;
+    function isStaticHost() { return window.EDULEARN_PDF_API===false || /\.github\.io$/i.test(window.location.hostname||''); }
     function getSubject(key) {return typeof fullSyllabus!=='undefined'?fullSyllabus[key]:null;}
     function bookFile(key,chapter) {
         const subject=getSubject(key);
-        if(subject?.academicYear==='2026–27' && /^https?:$/.test(window.location.protocol))return {file:'api/ncert-pdf?file='+chapter.bookCode+String(chapter.pdfIndex).padStart(2,'0')+'.pdf',remote:true,edition:chapter.bookTitle+' · '+subject.academicYear};
+        if(subject?.academicYear==='2026–27' && !isStaticHost() && /^https?:$/.test(window.location.protocol))return {file:'api/ncert-pdf?file='+chapter.bookCode+String(chapter.pdfIndex).padStart(2,'0')+'.pdf',remote:true,edition:chapter.bookTitle+' · '+subject.academicYear};
         const entry=(window.TEXTBOOK_LIBRARY||{})[key];
         const file=entry&&entry.chapters&&entry.chapters[chapter.no];
         if(!file||file.title.trim().toLowerCase()!==chapter.title.trim().toLowerCase())return null;
@@ -45,7 +46,7 @@
         el('textbookLesson').hidden=false;
         el('textbookNotesTab').setAttribute('aria-pressed','true');
         el('textbookPdfTab').setAttribute('aria-pressed','false');
-        el('textbookReaderMessage').textContent='Reading the website’s supplementary lesson notes. Use Original PDF to read an available chapter inside the website.';
+        el('textbookReaderMessage').textContent=isStaticHost()?'Read the lesson notes here. Use the official chapter link, or choose a downloaded PDF to read inside this website.':'Reading the website’s supplementary lesson notes. Use Original PDF to read an available chapter inside the website.';
     }
     async function showOriginal() {
         if(!current)return;
@@ -150,7 +151,8 @@
         const source=resource.source||{};
         if(!source.subjectKey||!getSubject(source.subjectKey))return '<p class="textbook-source-note">No lesson is available for this selection.</p>';
         const subject=getSubject(source.subjectKey),chapter=subject.chapters.find(ch=>String(ch.no)===String(source.chNo));
-        return `<button type="button" class="pdf-download-btn textbook-reader-open" data-reader-subject="${esc(source.subjectKey)}" data-reader-chapter-no="${esc(source.chNo)}" data-reader-topic-index="${esc(source.ti)}">📖 ${chapter&&bookFile(source.subjectKey,chapter)?'Read textbook PDF':'Read lesson notes'} in website</button>`;
+        const originalLink=isStaticHost()&&chapter?.pdfSource?`<a class="pdf-download-btn" href="${esc(chapter.pdfSource)}" target="_blank" rel="noopener noreferrer">Open official chapter PDF ↗</a>`:'';
+        return `<button type="button" class="pdf-download-btn textbook-reader-open" data-reader-subject="${esc(source.subjectKey)}" data-reader-chapter-no="${esc(source.chNo)}" data-reader-topic-index="${esc(source.ti)}">📖 ${chapter&&bookFile(source.subjectKey,chapter)?'Read textbook PDF':'Read lesson notes'} in website</button>${originalLink}`;
     }
     function init() {
         document.addEventListener('click',event=>{

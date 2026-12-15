@@ -1,0 +1,22 @@
+/* Export only public website assets, leaving research files and server code out. */
+const fs=require('fs'),path=require('path'),vm=require('vm');
+const root=path.resolve(__dirname,'..'),out=path.join(root,'dist-pages');
+if(fs.existsSync(out))throw Error('dist-pages already exists. Export into a clean directory to avoid including stale files.');
+fs.mkdirSync(out);
+const files=new Set(['index.html']);
+function add(relative){
+    const name=relative.split(/[?#]/)[0];if(!name||/^(?:https?:|data:|about:|mailto:)/.test(name))return;
+    const full=path.resolve(root,name);if(!full.startsWith(root+path.sep)||!fs.statSync(full).isFile())throw Error('Invalid public asset: '+name);files.add(name);
+}
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+for(const m of html.matchAll(/<(?:script|img|iframe)\b[^>]*\bsrc="([^"]+)"/g))add(m[1]);
+for(const m of html.matchAll(/<link\b[^>]*\bhref="([^"]+)"/g))add(m[1]);
+for(const file of files)if(file.endsWith('.css'))for(const m of fs.readFileSync(path.join(root,file),'utf8').matchAll(/url\(\s*['"]?([^)'"\s]+)['"]?\s*\)/g))if(!/^(?:https?:|data:)/.test(m[1]))add(path.join(path.dirname(file),m[1]));
+const c={window:{}};vm.createContext(c);vm.runInContext(fs.readFileSync(path.join(root,'textbook-library.js'),'utf8'),c);
+for(const book of Object.values(c.window.TEXTBOOK_LIBRARY))for(const chapter of Object.values(book.chapters))add(chapter.file);
+let bytes=0;
+for(const file of files){const target=path.join(out,file);fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(path.join(root,file),target);bytes+=fs.statSync(target).size;}
+fs.writeFileSync(path.join(out,'.nojekyll'),'');
+fs.writeFileSync(path.join(out,'README.md'),'# EduLearn website\n\nPublic static deployment assets. The full source project is maintained separately.\n');
+if(/(?:src|href)="\/(?!\/)/.test(html))throw Error('Root-relative links would break the GitHub Pages project path.');
+console.log(JSON.stringify({output:out,files:files.size+2,megabytes:Math.round(bytes/1024/1024*100)/100}));

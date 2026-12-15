@@ -91,3 +91,12 @@ This project is for educational purposes.
 Run `node --use-system-ca preview-server.cjs` from this directory, then open http://127.0.0.1:8091/. The local server enables original NCERT chapters in the website’s reader; the first request downloads the chapter. Requires Node.js and curl.exe on Windows.
 
 See [curriculum-audit/REPORT.md](curriculum-audit/REPORT.md) for coverage, official sources, checks and content limitations. This is an available core-course catalogue; supplementary practice is not a complete NCERT answer key.
+
+
+## GitHub Pages
+
+The source repository remains private. Static website assets are deployed separately at https://sindukuriteja.github.io/edurev-platform-site/ from the public sindukuriTeja/edurev-platform-site repository.
+
+Run `node scripts/build-pages.cjs` with no existing dist-pages directory to export the public assets. Research downloads, audit metadata, server code and source history are excluded. Publish the generated files to the deployment repository main branch; GitHub Pages builds from its root.
+
+GitHub Pages does not run the local Node PDF proxy. On the live site, students can read notes, open original chapters using official links, or import a downloaded PDF into the in-site reader. Classes, topic resources, quizzes and activities run in the browser.

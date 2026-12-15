@@ -12,3 +12,6 @@ official-textbook-index.html
 official-cbse-2027.html
 curriculum-source-index.html
 audit-books.json
+
+# Static deployment output
+dist-pages/

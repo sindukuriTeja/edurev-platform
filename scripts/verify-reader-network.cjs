@@ -13,5 +13,10 @@ const pdf=()=>({ok:true,blob:async()=>new Blob(['%PDF-1.7\nreader test stub\n%%E
     c.TextbookReader.move(1);assert.match(pending[0].url,/aejm102.pdf$/);pending.shift().resolve({ok:false,status:502});await tick();assert.match(node('textbookReaderMessage').textContent,/temporarily unavailable/);assert.equal(node('textbookOriginalFrame').src,'about:blank');assert.equal(node('textbookLesson').hidden,false);
     node('textbookPdfTab').events.click();pending.shift().resolve({ok:true,blob:async()=>new Blob(['<html>not a PDF</html>'])});await tick();assert.match(node('textbookReaderMessage').textContent,/did not return a PDF/);assert.equal(node('textbookOriginalFrame').src,'about:blank');
     node('textbookPdfTab').events.click();const request=pending.shift();c.TextbookReader.close();assert.equal(request.options.signal.aborted,true);request.resolve(pdf());await tick();assert.equal(node('textbookOriginalFrame').src,'about:blank');assert.equal(node('pdfViewerModal').classList.contains('reader-mode'),false);
+    c.location.hostname='sindukuriteja.github.io';
+    assert.equal(c.TextbookReader.bookFile('cbse_math_1',vm.runInContext('fullSyllabus.cbse_math_1.chapters[0]',c)),null);
+    assert.ok(c.TextbookReader.resourceButton({source:{subjectKey:'cbse_math_1',chNo:1,ti:0}}).includes('href="https://ncert.nic.in/textbook/pdf/aejm101.pdf"'));
+    c.TextbookReader.open('cbse_math_1',1);assert.equal(pending.length,0);assert.equal(node('textbookPdfTab').hidden,true);assert.match(node('textbookReaderMessage').textContent,/official chapter link/);c.TextbookReader.close();
+    console.log('PASS: static GitHub Pages fallback does not request a nonexistent backend; official chapter links and in-site notes remain available.');
     console.log('PASS: original-PDF loading, successful display, server failure, rejection of HTML masquerading as PDF, retry, cancellation, and stale response cleanup.');
 })().catch(error=>{console.error(error);process.exitCode=1});
