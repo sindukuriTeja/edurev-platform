@@ -4,5 +4,11 @@
   "audience": "public",
   "storage": "PDFS",
   "chapterFiles": 843,
-  "permissionConfirmedByOwner": "2026-12-15"
+  "permissionConfirmedByOwner": "2026-12-15",
+  "version": 7,
+  "sourceCommit": "ef27c2ddd63cab9fa037aa20f7a79b69511eb011",
+  "environmentRevision": 2,
+  "uploadsEnabled": false,
+  "validatedChapterFiles": 843,
+  "validatedBytes": 3598540145
 }

@@ -91,7 +91,7 @@
         el('textbookPdfTab').hidden=!hasPdf;
         el('textbookFolderControls').hidden=hasPdf;
         el('textbookReferenceNotice').hidden=!current.referenceNote;
-        el('textbookReferenceNotice').textContent=current.referenceNote?'Current NCERT reference textbook for '+current.referenceNote+'. Its chapter list follows the current NCERT edition.':'';
+        el('textbookReferenceNotice').textContent=current.referenceNote?'Reading a current NCERT reference book. Original selection: '+current.referenceNote+'. Its chapter list follows the current NCERT edition.':'';
         el('textbookReaderPosition').textContent=`Chapter ${current.ci+1} of ${subject.chapters.length} · Topic ${current.ti+1} of ${chapter.topics.length}`;
         el('textbookPrevious').disabled=current.ci===0&&current.ti===0;
         el('textbookNext').disabled=current.ci===subject.chapters.length-1&&current.ti===chapter.topics.length-1;

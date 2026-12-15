@@ -1,34 +1,33 @@
 // The owner confirmed permission to publicly serve these NCERT originals.
 const FILES = []; // CATALOGUE_HERE
-const allowed=new Set(FILES),downloads=new Map();
+const allowed=new Set(FILES);
 const SITE_ORIGIN='https://sindukuriteja.github.io',MAX_BYTES=80*1024*1024;
-let recoverySlots=0;const recoveryQueue=[];
 async function recover(bucket,name){
-    if(recoverySlots>=2)await new Promise(resolve=>recoveryQueue.push(resolve));else recoverySlots++;
     let upload;
     try{
-        const probe=await fetch('https://ncert.nic.in/textbook/pdf/'+name,{headers:{Range:'bytes=0-0',Accept:'application/pdf','Accept-Encoding':'identity'},redirect:'manual',signal:AbortSignal.timeout(60000)});
+        const probe=await fetch('https://ncert.nic.in/textbook/pdf/'+name+'?edulearn_part=size',{headers:{Range:'bytes=0-0',Accept:'application/pdf','Accept-Encoding':'identity','Cache-Control':'no-cache'},redirect:'manual',signal:AbortSignal.timeout(60000)});
         const total=Number(probe.headers.get('content-range')?.match(/\/(\d+)$/)?.[1]);probe.body?.cancel().catch(()=>{});
         if(probe.status!==206||!total||total>MAX_BYTES)throw Error('The textbook source does not support download recovery');
         upload=await bucket.createMultipartUpload(name,{httpMetadata:{contentType:'application/pdf'},customMetadata:{source:'NCERT',academicYear:'2026-27'}});
         const parts=[];let offset=0;
         while(offset<total){
-            const length=Math.min(5*1024*1024,total-offset),buffer=new Uint8Array(length);let got=0,attempt=0;
-            while(got<length&&attempt++<12){
+            const length=Math.min(5*1024*1024,total-offset),buffer=new Uint8Array(length);let got=0,attempt=0,lastFailure='',idleFailures=0;
+            while(got<length&&attempt++<64&&idleFailures<4){
+                const before=got;
                 let reader;
                 try{
-                    const start=offset+got,end=offset+length-1;
-                    const r=await fetch('https://ncert.nic.in/textbook/pdf/'+name,{headers:{Range:`bytes=${start}-${end}`,Accept:'application/pdf','Accept-Encoding':'identity'},redirect:'manual',signal:AbortSignal.timeout(60000)});
-                    if(r.status!==206||!r.headers.get('content-range')?.startsWith(`bytes ${start}-`)){r.body?.cancel().catch(()=>{});throw Error('Invalid recovery range');}
-                    reader=r.body.getReader();while(got<length){const item=await reader.read();if(item.done)break;const n=Math.min(item.value.length,length-got);buffer.set(item.value.subarray(0,n),got);got+=n;}
-                }catch{}finally{reader?.cancel().catch(()=>{});}
+                    const start=offset+got,end=Math.min(offset+length-1,start+1024*1024-1);
+                    const r=await fetch('https://ncert.nic.in/textbook/pdf/'+name+`?edulearn_part=${start}-${end}`,{headers:{Range:`bytes=${start}-${end}`,Accept:'application/pdf','Accept-Encoding':'identity','Cache-Control':'no-cache'},redirect:'manual',signal:AbortSignal.timeout(30000)});
+                    if(r.status!==206||!r.headers.get('content-range')?.startsWith(`bytes ${start}-`)){r.body?.cancel().catch(()=>{});throw Error('Invalid recovery range: '+r.status+' '+r.headers.get('content-range'));}
+                    let received=0;reader=r.body.getReader();while(got<length&&received<end-start+1){const item=await reader.read();if(item.done)break;const n=Math.min(item.value.length,length-got,end-start+1-received);buffer.set(item.value.subarray(0,n),got);got+=n;received+=n;}
+                }catch(e){lastFailure=e.message;}finally{reader?.cancel().catch(()=>{});}
+                idleFailures=got===before?idleFailures+1:0;
             }
-            if(got!==length)throw Error('Textbook recovery was interrupted');
+            if(got!==length)throw Error('Textbook recovery was interrupted: '+lastFailure);
             parts.push(await upload.uploadPart(parts.length+1,buffer));offset+=length;
         }
         await upload.complete(parts);return await validate(bucket,name);
     }catch(e){if(upload)await upload.abort().catch(()=>{});throw e;}
-    finally{const next=recoveryQueue.shift();if(next)next();else recoverySlots--;}
 }
 function headers(extra={}){return {'Access-Control-Allow-Origin':SITE_ORIGIN,'Access-Control-Allow-Methods':'GET, HEAD, OPTIONS','Access-Control-Allow-Headers':'Range','Access-Control-Expose-Headers':'Content-Length, Content-Range, Accept-Ranges, ETag, X-PDF-Cache','Vary':'Origin','X-Content-Type-Options':'nosniff',...extra};}
 function error(message,status){return new Response(JSON.stringify({error:message}),{status,headers:headers({'Content-Type':'application/json','Cache-Control':'no-store'})});}
@@ -39,7 +38,6 @@ async function validate(bucket,name){
     return info;
 }
 async function fill(bucket,name){
-    if(downloads.has(name))return downloads.get(name);
     const work=(async()=>{
         let lastError;
         for(let attempt=0;attempt<1;attempt++){
@@ -53,8 +51,7 @@ async function fill(bucket,name){
         }
         if(bucket.createMultipartUpload)return await recover(bucket,name);
         throw lastError||Error('The original textbook could not be downloaded');
-    })();downloads.set(name,work);
-    try{return await work;}finally{downloads.delete(name);}
+    })();return await work;
 }
 function rangeFor(value,size){
     if(!value)return null;const m=/^bytes=(\d*)-(\d*)$/.exec(value);if(!m||(!m[1]&&!m[2]))return false;
@@ -66,6 +63,14 @@ export default {
     async fetch(request,env){
         const url=new URL(request.url),origin=request.headers.get('Origin');
         if(origin&&origin!==SITE_ORIGIN&&origin!==url.origin)return error('This PDF service is connected to the EduLearn website.',403);
+        if(url.pathname==='/api/admin/ncert-pdf'){
+            if(!env.PDF_UPLOAD_KEY||request.headers.get('Authorization')!=='Bearer '+env.PDF_UPLOAD_KEY)return error('Not authorized',401);
+            if(request.method!=='PUT')return error('Method not supported',405);
+            const name=url.searchParams.get('file'),size=Number(request.headers.get('Content-Length'));
+            if(!allowed.has(name)||size<100||size>MAX_BYTES||request.headers.get('Content-Type')!=='application/pdf')return error('Invalid textbook upload',400);
+            if(!env.PDFS)return error('Textbook storage is not ready',503);
+            try{await env.PDFS.put(name,request.body,{httpMetadata:{contentType:'application/pdf'},customMetadata:{source:'NCERT',academicYear:'2026-27'}});const info=await validate(env.PDFS,name);return Response.json({file:name,bytes:info.size,status:'ready'},{headers:headers({'Cache-Control':'no-store'})});}catch{await env.PDFS.delete(name);return error('The textbook upload was incomplete',422);}
+        }
         if(!['GET','HEAD','OPTIONS'].includes(request.method))return error('Method not supported',405);
         if(request.method==='OPTIONS')return new Response(null,{status:204,headers:headers({'Access-Control-Max-Age':'86400'})});
         if(url.pathname==='/api/health')return Response.json({service:'edulearn-textbooks',status:'ok',academicYear:'2026-27',chapterFiles:FILES.length,storage:env.PDFS?'ready':'unavailable'},{headers:headers({'Cache-Control':'no-store'})});
