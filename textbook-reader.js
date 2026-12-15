@@ -13,6 +13,7 @@
         const subject=getSubject(key),entry=(window.TEXTBOOK_LIBRARY||{})[key];
         const file=entry&&entry.chapters&&entry.chapters[chapter.no];
         if(file&&file.title.trim().toLowerCase()===chapter.title.trim().toLowerCase())return file;
+        const hosted=window.TextbookService?.resolve(key,chapter);if(hosted)return hosted;
         if(subject?.academicYear==='2026–27'&&!isStaticHost()&&/^https?:$/.test(window.location.protocol))return {file:'api/ncert-pdf?file='+chapter.bookCode+String(chapter.pdfIndex).padStart(2,'0')+'.pdf',remote:true,edition:chapter.bookTitle+' · '+subject.academicYear};
         return null;
     }
@@ -65,6 +66,7 @@
                     if(!response.ok)throw Error('The official chapter is temporarily unavailable. Select Original PDF to retry.');
                     const blob=await response.blob();
                     if(await blob.slice(0,5).text()!=='%PDF-')throw Error('The source did not return a PDF. Select Original PDF to retry.');
+                    if(!(await blob.slice(-2048).text()).includes('%%EOF'))throw Error('The PDF download was incomplete. Select Original PDF to retry.');
                     if(request!==pdfRequest||!current)return;
                     downloadedPdfs.set(pdfUrl,URL.createObjectURL(blob));
                 }
@@ -87,6 +89,9 @@
         el('textbookLesson').style.fontSize=fontSize+'px';
         const hasPdf=!!bookFile(current.key,chapter)||sessionPdfs.has(`${current.key}:${chapter.no}`);
         el('textbookPdfTab').hidden=!hasPdf;
+        el('textbookFolderControls').hidden=hasPdf;
+        el('textbookReferenceNotice').hidden=!current.referenceNote;
+        el('textbookReferenceNotice').textContent=current.referenceNote?'Current NCERT reference textbook for '+current.referenceNote+'. Its chapter list follows the current NCERT edition.':'';
         el('textbookReaderPosition').textContent=`Chapter ${current.ci+1} of ${subject.chapters.length} · Topic ${current.ti+1} of ${chapter.topics.length}`;
         el('textbookPrevious').disabled=current.ci===0&&current.ti===0;
         el('textbookNext').disabled=current.ci===subject.chapters.length-1&&current.ti===chapter.topics.length-1;
@@ -95,13 +100,13 @@
         if(preferOriginal&&hasPdf)showOriginal();
         el('textbookReadingPane').scrollTop=0;
     }
-    function open(key,chNo,ti=0) {
+    function open(key,chNo,ti=0,referenceNote='') {
         const subject=getSubject(key);
         if(!subject||!subject.chapters.length)return;
         if(el('pdfViewerModal').classList.contains('active')&&!current)PdfViewer.close();
         previousFocus=document.activeElement;
         const ci=subject.chapters.findIndex(ch=>String(ch.no)===String(chNo));
-        current={key,ci:ci<0?0:ci,ti:Number(ti)||0};
+        current={key,ci:ci<0?0:ci,ti:Number(ti)||0,referenceNote};
         el('pdfViewerFrame').src='about:blank';
         el('pdfViewerFrame').hidden=true;
         el('pdfViewerSourceCard').hidden=true;
@@ -178,12 +183,16 @@
         const source=resource.source||{};
         if(!source.subjectKey||!getSubject(source.subjectKey))return '<p class="textbook-source-note">No lesson is available for this selection.</p>';
         const subject=getSubject(source.subjectKey),chapter=subject.chapters.find(ch=>String(ch.no)===String(source.chNo));
-        return `<button type="button" class="pdf-download-btn textbook-reader-open" data-reader-subject="${esc(source.subjectKey)}" data-reader-chapter-no="${esc(source.chNo)}" data-reader-topic-index="${esc(source.ti)}">📖 ${chapter&&(bookFile(source.subjectKey,chapter)||sessionPdfs.has(`${source.subjectKey}:${chapter.no}`))?'Read textbook PDF':'Open textbook reader'} in website</button>`;
+        const available=chapter&&(bookFile(source.subjectKey,chapter)||sessionPdfs.has(`${source.subjectKey}:${chapter.no}`));
+        const ref=available?null:window.TextbookService?.referenceCourse(source.subjectKey);
+        const key=ref?ref.key:source.subjectKey,chNo=ref?ref.chapter:source.chNo,ti=ref?0:source.ti;
+        const label=ref?`Read NCERT ${ref.subject} reference (Class ${ref.grade})`:available?'Read textbook PDF':'Open textbook reader';
+        return `<button type="button" class="pdf-download-btn textbook-reader-open" data-reader-subject="${esc(key)}" data-reader-chapter-no="${esc(chNo)}" data-reader-topic-index="${esc(ti)}" data-reader-reference-note="${esc(ref?subject.title+' — '+chapter.title:'')}">📖 ${label} in website</button>`;
     }
     function init() {
         document.addEventListener('click',event=>{
             const openButton=event.target.closest('.textbook-reader-open');
-            if(openButton){open(openButton.dataset.readerSubject,openButton.dataset.readerChapterNo,openButton.dataset.readerTopicIndex);return;}
+            if(openButton){open(openButton.dataset.readerSubject,openButton.dataset.readerChapterNo,openButton.dataset.readerTopicIndex,openButton.dataset.readerReferenceNote||'');return;}
             const topicButton=event.target.closest('[data-reader-chapter][data-reader-topic]');
             if(topicButton&&current){const preferOriginal=!el('textbookOriginal').hidden;current.ci=Number(topicButton.dataset.readerChapter);current.ti=Number(topicButton.dataset.readerTopic);render(preferOriginal);}
         });

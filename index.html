@@ -581,7 +581,8 @@
                         <button id="textbookFontUp" type="button" aria-label="Increase text size">A+</button>
                         <label class="reader-import-label">Open your PDF in this reader<input id="textbookPdfInput" type="file" accept="application/pdf,.pdf"></label>
                     </div>
-                    <div class="textbook-folder-controls"><label class="reader-import-label">Open textbook folder<input id="textbookFolderInput" type="file" accept="application/pdf,.pdf" webkitdirectory multiple></label><p id="textbookFolderStatus" role="status" aria-live="polite">Connect your PDF folder once to read matching textbooks here. Your files are not uploaded.</p></div>
+                    <div id="textbookFolderControls" class="textbook-folder-controls"><label class="reader-import-label">Open textbook folder<input id="textbookFolderInput" type="file" accept="application/pdf,.pdf" webkitdirectory multiple></label><p id="textbookFolderStatus" role="status" aria-live="polite">Connect your PDF folder once to read matching textbooks here. Your files are not uploaded.</p></div>
+                    <div id="textbookReferenceNotice" class="textbook-reader-message" hidden></div>
                     <div id="textbookReaderMessage" class="textbook-reader-message" role="status" aria-live="polite"></div>
                     <div class="textbook-reader-layout">
                         <nav id="textbookContents" class="textbook-contents" aria-label="Chapters and topics"></nav>
@@ -616,7 +617,8 @@
     <script src="subject-activities.js?v=2"></script>
     <script src="topic-activity.js?v=3"></script>
     <script src="textbook-library.js?v=1"></script>
-    <script src="textbook-reader.js?v=4"></script>
+    <script src="textbook-service.js?v=1"></script>
+    <script src="textbook-reader.js?v=5"></script>
     <script src="pdf-viewer.js?v=2"></script>
     <script src="class-explorer.js?v=2"></script>
     <script src="topic-workspace.js?v=1"></script>

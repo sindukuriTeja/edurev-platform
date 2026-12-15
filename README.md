@@ -99,7 +99,7 @@ The source repository remains private. Static website assets are deployed separa
 
 Run `node scripts/build-pages.cjs` with no existing dist-pages directory to export the public assets. Research downloads, audit metadata, server code and source history are excluded. Publish the generated files to the deployment repository main branch; GitHub Pages builds from its root.
 
-GitHub Pages does not run the local Node PDF proxy. On the live site, students can read notes, open original chapters using official links, or import a downloaded PDF into the in-site reader. Classes, topic resources, quizzes and activities run in the browser.
+GitHub Pages now connects to the public textbook backend at https://edulearn-pdf-sindukuriteja.aivorah-7503.chatgpt.site. The reader automatically loads current NCERT chapter PDFs inside the website. Classes, topic resources, quizzes and activities run in the browser.
 
 
 ### In-site PDF reader update
@@ -107,3 +107,12 @@ GitHub Pages does not run the local Node PDF proxy. On the live site, students c
 Textbook actions now stay in the website. Attached PDF files are used before the local server. The live reader supports an individual PDF or a matching textbook folder, with no upload. The folder reader is tested against all 843 CBSE chapter filename mappings. This does not mean that all original books are publicly hosted: missing originals are clearly identified. Automatic originals for every visitor require publishable PDF files attached to the project.
 
 Refresh an existing managed dist-pages export with `node scripts/build-pages.cjs`, then commit and push that deployment repository. Its .nojekyll marker identifies the managed output directory; the build never deletes its Git history.
+
+
+## Hosted textbook backend
+
+The owner confirmed permission to publicly host the NCERT PDFs on 15 December 2026. The read-only service uses the 843 verified chapter filenames, durable R2 caching, PDF signature/end-marker checks and resumable range downloads. The live GitHub Pages reader fetches the PDF as a browser-local blob and keeps chapter navigation and the PDF view in the same page. No visitor folder selection is needed for hosted originals.
+
+All 64 current NCERT core courses are connected. Exact title matches also supply 123 reference chapters to older State-board entries; 48 older subject entries offer explicitly labelled current NCERT reference books when their exact edition is not attached. Other publishers’ catalogue pages are not treated as original PDFs. The prescribed books for non-NCERT boards still require their licensed source files.
+
+Backend source and deployment identity are in `pdf-backend/`. Runtime secrets and source credentials are not stored in Git. Verify with `node scripts/verify-hosted-reader.cjs`; source and cache validation results are in `curriculum-audit/hosted-pdf-checks.json`.
