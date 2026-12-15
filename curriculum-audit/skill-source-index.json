@@ -1,0 +1,832 @@
+{
+  "9": [
+    {
+      "name": "RETAIL",
+      "code": "401",
+      "links": [
+        {
+          "label": "IX",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/401-RETAIL-IX.pdf"
+        }
+      ]
+    },
+    {
+      "name": "INFORMATION TECHNOLOGY",
+      "code": "402",
+      "links": [
+        {
+          "label": "IX",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/402-IT-IX.pdf"
+        }
+      ]
+    },
+    {
+      "name": "INTRODUCTION TO FINANCIAL MARKETS",
+      "code": "405",
+      "links": [
+        {
+          "label": "IX",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/405-FMM-IX.pdf"
+        }
+      ]
+    },
+    {
+      "name": "INTRODUCTION TO TOURISM",
+      "code": "406",
+      "links": [
+        {
+          "label": "IX",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/406-INTRODUCTION_TOURISM-IX.pdf"
+        }
+      ]
+    },
+    {
+      "name": "BEAUTY AND WELLNESS",
+      "code": "407",
+      "links": [
+        {
+          "label": "IX",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/407-BEAUTY_AND_WELLNESS-IX.pdf"
+        }
+      ]
+    },
+    {
+      "name": "FRONT OFFICE OPERATIONS",
+      "code": "410",
+      "links": [
+        {
+          "label": "IX",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/410-FRONT_OFFICE_OPERATIONS-IX.pdf"
+        }
+      ]
+    },
+    {
+      "name": "MARKETING AND SALES",
+      "code": "412",
+      "links": [
+        {
+          "label": "IX",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/412-MARKETING_SALES_IX.pdf"
+        }
+      ]
+    },
+    {
+      "name": "ARTIFICIAL INTELLIGENCE",
+      "code": "417",
+      "links": [
+        {
+          "label": "IX",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/417-AI-IX.pdf"
+        }
+      ]
+    }
+  ],
+  "10": [
+    {
+      "name": "RETAIL",
+      "code": "401",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/401-RETAIL-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "INFORMATION TECHNOLOGY",
+      "code": "402",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/402-IT-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "SECURITY",
+      "code": "403",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/403-SECURITY-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "AUTOMOTIVE",
+      "code": "404",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/404-AUTOMOTIVE-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "INTRODUCTION TO FINANCIAL MARKETS",
+      "code": "405",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/405-FMM-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "INTRODUCTION TO TOURISM",
+      "code": "406",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/406-INTRODUCTION_TOURISM-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "BEAUTY AND WELLNESS",
+      "code": "407",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/407-BEAUTY_AND_WELLNESS-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "AGRICULTURE",
+      "code": "408",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/408-Agriculture-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "FOOD PRODUCTION",
+      "code": "409",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/409-FOOD_PRODUCTION-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "FRONT OFFICE OPERATIONS",
+      "code": "410",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/410-FRONT_OFFICE_OPERATIONS-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "BANKING AND INSURANCE",
+      "code": "411",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/411-BANKING_INSURANCE-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "MARKETING AND SALES",
+      "code": "412",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/412-MARKETING_SALES-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "HEALTHCARE",
+      "code": "413",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/413-HEALTHCARE-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "APPAREL",
+      "code": "414",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/414-APPAREL-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "MULTI-MEDIA",
+      "code": "415",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/415-MULTIMEDIA-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "MULTI SKILL FOUNDATION COURSE",
+      "code": "416",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/416-MultiSkillFoundationCourse-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "ARTIFICIAL INTELLIGENCE",
+      "code": "417",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "PHYSICAL ACTIVITY TRAINER",
+      "code": "418",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/418-Physical_Activity_Trainer-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "DATA SCIENCE",
+      "code": "419",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/419-DATA_SCIENCE-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "ELECTRONICS & HARDWARE",
+      "code": "420",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/420-ELHA-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Foundation Skills For Sciences (Pharmaceutical & Biotechnology)",
+      "code": "421",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/421-Pharma_BioTechnology-X.pdf"
+        }
+      ]
+    },
+    {
+      "name": "DesignThinking",
+      "code": "422",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/422-DesignThinking-X.pdf"
+        }
+      ]
+    }
+  ],
+  "11": [
+    {
+      "name": "RETAIL",
+      "code": "801",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/801-RETAIL_XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/801-RETAIL_XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "INFORMATION TECHOLOGY",
+      "code": "802",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/802-IT.pdf"
+        }
+      ]
+    },
+    {
+      "name": "WEB APPLICATIONS",
+      "code": "803",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/803-WebApplication_XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/803-WebApplication_XII_updated.pdf"
+        }
+      ]
+    },
+    {
+      "name": "AUTOMOTIVE",
+      "code": "804",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/804-AUTOMOTIVE_XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/804-AUTOMOTIVE.pdf"
+        }
+      ]
+    },
+    {
+      "name": "FINANCIAL MARKETS MANAGEMENT",
+      "code": "805",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/805-FMM.pdf"
+        }
+      ]
+    },
+    {
+      "name": "TOURISM",
+      "code": "806",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/806-Tourism.pdf"
+        }
+      ]
+    },
+    {
+      "name": "BEAUTY AND WELLNESS",
+      "code": "807",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/807-BEAUTY-WELLNESS_XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/807-BEAUTY-WELLNESS_XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "AGRICULTURE",
+      "code": "808",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/808-AGRICULTURE-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/808-AGRICULTURE-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "FOOD PRODUCTION",
+      "code": "809",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/809-FOOD_PRODUCTION-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/809-FOOD_PRODUCTION-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "FRONT OFFICE OPERATIONS",
+      "code": "810",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/810-FRONT_OFFICE_OPERATIONS-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/810-FRONT_OFFICE_OPERATIONS-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "BANKING",
+      "code": "811",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/811-Banking.pdf"
+        }
+      ]
+    },
+    {
+      "name": "MARKETING",
+      "code": "812",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/812-MARKETING_XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/812-MARKETING_XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "HEALTH CARE",
+      "code": "813",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/813-HealthCare_XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/813-HealthCare_XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "INSURANCE",
+      "code": "814",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/814-Insurance.pdf"
+        }
+      ]
+    },
+    {
+      "name": "HORTICULTURE",
+      "code": "816",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/816-Horticulture-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/816-HORTICULTURE-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "TYPOGRAPHY AND COMPUTER APPLICATION",
+      "code": "817",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/817-TYPOGRAPHY-COMPUTER-APPLICATIONS_XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/817-TYPOGRAPHY-COMPUTER-APPLICATIONS_XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "818-GEOSPATIAL TECHNOLOGY",
+      "code": "818",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/818-GEOSPATIAL_TECHNOLOGY_XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/818-GEOSPATIAL_TECHNOLOGY_XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "ELECTRICAL TECHNOLOGY",
+      "code": "819",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/819-ELECTRICAL_TECHNOLOGY-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/819-ELECTRICAL_TECHNOLOGY-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "ELECTRONICS TECHNOLOGY",
+      "code": "820",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/820-ELECTRONICS_TECHNOLOGY-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/820-ELECTRONICS_TECHNOLOGY-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "MULTI-MEDIA",
+      "code": "821",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/821-MULTIMEDIA-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/821-MULTIMEDIA-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "TAXATION",
+      "code": "822",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/822-TAXATION.pdf"
+        }
+      ]
+    },
+    {
+      "name": "COST ACCOUNTING",
+      "code": "823",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/823-CostAccounting.pdf"
+        }
+      ]
+    },
+    {
+      "name": "OFFICE PROCEDURES AND PRACTICES",
+      "code": "824",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/824-OFFICE_PROCEDURES-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/824-OFFICE_PROCEDURES-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "SHORTHAND ENGLISH",
+      "code": "825",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/825-SHORTHAND-ENGLISH-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/825-SHORTHAND-ENGLISH-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "SHORTHAND  HINDI",
+      "code": "826",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/826-SHORTHAND-HINDI-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/826-SHORTHAND-HINDI-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "AIR CONDITIONING AND REFRIGERATION",
+      "code": "827",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/827-AIR_CONDITIONING_REF-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/827-AIR_CONDITIONING_REF-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "MEDICAL DIAGNOSTICS",
+      "code": "828",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/828-MEDICAL_DIAGNOSTICS-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/828-MEDICAL_DIAGNOSTICS-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "TEXTILE DESIGN",
+      "code": "829",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/829-TEXTILE_DESIGN-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/829-TEXTILE_DESIGN-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "DESIGN",
+      "code": "830",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/830-DESIGN.pdf"
+        }
+      ]
+    },
+    {
+      "name": "BUSINESS ADMINISTRATION",
+      "code": "833",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/833-BUSINESS_ADMINISTRATION.pdf"
+        }
+      ]
+    },
+    {
+      "name": "FOOD NUTRITION AND DIETETICS",
+      "code": "834",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/834-FOOD_NUTRITION_DIETETICS_XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/834-FOOD_NUTRITION_DIETETICS_XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "MASS MEDIA STUDIES",
+      "code": "835",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/835-MASS_MEDIA_STUDIES.pdf"
+        }
+      ]
+    },
+    {
+      "name": "LIBRARY AND INFORMATION SCIENCE",
+      "code": "836",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/836-Library_InformationSciences-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/836-Library_InformationSciences-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "FASHION STUDIES",
+      "code": "837",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/837-FASHION_STUDIES-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/837-FASHION_STUDIES-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "YOGA",
+      "code": "841",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/841-YOGA_XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/841-YOGA_XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "EARLY CHILDHOOD CARE & EDUCATION",
+      "code": "842",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/842_EARLY_CHILDHOOD_CARE_EDUCATION.pdf"
+        }
+      ]
+    },
+    {
+      "name": "ARTIFICIAL INTELLIGENCE",
+      "code": "843",
+      "links": [
+        {
+          "label": "XI",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/843-AI-XI.pdf"
+        },
+        {
+          "label": "XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/843-AI-XII.pdf"
+        }
+      ]
+    },
+    {
+      "name": "DATA SCIENCE",
+      "code": "844",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/844-DATASCIENCE.pdf"
+        }
+      ]
+    },
+    {
+      "name": "PHYSICAL ACTIVITY TRAINER",
+      "code": "845",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/845-Physical_Activity_Trainer.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Land Transportation",
+      "code": "846",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/846-LandTransportation.pdf"
+        }
+      ]
+    },
+    {
+      "name": "ELECTRONICS & HARDWARE",
+      "code": "847",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/847-ELHA.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Design Thinking Innovation",
+      "code": "848",
+      "links": [
+        {
+          "label": "XI & XII",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum27/SrSec/848-DesignThinking_Innovation.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -116,3 +116,8 @@ The owner confirmed permission to publicly host the NCERT PDFs on 15 December 20
 All 64 current NCERT core courses are connected. Exact title matches also supply 123 reference chapters to older State-board entries; 48 older subject entries offer explicitly labelled current NCERT reference books when their exact edition is not attached. Other publishers’ catalogue pages are not treated as original PDFs. The prescribed books for non-NCERT boards still require their licensed source files.
 
 Backend source and deployment identity are in `pdf-backend/`. Runtime secrets and source credentials are not stored in Git. Verify with `node scripts/verify-hosted-reader.cjs`; source and cache validation results are in `curriculum-audit/hosted-pdf-checks.json`.
+
+
+## Complete requested CBSE subject selection
+
+The 2026–27 catalogue now includes 235 class/subject entries, including every requested subject and the 42 listed senior skill choices. Search subjects within any class and filter Classes 11–12 by stream. Published NCERT contents, curriculum learning units, skill assessment components and school enrichment are labelled separately. Not every elective has an attached original textbook. See `curriculum-audit/ADDITIONAL-SUBJECTS-REPORT.md` for coverage and source limitations. Regenerate the extension with `node curriculum-audit/scripts/build-extra-subjects.cjs`; validate with `node scripts/verify-additional-subjects.cjs` and `node scripts/verify-subject-filters.cjs`.

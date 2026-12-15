@@ -56,13 +56,14 @@
     function category(key, title) {
         const s = `${key} ${title}`.toLowerCase();
         if (/hindi/.test(s)) return 'hindi';
-        if (/account|economic|business|bizmgmt/.test(s)) return 'finance';
-        if (/computer|compapp|compsci|technology|design|\bico\d*/.test(s)) return 'computer';
-        if (/pspe|physical|health education|personal, social/.test(s)) return 'wellbeing';
+        if (/account|economic|business|bizmgmt|entrepreneur/.test(s)) return 'finance';
+        if (/computer|compapp|compsci|technology|design|informatics|artificial intelligence|_ai_|_it_|data science|web applications|\bico\d*/.test(s)) return 'computer';
+        if (/pspe|physical|home science|health education|personal, social/.test(s)) return 'wellbeing';
+        if (/political|legal studies|sociology/.test(s)) return 'social';
         if (/science|physics|chemistry|biology|\bevs\d*|environmental|world around us|\biso\d*/.test(s) && !/social science/.test(s)) return 'science';
         if (/social|histor|civic|geograph|societ|\bigko\d*/.test(s)) return 'social';
-        if (/arts|music|drama/.test(s)) return 'arts';
-        if (/english|englang|englit|language|\bieo\d*/.test(s)) return 'english';
+        if (/\bart\b|_art_|arts|music|drama/.test(s)) return 'arts';
+        if (/english|englang|englit|language|sanskrit|\bieo\d*/.test(s)) return 'english';
         if (/math|\bimo\d*/.test(s)) return 'math';
         return 'research';
     }

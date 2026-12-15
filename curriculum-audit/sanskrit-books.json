@@ -1,0 +1,100 @@
+[
+  {
+    "grade": 6,
+    "subject": "Sanskrit",
+    "title": "Deepakam",
+    "code": "fsde1",
+    "count": 16
+  },
+  {
+    "grade": 7,
+    "subject": "Sanskrit",
+    "title": "Deepakam",
+    "code": "gsde1",
+    "count": 15
+  },
+  {
+    "grade": 8,
+    "subject": "Sanskrit",
+    "title": "Deepakam",
+    "code": "hsde1",
+    "count": 16
+  },
+  {
+    "grade": 8,
+    "subject": "Sanskrit",
+    "title": "Ruchira",
+    "code": "hhsk1",
+    "count": 14
+  },
+  {
+    "grade": 9,
+    "subject": "Sanskrit",
+    "title": "Sharada",
+    "code": "ihsh1",
+    "count": 16
+  },
+  {
+    "grade": 9,
+    "subject": "Sanskrit",
+    "title": "Risikulya(R2)",
+    "code": "isanskritr21",
+    "count": 10
+  },
+  {
+    "grade": 10,
+    "subject": "Sanskrit",
+    "title": "Shemushi",
+    "code": "jhsk1",
+    "count": 10
+  },
+  {
+    "grade": 10,
+    "subject": "Sanskrit",
+    "title": "Vyakaranavithi",
+    "code": "jhva1",
+    "count": 12
+  },
+  {
+    "grade": 10,
+    "subject": "Sanskrit",
+    "title": "Abhyaswaan Bhav-II",
+    "code": "jsab1",
+    "count": 14
+  },
+  {
+    "grade": 11,
+    "subject": "Sanskrit",
+    "title": "Bhaswati",
+    "code": "khsk1",
+    "count": 11
+  },
+  {
+    "grade": 11,
+    "subject": "Sanskrit",
+    "title": "Shashwati",
+    "code": "khsk2",
+    "count": 11
+  },
+  {
+    "grade": 12,
+    "subject": "Sanskrit",
+    "title": "Bhaswati",
+    "code": "lhsk1",
+    "count": 10
+  },
+  {
+    "grade": 12,
+    "subject": "Sanskrit",
+    "title": "Shaswati",
+    "code": "lhsk2",
+    "count": 11
+  },
+  {
+    "grade": 13,
+    "subject": "Sanskrit",
+    "title": "Sanskrit Sahitya parichay",
+    "code": "klss1",
+    "count": 12
+  }
+]

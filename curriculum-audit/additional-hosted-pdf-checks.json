@@ -1,0 +1,30 @@
+[
+  {
+    "file": "cebu101.pdf",
+    "status": 200,
+    "bytes": 6405340,
+    "valid": true,
+    "cors": "https://sindukuriteja.github.io"
+  },
+  {
+    "file": "keip101.pdf",
+    "status": 200,
+    "bytes": 2081633,
+    "valid": true,
+    "cors": "https://sindukuriteja.github.io"
+  },
+  {
+    "file": "keps101.pdf",
+    "status": 200,
+    "bytes": 1774587,
+    "valid": true,
+    "cors": "https://sindukuriteja.github.io"
+  },
+  {
+    "file": "lepy101.pdf",
+    "status": 200,
+    "bytes": 2216812,
+    "valid": true,
+    "cors": "https://sindukuriteja.github.io"
+  }
+]

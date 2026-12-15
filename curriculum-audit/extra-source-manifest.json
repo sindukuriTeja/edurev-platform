@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Applied Mathematics",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Applied_Mathematics_SecP2_2026-27.pdf",
+    "file": "extra-applied-mathematics.pdf",
+    "status": "downloaded"
+  },
+  {
+    "name": "Entrepreneurship",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Enterprenuership_SecP2_2026-27.pdf",
+    "file": "extra-entrepreneurship.pdf",
+    "status": "downloaded"
+  },
+  {
+    "name": "Legal Studies",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/LegalStudies_SecP2_2026-27.pdf",
+    "file": "extra-legal-studies.pdf",
+    "status": "downloaded"
+  },
+  {
+    "name": "Physical Education",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/PhysicalEducation_SecP2_2026-27.pdf",
+    "file": "extra-physical-education.pdf",
+    "status": "downloaded"
+  },
+  {
+    "name": "Fine Arts",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Fine_Arts_SecP2_2026-27.pdf",
+    "file": "extra-fine-arts.pdf",
+    "status": "downloaded"
+  },
+  {
+    "name": "Sanskrit Core",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Sanskrit_Core_SecP2_2026-27.pdf",
+    "file": "extra-sanskrit-core.pdf",
+    "status": "downloaded"
+  },
+  {
+    "name": "Sanskrit Elective",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Sanskrit_Elective_SecP2_2026-27.pdf",
+    "file": "extra-sanskrit-elective.pdf",
+    "status": "downloaded"
+  },
+  {
+    "name": "Infomatics Practices",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Informatics_Practices_SecP2_2026-27.pdf",
+    "file": "extra-infomatics-practices.pdf",
+    "status": "downloaded"
+  },
+  {
+    "name": "Deepakam",
+    "url": "https://ncert.nic.in/textbook/pdf/fsde1ps.pdf",
+    "file": "fsde1ps.pdf",
+    "status": "terminated"
+  },
+  {
+    "name": "Deepakam",
+    "url": "https://ncert.nic.in/textbook/pdf/gsde1ps.pdf",
+    "file": "gsde1ps.pdf",
+    "status": "downloaded"
+  },
+  {
+    "name": "Deepakam",
+    "url": "https://ncert.nic.in/textbook/pdf/hsde1ps.pdf",
+    "file": "hsde1ps.pdf",
+    "status": "downloaded"
+  },
+  {
+    "name": "Sharada",
+    "url": "https://ncert.nic.in/textbook/pdf/ihsh1ps.pdf",
+    "file": "ihsh1ps.pdf",
+    "status": "terminated"
+  },
+  {
+    "name": "Shemushi",
+    "url": "https://ncert.nic.in/textbook/pdf/jhsk1ps.pdf",
+    "file": "jhsk1ps.pdf",
+    "status": "downloaded"
+  },
+  {
+    "name": "Bhaswati",
+    "url": "https://ncert.nic.in/textbook/pdf/khsk1ps.pdf",
+    "file": "khsk1ps.pdf",
+    "status": "downloaded"
+  },
+  {
+    "name": "Bhaswati",
+    "url": "https://ncert.nic.in/textbook/pdf/lhsk1ps.pdf",
+    "file": "lhsk1ps.pdf",
+    "status": "downloaded"
+  }
+]

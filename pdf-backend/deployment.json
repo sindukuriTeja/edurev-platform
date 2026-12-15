@@ -3,12 +3,13 @@
   "url": "https://edulearn-pdf-sindukuriteja.aivorah-7503.chatgpt.site",
   "audience": "public",
   "storage": "PDFS",
-  "chapterFiles": 843,
+  "chapterFiles": 1235,
   "permissionConfirmedByOwner": "2026-12-15",
-  "version": 7,
-  "sourceCommit": "ef27c2ddd63cab9fa037aa20f7a79b69511eb011",
+  "version": 8,
+  "sourceCommit": "fa51530ae9bf36356769ebd6b1f1b6ec7754968b",
   "environmentRevision": 2,
   "uploadsEnabled": false,
   "validatedChapterFiles": 843,
-  "validatedBytes": 3598540145
+  "validatedBytes": 3598540145,
+  "newVerifiedSourceFiles": 392
 }

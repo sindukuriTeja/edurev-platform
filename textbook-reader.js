@@ -14,7 +14,7 @@
         const file=entry&&entry.chapters&&entry.chapters[chapter.no];
         if(file&&file.title.trim().toLowerCase()===chapter.title.trim().toLowerCase())return file;
         const hosted=window.TextbookService?.resolve(key,chapter);if(hosted)return hosted;
-        if(subject?.academicYear==='2026–27'&&!isStaticHost()&&/^https?:$/.test(window.location.protocol))return {file:'api/ncert-pdf?file='+chapter.bookCode+String(chapter.pdfIndex).padStart(2,'0')+'.pdf',remote:true,edition:chapter.bookTitle+' · '+subject.academicYear};
+        if(subject?.academicYear==='2026–27'&&!chapter.pdfUnavailable&&chapter.bookCode&&chapter.pdfIndex&&!isStaticHost()&&/^https?:$/.test(window.location.protocol))return {file:'api/ncert-pdf?file='+chapter.bookCode+String(chapter.pdfIndex).padStart(2,'0')+'.pdf',remote:true,edition:chapter.bookTitle+' · '+subject.academicYear};
         return null;
     }
     function format(content) {
