@@ -4,7 +4,7 @@ function node(id){return nodes[id]||={style:{},hidden:false,innerHTML:'',textCon
 const c={console,URL,AbortController,location:{protocol:'https:',hostname:'sindukuriteja.github.io',href:'https://sindukuriteja.github.io/edurev-platform-site/'},document:{baseURI:'https://sindukuriteja.github.io/edurev-platform-site/',readyState:'loading',getElementById:node,querySelector(){return null},addEventListener(){},body:{style:{}}}};c.window=c;vm.createContext(c);
 const load=name=>vm.runInContext(fs.readFileSync(path.join(root,name),'utf8'),c,{filename:name});
 for(const f of ['syllabus.js','syllabus-full.js','cisce-curriculum.js','textbook-library.js','cisce-textbook-manifest.js','cisce-textbook-loader.js','textbook-reader.js'])load(f);
-assert.equal(c.CISCE_TEXTBOOK_STATUS.books,0,'No actual publisher PDFs have been supplied.');
+assert.equal(c.CISCE_TEXTBOOK_STATUS.books,4,'Two complete historical texts cover the four examination classes.');
 const courses=c.CISCE_CURRICULUM.courses,syllabus=vm.runInContext('fullSyllabus',c);
 const books=courses.map(course=>({title:'Reader integration fixture only',edition:'Test fixture - not a real textbook',grade:course.grade,examYear:course.examYear||null,pages:2,sha256:'a'.repeat(64),file:'textbooks/cisce/test-fixture.pdf',mappings:course.chapters.map(ch=>({subjectKey:course.key,chapterNo:ch.no,chapterTitle:ch.title,page:2,topicPages:{0:1}}))}));
 const data={version:1,books};const entries=c.CisceTextbooks.validate(data);assert.equal(entries.length,1385);c.CisceTextbooks.install(data);

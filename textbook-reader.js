@@ -9,10 +9,11 @@
     let pdfRequest=0, pdfAbort=null;
     function isStaticHost() { return window.EDULEARN_PDF_API===false || /\.github\.io$/i.test(window.location.hostname||''); }
     function getSubject(key) {return typeof fullSyllabus!=='undefined'?fullSyllabus[key]:null;}
-    function bookFile(key,chapter) {
+    function bookFile(key,chapter,topicIndex=0) {
         const subject=getSubject(key),entry=(window.TEXTBOOK_LIBRARY||{})[key];
         const file=entry&&entry.chapters&&entry.chapters[chapter.no];
         if(file&&file.title.trim().toLowerCase()===chapter.title.trim().toLowerCase())return file;
+        const publisher=window.PublisherPdfs?.resolve(key,chapter,topicIndex);if(publisher)return publisher;
         const hosted=window.TextbookService?.resolve(key,chapter);if(hosted)return hosted;
         if(subject?.academicYear==='2026–27'&&!chapter.pdfUnavailable&&chapter.bookCode&&chapter.pdfIndex&&!isStaticHost()&&/^https?:$/.test(window.location.protocol))return {file:'api/ncert-pdf?file='+chapter.bookCode+String(chapter.pdfIndex).padStart(2,'0')+'.pdf',remote:true,edition:chapter.bookTitle+' · '+subject.academicYear};
         return null;
@@ -46,17 +47,19 @@
         el('textbookLesson').hidden=false;
         el('textbookNotesTab').setAttribute('aria-pressed','true');
         el('textbookPdfTab').setAttribute('aria-pressed','false');
-        el('textbookReaderMessage').textContent=!sessionPdfs.has(`${current.key}:${getSubject(current.key).chapters[current.ci].no}`)&&!bookFile(current.key,getSubject(current.key).chapters[current.ci])?'The original textbook PDF is not available for this chapter yet. Open your PDF or textbook folder to read your copy here. Files selected from your device are not uploaded.':'Reading the website’s supplementary lesson notes. Use Original PDF to read an available chapter inside the website.';
+        el('textbookReaderMessage').textContent=!sessionPdfs.has(`${current.key}:${getSubject(current.key).chapters[current.ci].no}`)&&!bookFile(current.key,getSubject(current.key).chapters[current.ci],current.ti)?'The original textbook PDF is not available for this chapter yet. Open your PDF or textbook folder to read your copy here. Files selected from your device are not uploaded.':'Reading the website’s supplementary lesson notes. Use the PDF tab to read the available published pages inside the website.';
     }
     async function showOriginal() {
         if(!current)return;
         const subject=getSubject(current.key),chapter=subject.chapters[current.ci];
-        const imported=sessionPdfs.get(`${current.key}:${chapter.no}`),published=bookFile(current.key,chapter);
+        const imported=sessionPdfs.get(`${current.key}:${chapter.no}`),published=bookFile(current.key,chapter,current.ti);
         if(!imported&&!published)return;
         const frame=el('textbookOriginalFrame');
         const page=imported?1:published&&published.topicPages&&published.topicPages[current.ti]||published&&published.startPage||1;
         let pdfUrl=imported?imported.url:new URL(published.file,document.baseURI).href;
-        if(published?.remote&&published.rangeReader&&!imported){
+        if(published?.publisherHosted&&!imported){
+            // Public previews are embedded from the publisher; no server copy or CORS bypass.
+        }else if(published?.remote&&published.rangeReader&&!imported){
             const request=++pdfRequest;if(pdfAbort)pdfAbort.abort();pdfAbort=new AbortController();
             el('textbookReaderMessage').textContent='Preparing the original PDF for page-by-page viewing.';
             try{const response=await fetch(pdfUrl,{method:'HEAD',signal:pdfAbort.signal});if(!response.ok||!response.headers.get('content-type')?.includes('application/pdf'))throw Error('The original PDF could not be prepared. Select Original PDF to retry.');if(request!==pdfRequest||!current)return;}
@@ -84,7 +87,7 @@
         el('textbookLesson').hidden=true;
         el('textbookNotesTab').setAttribute('aria-pressed','false');
         el('textbookPdfTab').setAttribute('aria-pressed','true');
-        el('textbookReaderMessage').textContent=imported?`Reading your selected PDF: ${imported.name}${imported.scope==='book'?' (whole book)':''}. It stays in this browser session.`:`Original ${published.scope==='book'?'textbook':'chapter'} PDF · ${published.bookTitle?published.bookTitle+' · ':''}${published.edition}. ${published.remote?"Loaded from NCERT into this website’s reader.":"This file is bundled with the website."}`;
+        el('textbookReaderMessage').textContent=published?.publisherHosted&&!imported?`Publisher sample PDF · ${published.bookTitle} · ${published.publisher}. ${published.coverageNote} ${published.edition}.`:imported?`Reading your selected PDF: ${imported.name}${imported.scope==='book'?' (whole book)':''}. It stays in this browser session.`:`Original ${published.scope==='full-text'?'full-text':published.scope==='book'?'textbook':'chapter'} PDF · ${published.bookTitle?published.bookTitle+' · ':''}${published.edition}. ${published.remote?"Loaded from NCERT into this website’s reader.":"This file is bundled with the website."}`;
     }
     function render(preferOriginal=false) {
         const subject=getSubject(current.key),chapter=subject.chapters[current.ci];
@@ -92,8 +95,10 @@
         el('pdfViewerTitle').textContent=`${subject.title} · ${chapter.title}`;
         el('textbookLesson').innerHTML=contentFor(current.key,chapter,current.ti);
         el('textbookLesson').style.fontSize=fontSize+'px';
-        const hasPdf=!!bookFile(current.key,chapter)||sessionPdfs.has(`${current.key}:${chapter.no}`);
+        const hasPdf=!!bookFile(current.key,chapter,current.ti)||sessionPdfs.has(`${current.key}:${chapter.no}`);
         el('textbookPdfTab').hidden=!hasPdf;
+        const linked=sessionPdfs.has(`${current.key}:${chapter.no}`)?null:bookFile(current.key,chapter,current.ti);
+        el('textbookPdfTab').textContent=linked?.scope==='sample'?'Publisher sample PDF':linked?.scope==='full-text'?'Full-text PDF':'Original PDF';
         el('textbookFolderControls').hidden=hasPdf;
         el('textbookReferenceNotice').hidden=!current.referenceNote;
         el('textbookReferenceNotice').textContent=current.referenceNote?'Reading a current NCERT reference book. Original selection: '+current.referenceNote+'. Its chapter list follows the current NCERT edition.':'';
@@ -188,10 +193,10 @@
         const source=resource.source||{};
         if(!source.subjectKey||!getSubject(source.subjectKey))return '<p class="textbook-source-note">No lesson is available for this selection.</p>';
         const subject=getSubject(source.subjectKey),chapter=subject.chapters.find(ch=>String(ch.no)===String(source.chNo));
-        const available=chapter&&(bookFile(source.subjectKey,chapter)||sessionPdfs.has(`${source.subjectKey}:${chapter.no}`));
+        const available=chapter&&(bookFile(source.subjectKey,chapter,Number(source.ti)||0)||sessionPdfs.has(`${source.subjectKey}:${chapter.no}`));
         const ref=available?null:window.TextbookService?.referenceCourse(source.subjectKey);
         const key=ref?ref.key:source.subjectKey,chNo=ref?ref.chapter:source.chNo,ti=ref?0:source.ti;
-        const label=ref?`Read NCERT ${ref.subject} reference (Class ${ref.grade})`:available?'Read textbook PDF':'Open textbook reader';
+        const label=ref?`Read NCERT ${ref.subject} reference (Class ${ref.grade})`:available?.scope==='sample'?'Read publisher PDF sample':available?.scope==='full-text'?'Read full-text PDF':available?'Read textbook PDF':'Open textbook reader';
         return `<button type="button" class="pdf-download-btn textbook-reader-open" data-reader-subject="${esc(key)}" data-reader-chapter-no="${esc(chNo)}" data-reader-topic-index="${esc(ti)}" data-reader-reference-note="${esc(ref?subject.title+' — '+chapter.title:'')}">📖 ${label} in website</button>`;
     }
     function init() {

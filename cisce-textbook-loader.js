@@ -15,7 +15,7 @@
     const validPage=n=>Number.isInteger(n)&&n>=1&&n<=book.pages;
     if(!validPage(map.page))throw Error('Invalid textbook start page.');
     if(Object.entries(map.topicPages||{}).some(([ti,page])=>!/^\d+$/.test(ti)||Number(ti)>=chapter.topics.length||!validPage(page)))throw Error('Invalid textbook topic page.');
-    entries.push({key:map.subjectKey,no:map.chapterNo,value:{title:chapter.title,bookTitle:book.title,file:book.file,edition:book.edition,startPage:map.page,topicPages:map.topicPages||{},scope:'book',sha256:book.sha256,pages:book.pages,source:book.source||''}});
+    entries.push({key:map.subjectKey,no:map.chapterNo,value:{title:chapter.title,bookTitle:book.title,file:book.file,edition:book.edition,startPage:map.page,topicPages:map.topicPages||{},scope:book.kind==='full-text'?'full-text':'book',sha256:book.sha256,pages:book.pages,source:book.source||''}});
    }
   }
   return entries;

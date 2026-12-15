@@ -48,7 +48,7 @@ def compile_books(manifest,source_dir,courses):
    if any(not str(ti).isdigit() or int(ti)>=len(chapter['topics']) or not valid_page(page) for ti,page in topic_pages.items()):raise ValueError(f'Invalid topic-page mapping for {key}:{no}')
    mappings.append(dict(subjectKey=key,chapterNo=no,chapterTitle=chapter['title'],page=start,topicPages=topic_pages))
   name='textbooks/cisce/'+digest+'.pdf';copies[name]=source
-  result.append(dict(title=title,edition=edition,grade=item['grade'],examYear=item.get('examYear'),source=item.get('source',''),file=name,sha256=digest,bytes=size,pages=pages,mappings=mappings))
+  result.append(dict(title=title,edition=edition,kind=item.get('kind','book'),grade=item['grade'],examYear=item.get('examYear'),source=item.get('source',''),file=name,sha256=digest,bytes=size,pages=pages,mappings=mappings))
  if sum(p.stat().st_size for p in copies.values())>850*1024*1024:raise ValueError('This collection needs external PDF storage; it exceeds the static Pages budget.')
  return dict(version=1,books=result),copies
 def main():

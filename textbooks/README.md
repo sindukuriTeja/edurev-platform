@@ -26,7 +26,7 @@ A local proxy does not run on GitHub Pages. To make originals load automatically
 
 ## ICSE / ISC publisher textbooks
 
-The same in-site reader supports these PDFs. The published manifest is `cisce-textbook-manifest.js`; its current empty `books` array means no ICSE/ISC publisher files have been provided. It must not be populated with syllabus PDFs, generated lesson notes or unrelated NCERT books.
+The same in-site reader supports these PDFs. The published manifest is `cisce-textbook-manifest.js`; it now contains two complete historical public-domain drama scans mapped to Classes IX–XII. It must not be populated with syllabus PDFs, generated lesson notes or unrelated NCERT books.
 
 1. Obtain the actual selected school/publisher PDFs with permission to publish them.
 2. Generate a private mapping template: `python scripts/publish-cisce-textbooks.py --template textbooks/cisce-import/books.json`.
@@ -36,3 +36,7 @@ The same in-site reader supports these PDFs. The published manifest is `cisce-te
 6. Run reader/catalogue/browser checks and `node scripts/build-pages.cjs`, then deploy the resulting assets to Pages. The builder verifies the PDF signatures and hashes and includes every mapped file. Links stay on the website's own origin and respect the GitHub project path.
 
 The importer rejects wrong class/year/title mappings, duplicates, out-of-range pages, missing or damaged PDFs and password-protected documents. A single file above 90 MiB or a collection above 850 MiB needs the PDF storage service instead of this static publishing path. It does not claim that missing source files were published.
+
+## Verified online textbook pages
+
+`cisce-publisher-pdfs.js` lists genuine public student-textbook previews. `cisce-publisher-pdf-runtime.js` resolves only their explicitly verified related topics. These preview files remain on the official publisher/retailer host and are displayed inside the website reader. They are not copied into the public repository. Teacher manuals, worksheets, front-matter-only previews and unrelated classes/topics are excluded. The viewer labels partial previews separately from complete historical works. See `curriculum-audit/cisce/ONLINE-PDFS.md` and `pdf-availability.csv` for coverage.

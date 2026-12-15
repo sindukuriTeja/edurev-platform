@@ -26,7 +26,7 @@ for(const grade of classes){
   const titles=new Set();
   for(const [i,ch]of course.chapters.entries()){
    units++;assert.equal(ch.no,i+1);assert.ok(ch.title.length>2&&ch.title.length<120,ch.title);assert.ok(!titles.has(ch.title),`Duplicate ${subject.key} ${ch.title}`);titles.add(ch.title);
-   assert.ok(ch.topics.length);assert.equal(c.TextbookReader.bookFile(subject.key,ch),null,'CISCE must not open an unrelated NCERT book');assert.ok(!ch.bookCode&&!ch.pdfIndex);
+   assert.ok(ch.topics.length);const pdf=c.TextbookReader.bookFile(subject.key,ch);if(pdf)assert.doesNotMatch(pdf.file,/ncert|api\/ncert-pdf/i,'CISCE must not open an unrelated NCERT book');assert.ok(!ch.bookCode&&!ch.pdfIndex);
    for(const [ti,topic]of ch.topics.entries()){
     topics++;assert.equal(typeof topic,'string');assert.ok(topic.trim());
     const r=c.generateTopicResources(topic,ch,subject.key,ti);assert.match(r.textbook.content,/supplementary/);assert.doesNotMatch(r.textbook.content,/CBSE|NCERT|undefined/);

@@ -47,12 +47,25 @@ function renderClassPage(classInfo, board) {
 }
 
 
+
+function topicPdfBadge(key,chapter,ti){
+    if(fullSyllabus[key]?.board!=='icse'||typeof TextbookReader==='undefined')return '';
+    const file=TextbookReader.bookFile(key,chapter,ti);
+    return file?`<small class="topic-pdf-label">${file.scope==='sample'?'PDF sample':'Full-text PDF'}</small>`:'';
+}
+function textbookPdfCoverage(subject){
+    if(subject.board!=='icse'||typeof TextbookReader==='undefined')return '';
+    let linked=0,total=0;
+    for(const chapter of subject.chapters)for(const [ti,topic]of chapter.topics.entries()){total++;if(TextbookReader.bookFile(subject.key,chapter,ti))linked++;}
+    return `<p class="textbook-coverage-note">${linked?`${linked} of ${total} topics have verified PDF links. Public sample pages are labelled separately from complete texts.`:'No verified public textbook PDF has been found for this course yet.'}</p>`;
+}
+
 function curriculumSummary(subject) {
     if(!subject.academicYear)return '';
     const cisce=subject.board==='icse';
     const label=cisce?`${subject.boardLabel} · ${subject.examYear?'Examination '+subject.examYear:'Framework curriculum'} · Class ${subject.grade}`:`CBSE ${subject.academicYear} · Class ${subject.grade}`;
     const description=cisce?'Syllabus themes, skills and prescribed reading selections. Practice and lesson notes are original supplementary material.':subject.coverage==='units'?'Curriculum learning units and course requirements. These are not published textbook chapters.':'NCERT reference book contents. Topics follow published contents; chapters without a section list open as a whole lesson.';
-    return `<aside class="curriculum-note"><strong>${label}</strong><p>${description}</p><p>${subject.coverageNote?TopicWorkspace.inline(subject.coverageNote):'School choices and assessment requirements follow the official syllabus.'}</p><div class="curriculum-links"><a href="${subject.syllabusUrl}" target="_blank" rel="noopener noreferrer">Official syllabus ↗</a>${(subject.codes||[]).map(code=>`<a href="https://ncert.nic.in/textbook/pdf/${code}ps.pdf" target="_blank" rel="noopener noreferrer">${code} · Book contents ↗</a>`).join('')}${(subject.sourceDocuments||[]).map(doc=>`<a href="${doc.url}" target="_blank" rel="noopener noreferrer">${TopicWorkspace.inline(doc.title)} ↗</a>`).join('')}${cisce&&subject.examYear?`<a href="https://cisce.org/regulations-and-syllabus-${subject.grade<=10?'icse':'isc'}-2027/" target="_blank" rel="noopener noreferrer">Appearing in 2027? Use your examination syllabus ↗</a>`:''}</div></aside>`;
+    return `<aside class="curriculum-note"><strong>${label}</strong><p>${description}</p><p>${subject.coverageNote?TopicWorkspace.inline(subject.coverageNote):'School choices and assessment requirements follow the official syllabus.'}</p>${textbookPdfCoverage(subject)}<div class="curriculum-links"><a href="${subject.syllabusUrl}" target="_blank" rel="noopener noreferrer">Official syllabus ↗</a>${(subject.codes||[]).map(code=>`<a href="https://ncert.nic.in/textbook/pdf/${code}ps.pdf" target="_blank" rel="noopener noreferrer">${code} · Book contents ↗</a>`).join('')}${(subject.sourceDocuments||[]).map(doc=>`<a href="${doc.url}" target="_blank" rel="noopener noreferrer">${TopicWorkspace.inline(doc.title)} ↗</a>`).join('')}${cisce&&subject.examYear?`<a href="https://cisce.org/regulations-and-syllabus-${subject.grade<=10?'icse':'isc'}-2027/" target="_blank" rel="noopener noreferrer">Appearing in 2027? Use your examination syllabus ↗</a>`:''}</div></aside>`;
 }
 
 // ===== Show Subject Syllabus =====
@@ -75,7 +88,7 @@ function showSubjectSyllabus(key) {
         const topicsHTML = topics.map((t, ti) => `
             <button type="button" class="topic-item" aria-expanded="false" data-key="${key}" data-ch="${ch.no}" data-ti="${ti}">
                 <span class="topic-dot">•</span>
-                <span class="topic-name">${TopicWorkspace.inline(t)}</span>
+                <span class="topic-name">${TopicWorkspace.inline(t)}</span>${topicPdfBadge(key,ch,ti)}
                 <span class="topic-toggle" aria-hidden="true">+</span>
             </button>
         `).join('');
