@@ -5,11 +5,15 @@
   "storage": "PDFS",
   "chapterFiles": 1235,
   "permissionConfirmedByOwner": "2026-12-15",
-  "version": 8,
-  "sourceCommit": "fa51530ae9bf36356769ebd6b1f1b6ec7754968b",
+  "version": 12,
+  "sourceCommit": "ae9b7b53992819deeef1b2e57bd5dabd36fc99d2",
   "environmentRevision": 2,
   "uploadsEnabled": false,
   "validatedChapterFiles": 843,
   "validatedBytes": 3598540145,
-  "newVerifiedSourceFiles": 392
+  "newVerifiedSourceFiles": 392,
+  "maxOriginalBytes": 536870912,
+  "rangeReader": true,
+  "verifiedRangeOriginals": 46,
+  "validatedPeRangeOriginals": 46
 }

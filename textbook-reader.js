@@ -56,7 +56,12 @@
         const frame=el('textbookOriginalFrame');
         const page=imported?1:published&&published.topicPages&&published.topicPages[current.ti]||1;
         let pdfUrl=imported?imported.url:new URL(published.file,document.baseURI).href;
-        if(published?.remote&&!imported){
+        if(published?.remote&&published.rangeReader&&!imported){
+            const request=++pdfRequest;if(pdfAbort)pdfAbort.abort();pdfAbort=new AbortController();
+            el('textbookReaderMessage').textContent='Preparing the original PDF for page-by-page viewing.';
+            try{const response=await fetch(pdfUrl,{method:'HEAD',signal:pdfAbort.signal});if(!response.ok||!response.headers.get('content-type')?.includes('application/pdf'))throw Error('The original PDF could not be prepared. Select Original PDF to retry.');if(request!==pdfRequest||!current)return;}
+            catch(error){if(request===pdfRequest&&error.name!=='AbortError')el('textbookReaderMessage').textContent=error.message;return;}
+        }else if(published?.remote&&!imported){
             const request=++pdfRequest;
             if(pdfAbort)pdfAbort.abort();pdfAbort=new AbortController();
             el('textbookReaderMessage').textContent='Loading the original NCERT chapter. The first download can take a moment.';

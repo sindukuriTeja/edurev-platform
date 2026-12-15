@@ -30,6 +30,7 @@
         return frame('Base-ten blocks. Each green square represents one hundred, each blue rod ten, and each orange cube one.', content, 'Count the blocks: a green square = 100, a blue rod = 10, an orange cube = 1.', 'base-ten');
     }
     function guide(lesson, subjectType) {
+        const pe=subjectType==='wellbeing'&&window.PhysicalEducation?.visual(lesson);if(pe)return pe;
         const title = lesson.t || 'Learning activity';
         const key = `${title} ${lesson.c || ''}`.toLowerCase();
         let s = '';

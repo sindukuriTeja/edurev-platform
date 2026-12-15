@@ -121,3 +121,8 @@ Backend source and deployment identity are in `pdf-backend/`. Runtime secrets an
 ## Complete requested CBSE subject selection
 
 The 2026–27 catalogue now includes 235 class/subject entries, including every requested subject and the 42 listed senior skill choices. Search subjects within any class and filter Classes 11–12 by stream. Published NCERT contents, curriculum learning units, skill assessment components and school enrichment are labelled separately. Not every elective has an attached original textbook. See `curriculum-audit/ADDITIONAL-SUBJECTS-REPORT.md` for coverage and source limitations. Regenerate the extension with `node curriculum-audit/scripts/build-extra-subjects.cjs`; validate with `node scripts/verify-additional-subjects.cjs` and `node scripts/verify-subject-filters.cjs`.
+
+
+## Physical Education content
+
+All 12 CBSE PE courses now have 259 subtopics across 79 chapter/unit entries, with subject explanations, answered practice, worksheets, quizzes, worked topic-test answers and graded knowledge activities. Practical competence remains school-assessed. The original PDF mappings and their explicit availability limits remain. See `curriculum-audit/PHYSICAL-EDUCATION-REPORT.md`. Regenerate data with `node curriculum-audit/scripts/build-physical-education.cjs` and verify with `node scripts/verify-physical-education.cjs`.

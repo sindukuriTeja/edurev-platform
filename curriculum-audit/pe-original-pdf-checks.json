@@ -1,0 +1,30 @@
+[
+  {
+    "file": "ceky101.pdf",
+    "status": 200,
+    "bytes": 25485902,
+    "valid": true,
+    "cors": "https://sindukuriteja.github.io"
+  },
+  {
+    "file": "deky101.pdf",
+    "status": 200,
+    "bytes": 10902216,
+    "valid": true,
+    "cors": "https://sindukuriteja.github.io"
+  },
+  {
+    "file": "feky103.pdf",
+    "status": 502,
+    "bytes": 76,
+    "valid": false,
+    "cors": "https://sindukuriteja.github.io"
+  },
+  {
+    "file": "iehp101.pdf",
+    "status": 200,
+    "bytes": 11114223,
+    "valid": true,
+    "cors": "https://sindukuriteja.github.io"
+  }
+]

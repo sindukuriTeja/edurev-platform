@@ -72,6 +72,7 @@
         return [...new Set((sentence.match(/[\p{L}\p{M}][\p{L}\p{M}-]*/gu)||[]).filter(word=>word.length>=4 && !stopwords.has(word.toLowerCase())))];
     }
     function build({key, chapter, topic, topicIndex = 0}) {
+        if(window.PhysicalEducation?.matches(key))return PhysicalEducation.activity({key,chapter,topic,topicIndex});
         const subject = typeof fullSyllabus !== 'undefined' ? fullSyllabus[key] : null;
         const type = category(key, subject && subject.title || '');
         const profile = profiles[type];

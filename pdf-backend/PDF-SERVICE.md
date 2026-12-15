@@ -7,3 +7,6 @@ Only filenames in catalogue.json are accepted. The upstream host is fixed to nce
 Build with `node scripts/build.mjs`; test with `node scripts/test-worker.mjs`; validate with `node scripts/validate-artifact.mjs`.
 
 The catalogue contains current 2026–27 NCERT originals. Publisher catalogue pages for other boards are not original PDFs and must not be substituted for books. Add other licensed originals only after checking their edition and mapping.
+
+
+PE native-reader mode (`stream=1`) validates original PDF boundary bytes and supports bounded-memory byte ranges for files up to 512 MiB. Completed ranges up to 2 MiB are cached separately in R2; uncached ranges use the fixed NCERT origin. This avoids requiring a whole 120–253 MB file to download before page viewing begins. It does not claim that every large original is pre-cached in full. Test with `node scripts/test-large-reader.mjs`.

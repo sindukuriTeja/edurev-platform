@@ -5,7 +5,7 @@ const c={console,URL,location:{protocol:'http:',hash:''},document:{baseURI:'http
 const load=file=>vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),c,{filename:file});
 for(const file of ['syllabus.js','syllabus-full.js'])load(file);
 const old=vm.runInContext('JSON.stringify({state:classData.state,icse:classData.icse,oldMath:fullSyllabus.math})',c);
-for(const file of ['cbse-curriculum-2026.js','cbse-subjects-2026.js','textbook-service.js','textbook-pdfs.js','inline-solutions.js','cbse-resources.js','resources.js','skills-map.js','activity.js','activity-visuals.js','subject-activities.js','topic-activity.js','textbook-library.js','textbook-reader.js','pdf-viewer.js','topic-workspace.js','class-explorer.js','script.js','class-page.js'])load(file);
+for(const file of ['cbse-curriculum-2026.js','cbse-subjects-2026.js','physical-education-data.js','physical-education.js','textbook-service.js','textbook-pdfs.js','inline-solutions.js','cbse-resources.js','resources.js','skills-map.js','activity.js','activity-visuals.js','subject-activities.js','topic-activity.js','textbook-library.js','textbook-reader.js','pdf-viewer.js','topic-workspace.js','class-explorer.js','script.js','class-page.js'])load(file);
 assert.equal(vm.runInContext('JSON.stringify({state:classData.state,icse:classData.icse,oldMath:fullSyllabus.math})',c),old,'Other boards and old book data must stay isolated');
 const data=c.CBSE_CURRICULUM,syllabus=vm.runInContext('fullSyllabus',c),classes=vm.runInContext('classData.cbse',c);
 assert.equal(classes.length,12);assert.equal(data.courses.length,235);
@@ -48,7 +48,7 @@ for(const grade of classes)for(const subject of grade.subjects){
         const book=sourceManifest.get(ch.bookCode);assert.ok(book&&book.status==='downloaded');assert.equal(book.pdfSource,ch.contentsSource);
         const sourceFile=path.join(root,`curriculum-audit/sources/${ch.bookCode}ps.pdf`);if(fs.existsSync(sourceFile))assert.equal(fs.readFileSync(sourceFile).subarray(0,5).toString(),'%PDF-');
         const name=ch.bookCode+String(ch.pdfIndex).padStart(2,'0')+'.pdf';assert.ok(allowed.has(name));assert.equal(ch.pdfSource,'https://ncert.nic.in/textbook/pdf/'+name);
-        assert.match(c.TextbookReader.bookFile(subject.key,ch).file,/^https:\/\/edulearn-pdf-sindukuriteja[^?]+\?file=[a-z0-9]+\.pdf$/);
+        const mapped=new URL(c.TextbookReader.bookFile(subject.key,ch).file);assert.equal(mapped.origin,c.TextbookService.baseUrl);assert.equal(mapped.searchParams.get('file'),name);if(ch.pdfBytes>32*1024*1024)assert.equal(mapped.searchParams.get('stream'),'1');
         }else assert.equal(c.TextbookReader.bookFile(subject.key,ch),null,'Units and unavailable files must not form broken PDF URLs');
         for(const [ti,topic]of ch.topics.entries()){
             const resources=c.generateTopicResources(topic,ch,subject.key,ti);
