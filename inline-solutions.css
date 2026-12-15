@@ -1,0 +1,8 @@
+.solution-cards { display: grid; gap: 15px; }
+.solution-card { border: 1px solid #e3e9f0; border-radius: 11px; overflow: hidden; }
+.solution-question { padding: 16px 18px; background: #f8f9fc; color: #596b84; font-size: .85rem; line-height: 1.8; }
+.solution-question > span { display: inline-block; color: #9a7cbe; font-size: .7rem; font-weight: 700; margin-right: 8px; }
+.solution-answer { padding: 18px; background: #fff; }
+.solution-answer > span { display: inline-block; border-radius: 5px; background: #edf7f0; color: #628b6e; font-size: .67rem; padding: 3px 7px; margin-bottom: 10px; }
+.solution-answer p { font-size: .85rem; line-height: 1.9; color: #506b5c; margin: 0 0 10px; }
+.solution-answer p:last-child { margin-bottom: 0; }

@@ -1,0 +1,39 @@
+.textbook-reader { display: none; }
+.reader-mode .textbook-reader { display: flex; flex-direction: column; min-height: 0; height: 100%; background: #f3f5f9; }
+.reader-mode #pdfViewerStatus, .reader-mode #pdfViewerFooter, .reader-mode #pdfViewerRetry, .reader-mode #pdfViewerAlternative, .reader-mode #pdfViewerDownload { display: none; }
+.reader-mode .pdf-viewer-box { width: 96%; max-width: 1440px; height: 94vh; }
+.reader-mode .pdf-viewer-body { overflow: hidden; }
+.textbook-reader-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px 18px; background: #fff; border-bottom: 1px solid #dbe3ec; }
+.textbook-reader button, .reader-import-label { border: 1px solid #cdd9e7; background: #fff; border-radius: 6px; color: #36516b; padding: 8px 12px; font: inherit; font-size: .85rem; cursor: pointer; }
+.textbook-reader button[aria-pressed="true"] { background: #ede6ff; color: #6d28d9; border-color: #6d28d9; font-weight: 600; }
+.textbook-reader button:disabled { opacity: .45; cursor: default; }
+.textbook-reader [hidden] { display: none !important; }
+.textbook-reader-message { padding: 10px 18px; color: #526278; background: #f7f9fc; border-bottom: 1px solid #e0e7f0; font-size: .8rem; line-height: 1.6; }
+.textbook-reader-layout { display: grid; grid-template-columns: 260px minmax(0,1fr); flex: 1; min-height: 0; }
+.textbook-contents { overflow: auto; padding: 18px 14px; background: #fff; border-right: 1px solid #dce5ef; }
+.textbook-contents summary { padding: 10px 4px; font-size: .88rem; line-height: 1.6; cursor: pointer; font-weight: 600; }
+.textbook-contents button { display: block; width: 100%; text-align: left; margin: 5px 0; border: 0; line-height: 1.5; }
+.textbook-contents button[aria-current="page"] { background: #ede6ff; color: #6d28d9; }
+.textbook-reading-pane { overflow: auto; min-width: 0; }
+.textbook-lesson { max-width: 900px; margin: 24px auto; background: #fff; padding: 35px 45px; color: #26394b; line-height: 1.9; min-height: 90%; }
+.textbook-lesson h2 { font-size: 1.7em; line-height: 1.4; margin: 8px 0 12px; }
+.textbook-lesson h3 { font-size: 1.15em; line-height: 1.5; margin: 28px 0 12px; color: #573b89; }
+.textbook-lesson p { margin: 12px 0; overflow-wrap: anywhere; }
+.textbook-lesson ul { padding-left: 24px; }
+.reader-kicker { text-transform: uppercase; font-size: .7em; letter-spacing: 1px; color: #7c65a8; }
+.reader-attribution { font-size: .8em; padding: 12px 16px; background: #f6f2fd; border-left: 3px solid #8e69c5; }
+.textbook-lesson .activity-illustration { margin: 24px 0; }
+.textbook-original { height: 100%; min-height: 500px; }
+.textbook-original iframe { width: 100%; height: 100%; min-height: 500px; display: block; border: 0; }
+.textbook-navigation { display: flex; gap: 12px; padding: 12px 18px; justify-content: space-between; align-items: center; background: #fff; border-top: 1px solid #dce5ef; }
+.textbook-navigation span { font-size: .8rem; color: #68778a; text-align: center; }
+.reader-import-label { display: inline-block; }
+.reader-import-label input { display: block; max-width: 200px; margin-top: 4px; font: inherit; font-size: .7rem; }
+@media(max-width:750px) {
+    .textbook-reader-layout { grid-template-columns: 1fr; overflow: auto; display: block; }
+    .textbook-contents { max-height: 170px; border-bottom: 1px solid #dce5ef; }
+    .textbook-reading-pane { overflow: visible; }
+    .textbook-lesson { margin: 0; padding: 24px 18px; }
+    .textbook-original { height: 70vh; }
+    .textbook-reader-toolbar { padding: 8px; gap: 6px; }
+}

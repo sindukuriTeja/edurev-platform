@@ -1,0 +1,604 @@
+[
+  {
+    "grade": 1,
+    "name": "Mathematics",
+    "slug": "math",
+    "codes": [
+      "aejm1"
+    ],
+    "icon": "🔢"
+  },
+  {
+    "grade": 1,
+    "name": "English",
+    "slug": "english",
+    "codes": [
+      "aemr1"
+    ],
+    "icon": "🔤"
+  },
+  {
+    "grade": 1,
+    "name": "Hindi",
+    "slug": "hindi",
+    "codes": [
+      "ahsr1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 2,
+    "name": "Mathematics",
+    "slug": "math",
+    "codes": [
+      "bejm1"
+    ],
+    "icon": "🔢"
+  },
+  {
+    "grade": 2,
+    "name": "English",
+    "slug": "english",
+    "codes": [
+      "bemr1"
+    ],
+    "icon": "🔤"
+  },
+  {
+    "grade": 2,
+    "name": "Hindi",
+    "slug": "hindi",
+    "codes": [
+      "bhsr1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 3,
+    "name": "Mathematics",
+    "slug": "math",
+    "codes": [
+      "cemm1"
+    ],
+    "icon": "🔢"
+  },
+  {
+    "grade": 3,
+    "name": "English",
+    "slug": "english",
+    "codes": [
+      "cesa1"
+    ],
+    "icon": "🔤"
+  },
+  {
+    "grade": 3,
+    "name": "Hindi",
+    "slug": "hindi",
+    "codes": [
+      "chve1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 3,
+    "name": "The World Around Us",
+    "slug": "evs",
+    "codes": [
+      "ceev1"
+    ],
+    "icon": "🌱"
+  },
+  {
+    "grade": 4,
+    "name": "Mathematics",
+    "slug": "math",
+    "codes": [
+      "demm1"
+    ],
+    "icon": "🔢"
+  },
+  {
+    "grade": 4,
+    "name": "English",
+    "slug": "english",
+    "codes": [
+      "desa1"
+    ],
+    "icon": "🔤"
+  },
+  {
+    "grade": 4,
+    "name": "Hindi",
+    "slug": "hindi",
+    "codes": [
+      "dhve1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 4,
+    "name": "The World Around Us",
+    "slug": "evs",
+    "codes": [
+      "deev1"
+    ],
+    "icon": "🌱"
+  },
+  {
+    "grade": 5,
+    "name": "Mathematics",
+    "slug": "math",
+    "codes": [
+      "eemm1"
+    ],
+    "icon": "🔢"
+  },
+  {
+    "grade": 5,
+    "name": "English",
+    "slug": "english",
+    "codes": [
+      "eesa1"
+    ],
+    "icon": "🔤"
+  },
+  {
+    "grade": 5,
+    "name": "Hindi",
+    "slug": "hindi",
+    "codes": [
+      "ehve1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 5,
+    "name": "The World Around Us",
+    "slug": "evs",
+    "codes": [
+      "eeev1"
+    ],
+    "icon": "🌱"
+  },
+  {
+    "grade": 6,
+    "name": "Mathematics",
+    "slug": "math",
+    "codes": [
+      "fegp1"
+    ],
+    "icon": "🔢"
+  },
+  {
+    "grade": 6,
+    "name": "English",
+    "slug": "english",
+    "codes": [
+      "fepr1"
+    ],
+    "icon": "🔤"
+  },
+  {
+    "grade": 6,
+    "name": "Hindi",
+    "slug": "hindi",
+    "codes": [
+      "fhml1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 6,
+    "name": "Science",
+    "slug": "science",
+    "codes": [
+      "fecu1"
+    ],
+    "icon": "🔬"
+  },
+  {
+    "grade": 6,
+    "name": "Social Science",
+    "slug": "social",
+    "codes": [
+      "fees1"
+    ],
+    "icon": "🌍"
+  },
+  {
+    "grade": 7,
+    "name": "Mathematics",
+    "slug": "math",
+    "codes": [
+      "gegp1",
+      "gegp2"
+    ],
+    "icon": "🔢"
+  },
+  {
+    "grade": 7,
+    "name": "English",
+    "slug": "english",
+    "codes": [
+      "gepr1"
+    ],
+    "icon": "🔤"
+  },
+  {
+    "grade": 7,
+    "name": "Hindi",
+    "slug": "hindi",
+    "codes": [
+      "ghml1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 7,
+    "name": "Science",
+    "slug": "science",
+    "codes": [
+      "gecu1"
+    ],
+    "icon": "🔬"
+  },
+  {
+    "grade": 7,
+    "name": "Social Science",
+    "slug": "social",
+    "codes": [
+      "gees1",
+      "gees2"
+    ],
+    "icon": "🌍"
+  },
+  {
+    "grade": 8,
+    "name": "Mathematics",
+    "slug": "math",
+    "codes": [
+      "hegp1",
+      "hegp2"
+    ],
+    "icon": "🔢"
+  },
+  {
+    "grade": 8,
+    "name": "English",
+    "slug": "english",
+    "codes": [
+      "hepr1"
+    ],
+    "icon": "🔤"
+  },
+  {
+    "grade": 8,
+    "name": "Hindi",
+    "slug": "hindi",
+    "codes": [
+      "hhml1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 8,
+    "name": "Science",
+    "slug": "science",
+    "codes": [
+      "hecu1"
+    ],
+    "icon": "🔬"
+  },
+  {
+    "grade": 8,
+    "name": "Social Science",
+    "slug": "social",
+    "codes": [
+      "hees1",
+      "hees2"
+    ],
+    "icon": "🌍"
+  },
+  {
+    "grade": 9,
+    "name": "Mathematics",
+    "slug": "math",
+    "codes": [
+      "iemh1",
+      "iemh2"
+    ],
+    "icon": "🔢"
+  },
+  {
+    "grade": 9,
+    "name": "English",
+    "slug": "english",
+    "codes": [
+      "iebe1"
+    ],
+    "icon": "🔤"
+  },
+  {
+    "grade": 9,
+    "name": "Hindi",
+    "slug": "hindi",
+    "codes": [
+      "ihga1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 9,
+    "name": "Science",
+    "slug": "science",
+    "codes": [
+      "iesc1"
+    ],
+    "icon": "🔬"
+  },
+  {
+    "grade": 9,
+    "name": "Social Science",
+    "slug": "social",
+    "codes": [
+      "iest1",
+      "iest2"
+    ],
+    "icon": "🌍"
+  },
+  {
+    "grade": 10,
+    "name": "Mathematics",
+    "slug": "math",
+    "codes": [
+      "jemh1"
+    ],
+    "icon": "🔢"
+  },
+  {
+    "grade": 10,
+    "name": "English — Language and Literature",
+    "slug": "english",
+    "codes": [
+      "jeff1",
+      "jefp1"
+    ],
+    "icon": "🔤"
+  },
+  {
+    "grade": 10,
+    "name": "Hindi Course A",
+    "slug": "hindiA",
+    "codes": [
+      "jhks1",
+      "jhkr1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 10,
+    "name": "Hindi Course B",
+    "slug": "hindiB",
+    "codes": [
+      "jhsp1",
+      "jhsy1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 10,
+    "name": "Science",
+    "slug": "science",
+    "codes": [
+      "jesc1"
+    ],
+    "icon": "🔬"
+  },
+  {
+    "grade": 10,
+    "name": "Social Science",
+    "slug": "social",
+    "codes": [
+      "jess3",
+      "jess1",
+      "jess4",
+      "jess2"
+    ],
+    "icon": "🌍"
+  },
+  {
+    "grade": 11,
+    "name": "Mathematics",
+    "slug": "math",
+    "codes": [
+      "kemh1"
+    ],
+    "icon": "🔢"
+  },
+  {
+    "grade": 11,
+    "name": "Physics",
+    "slug": "physics",
+    "codes": [
+      "keph1",
+      "keph2"
+    ],
+    "icon": "🔬"
+  },
+  {
+    "grade": 11,
+    "name": "Chemistry",
+    "slug": "chemistry",
+    "codes": [
+      "kech1",
+      "kech2"
+    ],
+    "icon": "🧪"
+  },
+  {
+    "grade": 11,
+    "name": "Biology",
+    "slug": "biology",
+    "codes": [
+      "kebo1"
+    ],
+    "icon": "🌿"
+  },
+  {
+    "grade": 11,
+    "name": "English Core",
+    "slug": "english",
+    "codes": [
+      "kehb1",
+      "kesp1"
+    ],
+    "icon": "🔤"
+  },
+  {
+    "grade": 11,
+    "name": "Hindi Core",
+    "slug": "hindi",
+    "codes": [
+      "khar1",
+      "khvt1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 11,
+    "name": "Business Studies",
+    "slug": "business",
+    "codes": [
+      "kebs1"
+    ],
+    "icon": "💼"
+  },
+  {
+    "grade": 11,
+    "name": "Accountancy",
+    "slug": "accountancy",
+    "codes": [
+      "keac1",
+      "keac2"
+    ],
+    "icon": "📊"
+  },
+  {
+    "grade": 11,
+    "name": "Economics",
+    "slug": "economics",
+    "codes": [
+      "kest1",
+      "leec2"
+    ],
+    "icon": "📈"
+  },
+  {
+    "grade": 11,
+    "name": "Computer Science",
+    "slug": "computer",
+    "codes": [
+      "kecs1"
+    ],
+    "icon": "💻"
+  },
+  {
+    "grade": 12,
+    "name": "Mathematics",
+    "slug": "math",
+    "codes": [
+      "lemh1",
+      "lemh2"
+    ],
+    "icon": "🔢"
+  },
+  {
+    "grade": 12,
+    "name": "Physics",
+    "slug": "physics",
+    "codes": [
+      "leph1",
+      "leph2"
+    ],
+    "icon": "🔬"
+  },
+  {
+    "grade": 12,
+    "name": "Chemistry",
+    "slug": "chemistry",
+    "codes": [
+      "lech1",
+      "lech2"
+    ],
+    "icon": "🧪"
+  },
+  {
+    "grade": 12,
+    "name": "Biology",
+    "slug": "biology",
+    "codes": [
+      "lebo1"
+    ],
+    "icon": "🌿"
+  },
+  {
+    "grade": 12,
+    "name": "English Core",
+    "slug": "english",
+    "codes": [
+      "lefl1",
+      "levt1"
+    ],
+    "icon": "🔤"
+  },
+  {
+    "grade": 12,
+    "name": "Hindi Core",
+    "slug": "hindi",
+    "codes": [
+      "lhar1",
+      "lhvt1"
+    ],
+    "icon": "📖"
+  },
+  {
+    "grade": 12,
+    "name": "Business Studies",
+    "slug": "business",
+    "codes": [
+      "lebs1",
+      "lebs2"
+    ],
+    "icon": "💼"
+  },
+  {
+    "grade": 12,
+    "name": "Accountancy",
+    "slug": "accountancy",
+    "codes": [
+      "leac1",
+      "leac2"
+    ],
+    "icon": "📊"
+  },
+  {
+    "grade": 12,
+    "name": "Economics",
+    "slug": "economics",
+    "codes": [
+      "leec1",
+      "keec1"
+    ],
+    "icon": "📈"
+  },
+  {
+    "grade": 12,
+    "name": "Computer Science",
+    "slug": "computer",
+    "codes": [
+      "lecs1"
+    ],
+    "icon": "💻"
+  }
+]

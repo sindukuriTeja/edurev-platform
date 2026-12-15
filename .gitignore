@@ -1,0 +1,14 @@
+
+# Downloaded original PDFs for local preview
+textbooks/cache/
+curriculum-audit/preview*.log
+
+# Local curriculum research downloads and inspection artifacts
+curriculum-audit/sources/
+curriculum-audit/*.png
+curriculum-audit/extracted-contents.json
+curriculum-audit/parse-review.txt
+official-textbook-index.html
+official-cbse-2027.html
+curriculum-source-index.html
+audit-books.json

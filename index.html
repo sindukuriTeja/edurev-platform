@@ -4,8 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EduLearn - Education Revolution | Everything you need to crack your Exam</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="activity-practice.css?v=6">
+    <link rel="stylesheet" href="pdf-viewer.css?v=1">
+    <link rel="stylesheet" href="textbook-reader.css?v=1">
+    <link rel="stylesheet" href="class-explorer.css?v=1">
+    <link rel="stylesheet" href="class-page.css?v=1">
+    <link rel="stylesheet" href="topic-workspace.css?v=1">
+    <link rel="stylesheet" href="inline-solutions.css?v=1">
+    <link rel="stylesheet" href="cbse-curriculum.css?v=1">
 </head>
 <body>
     <!-- Top Bar -->
@@ -53,6 +61,7 @@
         </div>
     </nav>
 
+    <main id="homePage">
     <!-- Hero Section -->
     <section class="hero">
         <div class="container hero-container">
@@ -105,35 +114,30 @@
     </section>
 
     <!-- Choose Class or Exam Section -->
-    <section id="schools" class="section choose-section">
+    <section id="schools" class="section choose-section" aria-labelledby="classExplorerTitle">
         <div class="container">
-            <h2 class="section-title">Choose Your Class or Exam</h2>
-            <p class="section-subtitle">Select your class or exam to get started with curated courses</p>
-
-            <!-- School Classes -->
-            <div class="class-tabs">
-                <button class="class-tab active" data-tab="cbse">CBSE Schools</button>
-                <button class="class-tab" data-tab="icse">ICSE</button>
-                <button class="class-tab" data-tab="state">State Boards</button>
-                <button class="class-tab" data-tab="olympiad">🏆 Olympiads</button>
-                <button class="class-tab" data-tab="ib">🌐 IB World School</button>
+            <div class="explorer-intro"><div>
+                <span class="explorer-eyebrow">A little curiosity. A world of possibilities.</span>
+                <h2 id="classExplorerTitle" class="section-title">Choose your class.<br><span>Discover what’s next.</span></h2>
+                <p class="section-subtitle">Your learning journey starts here. Find your curriculum, choose your class, and make every chapter your own.</p>
+                <div class="explorer-steps" aria-label="How to get started"><span><b>1</b> Choose a curriculum</span><span aria-hidden="true">›</span><span><b>2</b> Pick your class</span><span aria-hidden="true">›</span><span><b>3</b> Start exploring</span></div>
+            </div><div class="explorer-art"><svg viewBox="0 0 440 245" role="img" aria-label="Illustrated books and learning symbols"><circle cx="242" cy="123" r="105" fill="#ece8f5"/><circle cx="242" cy="123" r="82" fill="none" stroke="#d7cde9" stroke-dasharray="4 8"/><path d="M96 177l198-12 46 34-200 13Z" fill="#d7cbe9"/><path d="M96 161l198-11v16L96 178Z" fill="#9073bf"/><path d="m96 161 45-30 199 14-46 5Z" fill="#bba4dc"/><path d="m141 131 199 14v20l-46-16Z" fill="#7656aa"/><path d="m132 126 167-14 37 28-166 14Z" fill="#d9edb9"/><path d="m132 126 38 28v18l-38-28Z" fill="#8fa875"/><path d="m170 154 166-14v17l-166 15Z" fill="#b4ce92"/><path d="m143 123 25-53 137 29 8 52-72-19-30 13Z" fill="#fff" stroke="#ad98ca" stroke-width="2"/><path d="m211 145 17-55m-48-8 31 8m-36 4 31 8m-36 4 31 8m42-11 43 11m-47 0 44 12m-48-1 37 10" fill="none" stroke="#d0c4e1" stroke-width="3"/><rect x="66" y="57" width="65" height="55" rx="16" fill="#fff" stroke="#e5dff0"/><text x="99" y="93" fill="#9c84c3" font-size="27" text-anchor="middle" font-family="Arial">Aa</text><rect x="325" y="67" width="53" height="53" rx="15" fill="#edf3e5" stroke="#dce6cb"/><path d="M342 93h20m-10-10v20" stroke="#94b076" stroke-width="3" stroke-linecap="round"/><circle cx="319" cy="32" r="8" fill="#d5c4eb"/><path d="m77 148 5 5-5 5-5-5Z" fill="#b2c999"/><circle cx="363" cy="187" r="5" fill="#c2b2dc"/><path d="m180 32 4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1Z" fill="#cbdcb3"/></svg></div></div>
+            <div class="explorer-shell">
+                <div class="explorer-shell-top"><div><h3>Find your learning path</h3><p>School learning, thoughtfully organised.</p></div>
+                    <label class="explorer-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="explorer-sr-only">Find a class or subject</span><input id="classExplorerSearch" type="search" placeholder="Try Class 6 or Mathematics" autocomplete="off"></label>
+                </div>
+                <div class="class-tabs" role="tablist" aria-label="Choose your curriculum"><button type="button" class="class-tab active" id="curriculum-cbse" data-tab="cbse" role="tab" aria-controls="cbseClasses" aria-selected="true" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C8 3 4 4 2 5v14c4-2 7-1 10 1 3-2 6-3 10-1V5c-2-1-6-2-10 1Zm0 0v14"/></svg>CBSE</button><button type="button" class="class-tab" id="curriculum-icse" data-tab="icse" role="tab" aria-controls="icseClasses" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6q6 5 12 0v-6m4-2v8"/></svg>ICSE & ISC</button><button type="button" class="class-tab" id="curriculum-state" data-tab="state" role="tab" aria-controls="stateClasses" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C8 3 4 4 2 5v14c4-2 7-1 10 1 3-2 6-3 10-1V5c-2-1-6-2-10 1Zm0 0v14"/></svg>State Boards</button><button type="button" class="class-tab" id="curriculum-olympiad" data-tab="olympiad" role="tab" aria-controls="olympiadClasses" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8v7a4 4 0 0 1-8 0V3Zm0 2H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4m-4 2v6m-4 0h8"/></svg>Olympiads</button><button type="button" class="class-tab" id="curriculum-ib" data-tab="ib" role="tab" aria-controls="ibClasses" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>IB World School</button></div>
+                <div class="explorer-board-heading"><div><span class="explorer-board-kicker" id="explorerBoardName">CBSE curriculum</span><h3 id="explorerBoardTitle">A strong foundation, every step of the way.</h3><p id="explorerBoardDescription"></p></div><span id="explorerResultCount" role="status" aria-live="polite"></span></div>
+                <div class="explorer-filters" role="group" aria-label="Filter by school stage"><button type="button" data-class-stage="all" aria-pressed="true">All classes</button><button type="button" data-class-stage="foundation" aria-pressed="false">Foundation · 1–5</button><button type="button" data-class-stage="middle" aria-pressed="false">Middle · 6–8</button><button type="button" data-class-stage="secondary" aria-pressed="false">Secondary · 9–10</button><button type="button" data-class-stage="senior" aria-pressed="false">Senior · 11–12</button></div>
+                <div class="class-grid" id="cbseClasses" role="tabpanel" aria-labelledby="curriculum-cbse"></div>
+                <div class="class-grid" id="icseClasses" role="tabpanel" aria-labelledby="curriculum-icse" hidden></div>
+                <div class="class-grid" id="stateClasses" role="tabpanel" aria-labelledby="curriculum-state" hidden></div>
+                <div class="class-grid" id="olympiadClasses" role="tabpanel" aria-labelledby="curriculum-olympiad" hidden></div>
+                <div class="class-grid" id="ibClasses" role="tabpanel" aria-labelledby="curriculum-ib" hidden></div>
+                <div class="explorer-empty" id="explorerEmpty" hidden><h3>Let’s find a different path.</h3><p>No classes match this search in the selected curriculum. Try another subject or clear your filters.</p><button id="explorerReset" type="button">Show all classes</button></div>
+                <div class="explorer-bottom"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C8 3 4 4 2 5v14c4-2 7-1 10 1 3-2 6-3 10-1V5c-2-1-6-2-10 1Zm0 0v14"/></svg><span id="explorerSubjectCount"></span></span><span>8 learning resources in every topic</span><span>Learn at your own pace</span></div>
             </div>
-
-            <div class="class-grid" id="cbseClasses">
-                <!-- Classes injected by JS -->
-            </div>
-            <div class="class-grid" id="icseClasses" style="display:none;">
-                <!-- Classes injected by JS -->
-            </div>
-            <div class="class-grid" id="stateClasses" style="display:none;">
-                <!-- Classes injected by JS -->
-            </div>
-            <div class="class-grid" id="olympiadClasses" style="display:none;">
-                <!-- Classes injected by JS -->
-            </div>
-            <div class="class-grid" id="ibClasses" style="display:none;">
-                <!-- Classes injected by JS -->
-            </div>
+            <div class="explorer-exam-banner"><span class="explorer-exam-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8v7a4 4 0 0 1-8 0V3Zm0 2H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4m-4 2v6m-4 0h8"/></svg></span><div><h3>Have a bigger goal in mind?</h3><p>Explore entrance exams and find your next challenge.</p></div><a href="#exams">Browse entrance exams <span aria-hidden="true">↗</span></a></div>
         </div>
     </section>
 
@@ -406,43 +410,8 @@
         </div>
     </section>
 
-    <!-- Activity Section -->
-    <section id="activity" class="section activity-section">
-        <div class="container">
-            <h2 class="section-title">Activity — Learn with Examples</h2>
-            <p class="section-subtitle">Topic-wise lessons with concept explanations, worked examples, and practice questions for Math & English</p>
-
-            <!-- Activity Board Tabs -->
-            <div class="activity-board-tabs">
-                <button class="activity-board-tab active" data-activity-board="cbse">CBSE</button>
-                <button class="activity-board-tab" data-activity-board="icse">ICSE</button>
-                <button class="activity-board-tab" data-activity-board="ib">IB</button>
-                <button class="activity-board-tab" data-activity-board="olympiad">Olympiad</button>
-            </div>
-
-            <!-- Activity Subject Tabs -->
-            <div class="activity-subject-tabs" id="activitySubjectTabs">
-                <!-- Injected by JS -->
-            </div>
-
-            <!-- Activity Class Grid -->
-            <div class="activity-class-grid" id="activityClassGrid">
-                <!-- Injected by JS -->
-            </div>
-
-            <!-- Activity Topic Viewer -->
-            <div class="activity-topic-viewer" id="activityTopicViewer" style="display:none;">
-                <div class="activity-topic-header">
-                    <button class="btn-back" onclick="closeActivityTopic()">← Back to Topics</button>
-                    <h3 id="activityTopicTitle"></h3>
-                    <p id="activityTopicChapter" class="activity-chapter-label"></p>
-                </div>
-                <div class="activity-topic-body" id="activityTopicBody">
-                    <!-- Injected by JS -->
-                </div>
-            </div>
-        </div>
-    </section>
+    </main>
+    <main id="classPage" class="class-page" hidden aria-labelledby="classPageTitle"><div class="container"><div id="classModalContent"></div></div></main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -465,18 +434,18 @@
                 <div class="footer-col">
                     <h4>Schools</h4>
                     <ul>
-                        <li><a href="/class-1">Class 1</a></li>
-                        <li><a href="/class-2">Class 2</a></li>
-                        <li><a href="/class-3">Class 3</a></li>
-                        <li><a href="/class-4">Class 4</a></li>
-                        <li><a href="/class-5">Class 5</a></li>
-                        <li><a href="/class-6">Class 6</a></li>
-                        <li><a href="/class-7">Class 7</a></li>
-                        <li><a href="/class-8">Class 8</a></li>
-                        <li><a href="/class-9">Class 9</a></li>
-                        <li><a href="/class-10">Class 10</a></li>
-                        <li><a href="/class-11">Class 11</a></li>
-                        <li><a href="/class-12">Class 12</a></li>
+                        <li><a href="#learn/cbse/1">Class 1</a></li>
+                        <li><a href="#learn/cbse/2">Class 2</a></li>
+                        <li><a href="#learn/cbse/3">Class 3</a></li>
+                        <li><a href="#learn/cbse/4">Class 4</a></li>
+                        <li><a href="#learn/cbse/5">Class 5</a></li>
+                        <li><a href="#learn/cbse/6">Class 6</a></li>
+                        <li><a href="#learn/cbse/7">Class 7</a></li>
+                        <li><a href="#learn/cbse/8">Class 8</a></li>
+                        <li><a href="#learn/cbse/9">Class 9</a></li>
+                        <li><a href="#learn/cbse/10">Class 10</a></li>
+                        <li><a href="#learn/cbse/11">Class 11</a></li>
+                        <li><a href="#learn/cbse/12">Class 12</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
@@ -593,43 +562,68 @@
         </div>
     </div>
 
-    <!-- Class Detail Modal -->
-    <div id="classModal" class="modal">
-        <div class="modal-overlay" onclick="closeModal('classModal')"></div>
-        <div class="modal-box modal-box-lg">
-            <button class="modal-close" onclick="closeModal('classModal')">✕</button>
-            <div id="classModalContent">
-                <!-- Content injected by JS -->
-            </div>
-        </div>
-    </div>
-
     <!-- PDF Viewer Modal (opens PDFs within the website) -->
-    <div id="pdfViewerModal" class="modal pdf-modal">
+    <div id="pdfViewerModal" class="modal pdf-modal" role="dialog" aria-modal="true" aria-labelledby="pdfViewerTitle">
         <div class="modal-overlay" onclick="closePdfViewer()"></div>
         <div class="pdf-viewer-box">
             <div class="pdf-viewer-header">
                 <h4 id="pdfViewerTitle">📖 Textbook PDF</h4>
                 <div class="pdf-viewer-actions">
+                    <button id="pdfViewerRetry" type="button" class="pdf-viewer-btn">Retry</button>
+                    <button id="pdfViewerAlternative" type="button" class="pdf-viewer-btn">Alternative viewer</button>
                     <a id="pdfViewerDownload" href="#" target="_blank" rel="noopener noreferrer" class="pdf-viewer-btn">⬇ Download</a>
-                    <button class="modal-close" onclick="closePdfViewer()">✕</button>
+                    <button id="pdfViewerClose" aria-label="Close textbook viewer" class="modal-close" onclick="closePdfViewer()">✕</button>
                 </div>
             </div>
+            <div id="pdfViewerStatus" class="pdf-viewer-status" role="status" aria-live="polite"></div>
             <div class="pdf-viewer-body" id="pdfViewerBody">
-                <iframe id="pdfViewerFrame" src="" frameborder="0" allowfullscreen></iframe>
+                <div id="textbookReader" class="textbook-reader">
+                    <div class="textbook-reader-toolbar" aria-label="Reading controls">
+                        <button id="textbookNotesTab" type="button" aria-pressed="false">Lesson notes</button>
+                        <button id="textbookPdfTab" type="button" aria-pressed="false" hidden>Original PDF</button>
+                        <button id="textbookFontDown" type="button" aria-label="Decrease text size">A−</button>
+                        <button id="textbookFontUp" type="button" aria-label="Increase text size">A+</button>
+                        <label class="reader-import-label">Open your PDF in this reader<input id="textbookPdfInput" type="file" accept="application/pdf,.pdf"></label>
+                    </div>
+                    <div id="textbookReaderMessage" class="textbook-reader-message" role="status" aria-live="polite"></div>
+                    <div class="textbook-reader-layout">
+                        <nav id="textbookContents" class="textbook-contents" aria-label="Chapters and topics"></nav>
+                        <div id="textbookReadingPane" class="textbook-reading-pane">
+                            <article id="textbookLesson" class="textbook-lesson"></article>
+                            <div id="textbookOriginal" class="textbook-original" hidden><iframe id="textbookOriginalFrame" src="about:blank" title="Locally hosted original textbook PDF"></iframe></div>
+                        </div>
+                    </div>
+                    <div class="textbook-navigation"><button id="textbookPrevious" type="button">← Previous</button><span id="textbookReaderPosition"></span><button id="textbookNext" type="button">Next →</button></div>
+                </div>
+                <div id="pdfViewerSourceCard" class="pdf-source-card" hidden><h5>Open the textbook source</h5><p>This resource is a publisher or textbook catalogue page. Open it in a new tab to select an available book or chapter.</p><a id="pdfViewerSourceLink" target="_blank" rel="noopener noreferrer">Open source</a></div>
+                <iframe id="pdfViewerFrame" src="about:blank" title="Textbook PDF preview" referrerpolicy="no-referrer" allowfullscreen></iframe>
             </div>
             <div class="pdf-viewer-footer" id="pdfViewerFooter">
-                <p>⚠ If the PDF does not load, the source may be unavailable. <a id="pdfViewerFallback" href="#" target="_blank" rel="noopener noreferrer">Open in new tab</a> or try the backup link.</p>
+                <div id="pdfViewerSources" class="pdf-viewer-sources"></div>
+                <p>If the preview is unavailable, <a id="pdfViewerFallback" href="#" target="_blank" rel="noopener noreferrer">Open original source</a>.</p>
             </div>
         </div>
     </div>
 
     <script src="syllabus.js"></script>
     <script src="syllabus-full.js"></script>
+    <script src="cbse-curriculum-2026.js?v=1"></script>
     <script src="textbook-pdfs.js"></script>
-    <script src="resources.js"></script>
+    <script src="inline-solutions.js?v=1"></script>
+    <script src="cbse-resources.js?v=1"></script>
+    <script src="resources.js?v=3"></script>
     <script src="skills-map.js"></script>
     <script src="activity.js"></script>
-    <script src="script.js"></script>
+    <script src="activity-visuals.js?v=5"></script>
+    <script src="activity-practice.js?v=6"></script>
+    <script src="subject-activities.js?v=2"></script>
+    <script src="topic-activity.js?v=3"></script>
+    <script src="textbook-library.js?v=1"></script>
+    <script src="textbook-reader.js?v=2"></script>
+    <script src="pdf-viewer.js?v=2"></script>
+    <script src="class-explorer.js?v=2"></script>
+    <script src="topic-workspace.js?v=1"></script>
+    <script src="script.js?v=11"></script>
+    <script src="class-page.js?v=2"></script>
 </body>
 </html>

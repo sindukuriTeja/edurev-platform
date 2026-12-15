@@ -1109,6 +1109,10 @@ function getScientist(type, concept) {
 
 // ===== Template type detection =====
 function getTemplateType(key) {
+  if (typeof fullSyllabus !== 'undefined' && fullSyllabus[key]?.academicYear) {
+    const slug=fullSyllabus[key].slug;
+    return ({physics:'science',chemistry:'science',biology:'science',evs:'science',hindiA:'hindi',hindiB:'hindi',business:'social',accountancy:'social',economics:'social'})[slug]||slug;
+  }
   if (key.includes('Math')) return 'math';
   if (key.includes('EngLang') || key.includes('EngLit') || key.includes('English')) return 'english';
   if (key.includes('Hindi')) return 'hindi';
@@ -1122,7 +1126,8 @@ function getTemplateType(key) {
 
 // ===== Main generation function =====
 function generateTopicResources(topicStr, chapter, subjectKey, topicIndex) {
-  return buildResources(topicStr, chapter, subjectKey, topicIndex);
+  if (typeof fullSyllabus !== 'undefined' && fullSyllabus[subjectKey]?.academicYear === '2026–27') return CbseResources.build(topicStr,chapter,subjectKey,topicIndex);
+  return InlineSolutions.complete(buildResources(topicStr, chapter, subjectKey, topicIndex), topicStr, chapter, subjectKey);
 }
 
 // Export

@@ -1,0 +1,20 @@
+.pdf-viewer-header { gap: 12px; flex-wrap: wrap; }
+.pdf-viewer-header h4 { white-space: normal; overflow-wrap: anywhere; flex: 1 1 200px; max-width: none; }
+.pdf-viewer-actions { flex-wrap: wrap; }
+.pdf-viewer-actions button.pdf-viewer-btn { cursor: pointer; font-family: inherit; }
+.pdf-viewer-status { background: #f2f7ff; color: #38506d; font-size: .86rem; line-height: 1.6; padding: 10px 20px; border-bottom: 1px solid #dce5f0; flex-shrink: 0; }
+.pdf-viewer-body iframe[hidden], .pdf-source-card[hidden], .pdf-viewer-btn[hidden] { display: none; }
+.pdf-source-card { background: #fff; margin: 30px auto; padding: 30px; max-width: 620px; border-radius: 12px; line-height: 1.7; text-align: center; }
+.pdf-source-card h5 { font-size: 1.2rem; margin: 0 0 12px; }
+.pdf-source-card p { margin-bottom: 20px; color: #526075; }
+.pdf-source-card a { display: inline-block; background: #6d28d9; color: #fff; padding: 12px 18px; border-radius: 6px; text-decoration: none; overflow-wrap: anywhere; }
+.pdf-viewer-body { overflow: auto; }
+.pdf-viewer-sources { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 6px; }
+.pdf-viewer-sources a { font-size: .78rem; }
+.textbook-source-note { color: #64748b; font-size: .85rem; }
+@media (max-width: 600px) {
+    .pdf-viewer-header { padding: 12px; }
+    .pdf-viewer-actions { gap: 6px; }
+    .pdf-viewer-btn { padding: 6px 8px; }
+    .pdf-source-card { margin: 16px; padding: 20px; }
+}

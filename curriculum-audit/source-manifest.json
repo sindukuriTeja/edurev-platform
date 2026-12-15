@@ -1,0 +1,1619 @@
+[
+  {
+    "grade": 1,
+    "subject": "English",
+    "title": "Mridang",
+    "code": "aemr1",
+    "count": 9,
+    "source": "https://ncert.nic.in/textbook.php?aemr1=0-9",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/aemr1ps.pdf"
+  },
+  {
+    "grade": 1,
+    "subject": "Hindi",
+    "title": "Sarangi",
+    "code": "ahsr1",
+    "count": 19,
+    "source": "https://ncert.nic.in/textbook.php?ahsr1=0-19",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ahsr1ps.pdf"
+  },
+  {
+    "grade": 1,
+    "subject": "Mathematics",
+    "title": "Joyful-Mathematics (English)",
+    "code": "aejm1",
+    "count": 13,
+    "source": "https://ncert.nic.in/textbook.php?aejm1=0-13",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/aejm1ps.pdf",
+    "validatedAfterTransferWarning": true
+  },
+  {
+    "grade": 2,
+    "subject": "English",
+    "title": "Mridang",
+    "code": "bemr1",
+    "count": 13,
+    "source": "https://ncert.nic.in/textbook.php?bemr1=0-13",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/bemr1ps.pdf"
+  },
+  {
+    "grade": 2,
+    "subject": "Hindi",
+    "title": "Sarangi",
+    "code": "bhsr1",
+    "count": 26,
+    "source": "https://ncert.nic.in/textbook.php?bhsr1=0-26",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/bhsr1ps.pdf"
+  },
+  {
+    "grade": 2,
+    "subject": "Mathematics",
+    "title": "Joyful-Mathematics (English)",
+    "code": "bejm1",
+    "count": 11,
+    "source": "https://ncert.nic.in/textbook.php?bejm1=0-11",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/bejm1ps.pdf"
+  },
+  {
+    "grade": 3,
+    "subject": "Arts",
+    "title": "Bansuri - I",
+    "code": "cebu1",
+    "count": 20,
+    "source": "https://ncert.nic.in/textbook.php?cebu1=0-20",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/cebu1ps.pdf"
+  },
+  {
+    "grade": 3,
+    "subject": "English",
+    "title": "Santoor",
+    "code": "cesa1",
+    "count": 12,
+    "source": "https://ncert.nic.in/textbook.php?cesa1=0-12",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/cesa1ps.pdf"
+  },
+  {
+    "grade": 3,
+    "subject": "Hindi",
+    "title": "Veena",
+    "code": "chve1",
+    "count": 18,
+    "source": "https://ncert.nic.in/textbook.php?chve1=0-18",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/chve1ps.pdf"
+  },
+  {
+    "grade": 3,
+    "subject": "Mathematics",
+    "title": "Maths Mela",
+    "code": "cemm1",
+    "count": 14,
+    "source": "https://ncert.nic.in/textbook.php?cemm1=0-14",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/cemm1ps.pdf"
+  },
+  {
+    "grade": 3,
+    "subject": "Physical Education and Well Being",
+    "title": "Khel Yoga",
+    "code": "ceky1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?ceky1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ceky1ps.pdf"
+  },
+  {
+    "grade": 3,
+    "subject": "The World Around Us",
+    "title": "Our Wondrous World",
+    "code": "ceev1",
+    "count": 12,
+    "source": "https://ncert.nic.in/textbook.php?ceev1=0-12",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ceev1ps.pdf"
+  },
+  {
+    "grade": 4,
+    "subject": "Arts",
+    "title": "Bansuri",
+    "code": "debu1",
+    "count": 18,
+    "source": "https://ncert.nic.in/textbook.php?debu1=0-18",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/debu1ps.pdf"
+  },
+  {
+    "grade": 4,
+    "subject": "English",
+    "title": "Santoor",
+    "code": "desa1",
+    "count": 12,
+    "source": "https://ncert.nic.in/textbook.php?desa1=0-12",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/desa1ps.pdf"
+  },
+  {
+    "grade": 4,
+    "subject": "Hindi",
+    "title": "Veena",
+    "code": "dhve1",
+    "count": 13,
+    "source": "https://ncert.nic.in/textbook.php?dhve1=0-13",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/dhve1ps.pdf"
+  },
+  {
+    "grade": 4,
+    "subject": "Mathematics",
+    "title": "Math-Mela",
+    "code": "demm1",
+    "count": 14,
+    "source": "https://ncert.nic.in/textbook.php?demm1=0-14",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/demm1ps.pdf"
+  },
+  {
+    "grade": 4,
+    "subject": "Physical Education and Well Being",
+    "title": "Khel Yoga",
+    "code": "deky1",
+    "count": 3,
+    "source": "https://ncert.nic.in/textbook.php?deky1=0-3",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/deky1ps.pdf"
+  },
+  {
+    "grade": 4,
+    "subject": "The World Around Us",
+    "title": "Our Wonderous World",
+    "code": "deev1",
+    "count": 10,
+    "source": "https://ncert.nic.in/textbook.php?deev1=0-10",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/deev1ps.pdf"
+  },
+  {
+    "grade": 5,
+    "subject": "Arts",
+    "title": "Bansuri",
+    "code": "eebu1",
+    "count": 19,
+    "source": "https://ncert.nic.in/textbook.php?eebu1=0-19",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/eebu1ps.pdf"
+  },
+  {
+    "grade": 5,
+    "subject": "English",
+    "title": "Santoor",
+    "code": "eesa1",
+    "count": 10,
+    "source": "https://ncert.nic.in/textbook.php?eesa1=0-10",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/eesa1ps.pdf"
+  },
+  {
+    "grade": 5,
+    "subject": "Hindi",
+    "title": "Veena",
+    "code": "ehve1",
+    "count": 12,
+    "source": "https://ncert.nic.in/textbook.php?ehve1=0-12",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ehve1ps.pdf"
+  },
+  {
+    "grade": 5,
+    "subject": "Mathematics",
+    "title": "Math-Mela",
+    "code": "eemm1",
+    "count": 15,
+    "source": "https://ncert.nic.in/textbook.php?eemm1=0-15",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/eemm1ps.pdf"
+  },
+  {
+    "grade": 5,
+    "subject": "Physical Education and Well Being",
+    "title": "Khel Yoga",
+    "code": "eeky1",
+    "count": 3,
+    "source": "https://ncert.nic.in/textbook.php?eeky1=0-3",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/eeky1ps.pdf"
+  },
+  {
+    "grade": 5,
+    "subject": "The World Around Us",
+    "title": "Our Wonderous World",
+    "code": "eeev1",
+    "count": 10,
+    "source": "https://ncert.nic.in/textbook.php?eeev1=0-10",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/eeev1ps.pdf"
+  },
+  {
+    "grade": 6,
+    "subject": "Arts",
+    "title": "Kriti-I",
+    "code": "fekr1",
+    "count": 22,
+    "source": "https://ncert.nic.in/textbook.php?fekr1=0-22",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/fekr1ps.pdf"
+  },
+  {
+    "grade": 6,
+    "subject": "English",
+    "title": "Poorvi",
+    "code": "fepr1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?fepr1=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/fepr1ps.pdf"
+  },
+  {
+    "grade": 6,
+    "subject": "Hindi",
+    "title": "Malhar",
+    "code": "fhml1",
+    "count": 13,
+    "source": "https://ncert.nic.in/textbook.php?fhml1=0-13",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/fhml1ps.pdf"
+  },
+  {
+    "grade": 6,
+    "subject": "Mathematics",
+    "title": "Ganita Prakash",
+    "code": "fegp1",
+    "count": 10,
+    "source": "https://ncert.nic.in/textbook.php?fegp1=0-10",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/fegp1ps.pdf"
+  },
+  {
+    "grade": 6,
+    "subject": "Physical Education and Well Being",
+    "title": "Khel Yatra",
+    "code": "feky1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?feky1=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/feky1ps.pdf"
+  },
+  {
+    "grade": 6,
+    "subject": "Science",
+    "title": "Curiosity",
+    "code": "fecu1",
+    "count": 12,
+    "source": "https://ncert.nic.in/textbook.php?fecu1=0-12",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/fecu1ps.pdf"
+  },
+  {
+    "grade": 6,
+    "subject": "Social Science",
+    "title": "Exploring Society India and Beyond",
+    "code": "fees1",
+    "count": 14,
+    "source": "https://ncert.nic.in/textbook.php?fees1=0-14",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/fees1ps.pdf"
+  },
+  {
+    "grade": 6,
+    "subject": "Vocational Education",
+    "title": "Kaushal Bodh",
+    "code": "fekb1",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?fekb1=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/fekb1ps.pdf"
+  },
+  {
+    "grade": 7,
+    "subject": "Arts",
+    "title": "Kriti",
+    "code": "gekr1",
+    "count": 20,
+    "source": "https://ncert.nic.in/textbook.php?gekr1=0-20",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/gekr1ps.pdf"
+  },
+  {
+    "grade": 7,
+    "subject": "English",
+    "title": "Poorvi",
+    "code": "gepr1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?gepr1=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/gepr1ps.pdf"
+  },
+  {
+    "grade": 7,
+    "subject": "Hindi",
+    "title": "Malhar",
+    "code": "ghml1",
+    "count": 10,
+    "source": "https://ncert.nic.in/textbook.php?ghml1=0-10",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ghml1ps.pdf"
+  },
+  {
+    "grade": 7,
+    "subject": "Mathematics",
+    "title": "Ganita Prakash-II",
+    "code": "gegp2",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?gegp2=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/gegp2ps.pdf"
+  },
+  {
+    "grade": 7,
+    "subject": "Mathematics",
+    "title": "Ganita Prakash",
+    "code": "gegp1",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?gegp1=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf"
+  },
+  {
+    "grade": 7,
+    "subject": "Physical Education and Well Being",
+    "title": "Khel Yatra",
+    "code": "geky1",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?geky1=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/geky1ps.pdf"
+  },
+  {
+    "grade": 7,
+    "subject": "Science",
+    "title": "Curiosity",
+    "code": "gecu1",
+    "count": 12,
+    "source": "https://ncert.nic.in/textbook.php?gecu1=0-12",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/gecu1ps.pdf"
+  },
+  {
+    "grade": 7,
+    "subject": "Social Science",
+    "title": "Exploring Society India and Beyond Part-I",
+    "code": "gees1",
+    "count": 12,
+    "source": "https://ncert.nic.in/textbook.php?gees1=0-12",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/gees1ps.pdf"
+  },
+  {
+    "grade": 7,
+    "subject": "Social Science",
+    "title": "Exploring Society India and Beyond Part-II",
+    "code": "gees2",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?gees2=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/gees2ps.pdf"
+  },
+  {
+    "grade": 7,
+    "subject": "Vocational Education",
+    "title": "Kaushal Bodh",
+    "code": "gekb1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?gekb1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/gekb1ps.pdf"
+  },
+  {
+    "grade": 8,
+    "subject": "Arts",
+    "title": "Kriti",
+    "code": "hekr1",
+    "count": 19,
+    "source": "https://ncert.nic.in/textbook.php?hekr1=0-19",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/hekr1ps.pdf"
+  },
+  {
+    "grade": 8,
+    "subject": "English",
+    "title": "Poorvi",
+    "code": "hepr1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?hepr1=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/hepr1ps.pdf"
+  },
+  {
+    "grade": 8,
+    "subject": "Hindi",
+    "title": "Malhar",
+    "code": "hhml1",
+    "count": 10,
+    "source": "https://ncert.nic.in/textbook.php?hhml1=0-10",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/hhml1ps.pdf"
+  },
+  {
+    "grade": 8,
+    "subject": "Mathematics",
+    "title": "Ganita Prakash Part-I",
+    "code": "hegp1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?hegp1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/hegp1ps.pdf"
+  },
+  {
+    "grade": 8,
+    "subject": "Mathematics",
+    "title": "Ganita Prakash Part-II",
+    "code": "hegp2",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?hegp2=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/hegp2ps.pdf"
+  },
+  {
+    "grade": 8,
+    "subject": "Physical Education and Well Being",
+    "title": "Khel Yatra",
+    "code": "heky1",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?heky1=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/heky1ps.pdf"
+  },
+  {
+    "grade": 8,
+    "subject": "Science",
+    "title": "Curiosity",
+    "code": "hecu1",
+    "count": 13,
+    "source": "https://ncert.nic.in/textbook.php?hecu1=0-13",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/hecu1ps.pdf"
+  },
+  {
+    "grade": 8,
+    "subject": "Social Science",
+    "title": "Exploring Society India and Beyond Part-II",
+    "code": "hees2",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?hees2=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/hees2ps.pdf"
+  },
+  {
+    "grade": 8,
+    "subject": "Social Science",
+    "title": "Exploring Society India and Beyond Part-I",
+    "code": "hees1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?hees1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/hees1ps.pdf"
+  },
+  {
+    "grade": 8,
+    "subject": "Vocational Education",
+    "title": "Kaushal Bodh",
+    "code": "hekb1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?hekb1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/hekb1ps.pdf"
+  },
+  {
+    "grade": 9,
+    "subject": "Arts",
+    "title": "Madhurima",
+    "code": "iemr1",
+    "count": 17,
+    "source": "https://ncert.nic.in/textbook.php?iemr1=0-17",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/iemr1ps.pdf"
+  },
+  {
+    "grade": 9,
+    "subject": "English",
+    "title": "Kaveri",
+    "code": "iebe1",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?iebe1=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/iebe1ps.pdf"
+  },
+  {
+    "grade": 9,
+    "subject": "Hindi",
+    "title": "Ganga",
+    "code": "ihga1",
+    "count": 12,
+    "source": "https://ncert.nic.in/textbook.php?ihga1=0-12",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ihga1ps.pdf"
+  },
+  {
+    "grade": 9,
+    "subject": "Mathematics",
+    "title": "Ganita Manjari",
+    "code": "iemh1",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?iemh1=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/iemh1ps.pdf"
+  },
+  {
+    "grade": 9,
+    "subject": "Mathematics",
+    "title": "Ganita Manjari PART-II",
+    "code": "iemh2",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?iemh2=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/iemh2ps.pdf"
+  },
+  {
+    "grade": 9,
+    "subject": "Physical Education and Well Being",
+    "title": "Khel Praveen",
+    "code": "iehp1",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?iehp1=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/iehp1ps.pdf"
+  },
+  {
+    "grade": 9,
+    "subject": "Science",
+    "title": "Exploration",
+    "code": "iesc1",
+    "count": 13,
+    "source": "https://ncert.nic.in/textbook.php?iesc1=0-13",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/iesc1ps.pdf"
+  },
+  {
+    "grade": 9,
+    "subject": "Skill Education",
+    "title": "Kaushal Vikas",
+    "code": "iekv1",
+    "count": 12,
+    "source": "https://ncert.nic.in/textbook.php?iekv1=0-12",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/iekv1ps.pdf"
+  },
+  {
+    "grade": 9,
+    "subject": "Social Science",
+    "title": "Understanding Society India and Beyond PART-II",
+    "code": "iest2",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?iest2=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/iest2ps.pdf"
+  },
+  {
+    "grade": 9,
+    "subject": "Social Science",
+    "title": "Understanding Society India and Beyond PART-I",
+    "code": "iest1",
+    "count": 9,
+    "source": "https://ncert.nic.in/textbook.php?iest1=0-9",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/iest1ps.pdf"
+  },
+  {
+    "grade": 9,
+    "subject": "Vocational",
+    "title": "Cashier",
+    "code": "ievc1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?ievc1=0-5",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ievc1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 9,
+    "subject": "Vocational",
+    "title": "Store Operations Assistant",
+    "code": "ieva1",
+    "count": 4,
+    "source": "https://ncert.nic.in/textbook.php?ieva1=0-4",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ieva1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 9,
+    "subject": "Vocational",
+    "title": "Solanceous Crop Cultivator",
+    "code": "ievs1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?ievs1=0-5",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ievs1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 9,
+    "subject": "Vocational",
+    "title": "Assistant Beauty Therapist",
+    "code": "ievt1",
+    "count": 3,
+    "source": "https://ncert.nic.in/textbook.php?ievt1=0-3",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ievt1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 9,
+    "subject": "Vocational",
+    "title": "Hand Embroiderer (Addawala)",
+    "code": "ieve1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?ieve1=0-5",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ieve1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 9,
+    "subject": "Vocational",
+    "title": "IT Domestic Data Entry Operator",
+    "code": "ieeo1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?ieeo1=0-5",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ieeo1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 9,
+    "subject": "Vocational",
+    "title": "Plumber General",
+    "code": "iepg1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?iepg1=0-5",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/iepg1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 9,
+    "subject": "Vocational",
+    "title": "Employability Skill",
+    "code": "iees1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?iees1=0-5",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/iees1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 9,
+    "subject": "Vocational",
+    "title": "Animal Health Workers (Agriculture)",
+    "code": "ievw1",
+    "count": 4,
+    "source": "https://ncert.nic.in/textbook.php?ievw1=0-4",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ievw1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 9,
+    "subject": "Vocational",
+    "title": "Hand Embroiderer",
+    "code": "ievh1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?ievh1=0-5",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/ievh1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 10,
+    "subject": "English",
+    "title": "First Flight",
+    "code": "jeff1",
+    "count": 9,
+    "source": "https://ncert.nic.in/textbook.php?jeff1=0-9",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jeff1ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "English",
+    "title": "Foot Prints Without feet Supp. Reader",
+    "code": "jefp1",
+    "count": 9,
+    "source": "https://ncert.nic.in/textbook.php?jefp1=0-9",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jefp1ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "English",
+    "title": "Words and Expressions  2",
+    "code": "jewe2",
+    "count": 9,
+    "source": "https://ncert.nic.in/textbook.php?jewe2=0-9",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jewe2ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "Health and Physical Education",
+    "title": "Health and Physical Education",
+    "code": "jehp1",
+    "count": 13,
+    "source": "https://ncert.nic.in/textbook.php?jehp1=0-13",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jehp1ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "Hindi",
+    "title": "Sparsh",
+    "code": "jhsp1",
+    "count": 14,
+    "source": "https://ncert.nic.in/textbook.php?jhsp1=0-14",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jhsp1ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "Hindi",
+    "title": "Kshitij-2",
+    "code": "jhks1",
+    "count": 12,
+    "source": "https://ncert.nic.in/textbook.php?jhks1=0-12",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jhks1ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "Hindi",
+    "title": "Kritika",
+    "code": "jhkr1",
+    "count": 3,
+    "source": "https://ncert.nic.in/textbook.php?jhkr1=0-3",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jhkr1ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "Hindi",
+    "title": "Sanchayan Bhag-2",
+    "code": "jhsy1",
+    "count": 3,
+    "source": "https://ncert.nic.in/textbook.php?jhsy1=0-3",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jhsy1ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Mathematics",
+    "code": "jemh1",
+    "count": 14,
+    "source": "https://ncert.nic.in/textbook.php?jemh1=0-14",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jemh1ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "Science",
+    "title": "Science",
+    "code": "jesc1",
+    "count": 13,
+    "source": "https://ncert.nic.in/textbook.php?jesc1=0-13",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jesc1ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "Social Science",
+    "title": "Contemporary India ",
+    "code": "jess1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?jess1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jess1ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "Social Science",
+    "title": "Understanding Economic Development",
+    "code": "jess2",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?jess2=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jess2ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "Social Science",
+    "title": "India and the Contemporary World-II ",
+    "code": "jess3",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?jess3=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jess3ps.pdf"
+  },
+  {
+    "grade": 10,
+    "subject": "Social Science",
+    "title": "Democratic Politics",
+    "code": "jess4",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?jess4=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/jess4ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Accountancy",
+    "title": "Accountancy-II",
+    "code": "keac2",
+    "count": 2,
+    "source": "https://ncert.nic.in/textbook.php?keac2=0-2",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/keac2ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Accountancy",
+    "title": "Financial Accounting-I",
+    "code": "keac1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?keac1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/keac1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Biology",
+    "title": "Biology",
+    "code": "kebo1",
+    "count": 19,
+    "source": "https://ncert.nic.in/textbook.php?kebo1=0-19",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kebo1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Business Studies",
+    "title": "Business Studies",
+    "code": "kebs1",
+    "count": 11,
+    "source": "https://ncert.nic.in/textbook.php?kebs1=0-11",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kebs1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Chemistry",
+    "title": "Chemistry Part II",
+    "code": "kech2",
+    "count": 3,
+    "source": "https://ncert.nic.in/textbook.php?kech2=0-3",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kech2ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Chemistry",
+    "title": "Chemistry Part-I",
+    "code": "kech1",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?kech1=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kech1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Computer Science",
+    "title": "Computer Science",
+    "code": "kecs1",
+    "count": 11,
+    "source": "https://ncert.nic.in/textbook.php?kecs1=0-11",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kecs1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Economics",
+    "title": "Indian Economic Development",
+    "code": "keec1",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?keec1=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/keec1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Economics",
+    "title": "Statistics for Economics",
+    "code": "kest1",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?kest1=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kest1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "English",
+    "title": "Woven Words",
+    "code": "keww1",
+    "count": 27,
+    "source": "https://ncert.nic.in/textbook.php?keww1=0-27",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/keww1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "English",
+    "title": "Snapshots Suppl.Reader English",
+    "code": "kesp1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?kesp1=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kesp1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "English",
+    "title": "Hornbill",
+    "code": "kehb1",
+    "count": 14,
+    "source": "https://ncert.nic.in/textbook.php?kehb1=0-14",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kehb1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Geography",
+    "title": "India Physical Environment",
+    "code": "kegy1",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?kegy1=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kegy1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Geography",
+    "title": "Fundamental of Physical Geography",
+    "code": "kegy2",
+    "count": 14,
+    "source": "https://ncert.nic.in/textbook.php?kegy2=0-14",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kegy2ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Geography",
+    "title": "Pratical Work in Geography",
+    "code": "kegy3",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?kegy3=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kegy3ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Health and Physical Education",
+    "title": "Health and Physical Education",
+    "code": "kehp1",
+    "count": 11,
+    "source": "https://ncert.nic.in/textbook.php?kehp1=0-11",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kehp1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Hindi",
+    "title": "Aroh",
+    "code": "khar1",
+    "count": 16,
+    "source": "https://ncert.nic.in/textbook.php?khar1=0-16",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/khar1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Hindi",
+    "title": "Antra",
+    "code": "khat1",
+    "count": 16,
+    "source": "https://ncert.nic.in/textbook.php?khat1=0-16",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/khat1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Hindi",
+    "title": "Antral",
+    "code": "khan1",
+    "count": 2,
+    "source": "https://ncert.nic.in/textbook.php?khan1=0-2",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/khan1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Hindi",
+    "title": "Vitan",
+    "code": "khvt1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?khvt1=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/khvt1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "History",
+    "title": "Themes in World History",
+    "code": "kehs1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?kehs1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kehs1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Home Science",
+    "title": "Human Ecology and Family Sciences Part I ",
+    "code": "kehe1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?kehe1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kehe1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Home Science",
+    "title": "Human Ecology and Family Sciences Part II ",
+    "code": "kehe2",
+    "count": 4,
+    "source": "https://ncert.nic.in/textbook.php?kehe2=0-4",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kehe2ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Informatics Practices",
+    "title": "Informatics Practices",
+    "code": "keip1",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?keip1=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/keip1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Mathematics",
+    "title": "Mathematics",
+    "code": "kemh1",
+    "count": 14,
+    "source": "https://ncert.nic.in/textbook.php?kemh1=0-14",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kemh1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Physics",
+    "title": "Physics Part-I",
+    "code": "keph1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?keph1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/keph1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Physics",
+    "title": "Physics Part-II",
+    "code": "keph2",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?keph2=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/keph2ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Political Science",
+    "title": "Political Theory",
+    "code": "keps1",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?keps1=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/keps1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Political Science",
+    "title": "India Constitution at Work",
+    "code": "keps2",
+    "count": 10,
+    "source": "https://ncert.nic.in/textbook.php?keps2=0-10",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/keps2ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Psychology",
+    "title": "Introduction to Psychology",
+    "code": "kepy1",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?kepy1=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kepy1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Sociology",
+    "title": "Understanding Society",
+    "code": "kesy2",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?kesy2=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kesy2ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Sociology",
+    "title": "Introducing Sociology",
+    "code": "kesy1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?kesy1=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kesy1ps.pdf"
+  },
+  {
+    "grade": 11,
+    "subject": "Vocational",
+    "title": "Floriculturist- Protected Cultivation",
+    "code": "kepc1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?kepc1=0-5",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kepc1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 11,
+    "subject": "Vocational",
+    "title": "Floriculturist",
+    "code": "keoc1",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?keoc1=0-6",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/keoc1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 11,
+    "subject": "Vocational",
+    "title": "Vision Technician",
+    "code": "kevt1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?kevt1=0-7",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kevt1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 11,
+    "subject": "Vocational",
+    "title": "General Duty Assistant",
+    "code": "keda1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?keda1=0-5",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/keda1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 11,
+    "subject": "Vocational",
+    "title": "Floriculturist",
+    "code": "kefc1",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?kefc1=0-6",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kefc1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 11,
+    "subject": "Vocational",
+    "title": "Dairy Farmer Enterpreneur",
+    "code": "kedf1",
+    "count": 4,
+    "source": "https://ncert.nic.in/textbook.php?kedf1=0-4",
+    "status": "failed",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/kedf1ps.pdf",
+    "error": "Not PDF: 200 text/html; charset=utf-8"
+  },
+  {
+    "grade": 12,
+    "subject": "Accountancy",
+    "title": "Computerised Accounting System",
+    "code": "leca1",
+    "count": 4,
+    "source": "https://ncert.nic.in/textbook.php?leca1=0-4",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/leca1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Accountancy",
+    "title": "Accountancy-I",
+    "code": "leac1",
+    "count": 4,
+    "source": "https://ncert.nic.in/textbook.php?leac1=0-4",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/leac1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Accountancy",
+    "title": "Accountancy Part-II",
+    "code": "leac2",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?leac2=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/leac2ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Biology",
+    "title": "Biology",
+    "code": "lebo1",
+    "count": 13,
+    "source": "https://ncert.nic.in/textbook.php?lebo1=0-13",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lebo1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Business Studies",
+    "title": "Business Studies-I",
+    "code": "lebs1",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?lebs1=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lebs1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Business Studies",
+    "title": "Business Studies-II",
+    "code": "lebs2",
+    "count": 3,
+    "source": "https://ncert.nic.in/textbook.php?lebs2=0-3",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lebs2ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Chemistry",
+    "title": "Chemistry-I",
+    "code": "lech1",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?lech1=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lech1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Chemistry",
+    "title": "Chemistry-II",
+    "code": "lech2",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?lech2=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lech2ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Computer Science",
+    "title": "Computer Science",
+    "code": "lecs1",
+    "count": 13,
+    "source": "https://ncert.nic.in/textbook.php?lecs1=0-13",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lecs1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Economics",
+    "title": "Introductory Macroeconomics",
+    "code": "leec1",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?leec1=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/leec1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Economics",
+    "title": "Introductory Microeconomics",
+    "code": "leec2",
+    "count": 5,
+    "source": "https://ncert.nic.in/textbook.php?leec2=0-5",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/leec2ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "English",
+    "title": "Flamingo",
+    "code": "lefl1",
+    "count": 13,
+    "source": "https://ncert.nic.in/textbook.php?lefl1=0-13",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lefl1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "English",
+    "title": "Vistas",
+    "code": "levt1",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?levt1=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/levt1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "English",
+    "title": "Kaliedoscope",
+    "code": "lekl1",
+    "count": 21,
+    "source": "https://ncert.nic.in/textbook.php?lekl1=0-21",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lekl1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Geography",
+    "title": "India -People And Economy",
+    "code": "legy2",
+    "count": 9,
+    "source": "https://ncert.nic.in/textbook.php?legy2=0-9",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/legy2ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Geography",
+    "title": "Practical Work in Geography Part II",
+    "code": "legy3",
+    "count": 4,
+    "source": "https://ncert.nic.in/textbook.php?legy3=0-4",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/legy3ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Geography",
+    "title": "Fundamentals of Human Geography",
+    "code": "legy1",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?legy1=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/legy1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Hindi",
+    "title": "Vitan",
+    "code": "lhvt1",
+    "count": 3,
+    "source": "https://ncert.nic.in/textbook.php?lhvt1=0-3",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lhvt1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Hindi",
+    "title": "Antra",
+    "code": "lhat1",
+    "count": 21,
+    "source": "https://ncert.nic.in/textbook.php?lhat1=0-21",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lhat1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Hindi",
+    "title": "Antral Bhag 2",
+    "code": "lhan1",
+    "count": 3,
+    "source": "https://ncert.nic.in/textbook.php?lhan1=0-3",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lhan1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Hindi",
+    "title": "Aroh",
+    "code": "lhar1",
+    "count": 15,
+    "source": "https://ncert.nic.in/textbook.php?lhar1=0-15",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lhar1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "History",
+    "title": "Themes in Indian History-I",
+    "code": "lehs1",
+    "count": 4,
+    "source": "https://ncert.nic.in/textbook.php?lehs1=0-4",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lehs1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "History",
+    "title": "Themes in Indian History-III",
+    "code": "lehs3",
+    "count": 4,
+    "source": "https://ncert.nic.in/textbook.php?lehs3=0-4",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lehs3ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "History",
+    "title": "Themes in Indian History-II",
+    "code": "lehs2",
+    "count": 4,
+    "source": "https://ncert.nic.in/textbook.php?lehs2=0-4",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lehs2ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Home Science",
+    "title": "Human Ecology and Family Sciences Part I ",
+    "code": "lehe1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?lehe1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lehe1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Home Science",
+    "title": "Human Ecology and Family Sciences Part II ",
+    "code": "lehe2",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?lehe2=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lehe2ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Informatics Practices",
+    "title": "Informatics Practices",
+    "code": "leip1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?leip1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/leip1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Mathematics",
+    "title": "Mathematics Part-I",
+    "code": "lemh1",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?lemh1=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lemh1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Mathematics",
+    "title": "Mathematics Part-II",
+    "code": "lemh2",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?lemh2=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lemh2ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Physics",
+    "title": "Physics Part-II",
+    "code": "leph2",
+    "count": 6,
+    "source": "https://ncert.nic.in/textbook.php?leph2=0-6",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/leph2ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Physics",
+    "title": "Physics Part-I",
+    "code": "leph1",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?leph1=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/leph1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Political Science",
+    "title": "Politics in India Since Independence",
+    "code": "leps2",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?leps2=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/leps2ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Political Science",
+    "title": "Contemporary World Politics",
+    "code": "leps1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?leps1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/leps1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Psychology",
+    "title": "Psychology",
+    "code": "lepy1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?lepy1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lepy1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Sociology",
+    "title": "Indian Society",
+    "code": "lesy1",
+    "count": 7,
+    "source": "https://ncert.nic.in/textbook.php?lesy1=0-7",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lesy1ps.pdf"
+  },
+  {
+    "grade": 12,
+    "subject": "Sociology",
+    "title": "Social Change and Development in India",
+    "code": "lesy2",
+    "count": 8,
+    "source": "https://ncert.nic.in/textbook.php?lesy2=0-8",
+    "status": "downloaded",
+    "pdfSource": "https://ncert.nic.in/textbook/pdf/lesy2ps.pdf"
+  }
+]

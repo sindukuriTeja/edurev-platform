@@ -1,0 +1,176 @@
+/* Self-contained subject reader; original books are never replaced by lesson notes. */
+(function () {
+    'use strict';
+    const esc = x => String(x == null ? '' : x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const topicName = topic => typeof topic==='string'?topic:topic.topic||topic.title||'';
+    const el = id => document.getElementById(id);
+    let current=null, previousFocus=null, fontSize=18;
+    const sessionPdfs=new Map(), downloadedPdfs=new Map();
+    let pdfRequest=0, pdfAbort=null;
+    function getSubject(key) {return typeof fullSyllabus!=='undefined'?fullSyllabus[key]:null;}
+    function bookFile(key,chapter) {
+        const subject=getSubject(key);
+        if(subject?.academicYear==='2026–27' && /^https?:$/.test(window.location.protocol))return {file:'api/ncert-pdf?file='+chapter.bookCode+String(chapter.pdfIndex).padStart(2,'0')+'.pdf',remote:true,edition:chapter.bookTitle+' · '+subject.academicYear};
+        const entry=(window.TEXTBOOK_LIBRARY||{})[key];
+        const file=entry&&entry.chapters&&entry.chapters[chapter.no];
+        if(!file||file.title.trim().toLowerCase()!==chapter.title.trim().toLowerCase())return null;
+        return file;
+    }
+    function format(content) {
+        return String(content||'').split(/\r?\n/).filter(line=>!/^\*\*(Board|Textbook Reference):/.test(line)).map(line=>{
+            const safe=esc(line).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');
+            if(!line.trim())return '';
+            if(/^\*\*[^*]+\*\*:?$/.test(line.trim()))return `<h3>${safe}</h3>`;
+            return `<p>${safe}</p>`;
+        }).join('');
+    }
+    function contentFor(key,chapter,ti) {
+        const subject=getSubject(key),topic=topicName(chapter.topics[ti]);
+        const resources=generateTopicResources(topic,chapter,key,ti);
+        const kind=SubjectActivities.category(key,subject.title);
+        const illustration=ActivityVisuals.guide({t:topic,c:chapter.title},kind).html;
+        return `<header><span class="reader-kicker">EduLearn lesson notes · ${esc(subject.title)}</span><h2>${esc(topic)}</h2><p>${chapter.bookTitle ? esc(chapter.bookTitle) + " · " : ""}${chapter.bookSection ? esc(chapter.bookSection) + " · " : ""}Chapter ${esc(chapter.bookChapterNo||chapter.no)} · ${esc(chapter.title)}</p></header>
+            <p class="reader-attribution">These are the website’s supplementary lesson notes, not the original published textbook.</p>
+            ${illustration}<section aria-label="Chapter concepts"><h3>Chapter concepts</h3><ul>${(chapter.concepts||[]).map(c=>`<li>${esc(c)}</li>`).join('')}</ul></section>
+            <section class="reader-explanation" aria-label="Lesson explanation">${format(resources.textbook.content)}</section>`;
+    }
+    function renderContents() {
+        const subject=getSubject(current.key);
+        el('textbookContents').innerHTML=subject.chapters.map((ch,ci)=>`<details ${ci===current.ci?'open':''}><summary>${esc(ch.bookChapterNo||ch.no)}. ${esc(ch.title)}${ch.bookTitle ? " · " + esc(ch.bookTitle) : ""}</summary>${(ch.topics||[]).map((topic,ti)=>`<button type="button" data-reader-chapter="${ci}" data-reader-topic="${ti}" ${ci===current.ci&&ti===current.ti?'aria-current="page"':''}>${esc(topicName(topic))}</button>`).join('')}</details>`).join('');
+    }
+    function showNotes() {
+        pdfRequest++; if(pdfAbort){pdfAbort.abort();pdfAbort=null;}
+        el('textbookOriginalFrame').src='about:blank';
+        el('textbookOriginal').hidden=true;
+        el('textbookLesson').hidden=false;
+        el('textbookNotesTab').setAttribute('aria-pressed','true');
+        el('textbookPdfTab').setAttribute('aria-pressed','false');
+        el('textbookReaderMessage').textContent='Reading the website’s supplementary lesson notes. Use Original PDF to read an available chapter inside the website.';
+    }
+    async function showOriginal() {
+        if(!current)return;
+        const subject=getSubject(current.key),chapter=subject.chapters[current.ci];
+        const imported=sessionPdfs.get(`${current.key}:${chapter.no}`),published=bookFile(current.key,chapter);
+        if(!imported&&!published)return;
+        const frame=el('textbookOriginalFrame');
+        const page=imported?1:published&&published.topicPages&&published.topicPages[current.ti]||1;
+        let pdfUrl=imported?imported.url:new URL(published.file,document.baseURI).href;
+        if(published?.remote&&!imported){
+            const request=++pdfRequest;
+            if(pdfAbort)pdfAbort.abort();pdfAbort=new AbortController();
+            el('textbookReaderMessage').textContent='Loading the original NCERT chapter. The first download can take a moment.';
+            try{
+                if(!downloadedPdfs.has(pdfUrl)){
+                    const response=await fetch(pdfUrl,{signal:pdfAbort.signal});
+                    if(!response.ok)throw Error('The official chapter is temporarily unavailable. Select Original PDF to retry.');
+                    const blob=await response.blob();
+                    if(await blob.slice(0,5).text()!=='%PDF-')throw Error('The source did not return a PDF. Select Original PDF to retry.');
+                    if(request!==pdfRequest||!current)return;
+                    downloadedPdfs.set(pdfUrl,URL.createObjectURL(blob));
+                }
+                if(request!==pdfRequest||!current)return;
+                pdfUrl=downloadedPdfs.get(pdfUrl);
+            }catch(error){if(request===pdfRequest&&error.name!=='AbortError')el('textbookReaderMessage').textContent=error.message;return;}
+        }
+        frame.src=pdfUrl+`#page=${page}&view=FitH`;
+        el('textbookOriginal').hidden=false;
+        el('textbookLesson').hidden=true;
+        el('textbookNotesTab').setAttribute('aria-pressed','false');
+        el('textbookPdfTab').setAttribute('aria-pressed','true');
+        el('textbookReaderMessage').textContent=imported?`Reading your selected PDF: ${imported.name}. It stays in this browser session.`:`Original chapter PDF · ${published.edition}. ${published.remote?"Loaded from NCERT into this website’s reader.":"This file is bundled with the website."}`;
+    }
+    function render(preferOriginal=false) {
+        const subject=getSubject(current.key),chapter=subject.chapters[current.ci];
+        current.ti=Math.min(Math.max(0,current.ti),chapter.topics.length-1);
+        el('pdfViewerTitle').textContent=`${subject.title} · ${chapter.title}`;
+        el('textbookLesson').innerHTML=contentFor(current.key,chapter,current.ti);
+        el('textbookLesson').style.fontSize=fontSize+'px';
+        const hasPdf=!!bookFile(current.key,chapter)||sessionPdfs.has(`${current.key}:${chapter.no}`);
+        el('textbookPdfTab').hidden=!hasPdf;
+        el('textbookReaderPosition').textContent=`Chapter ${current.ci+1} of ${subject.chapters.length} · Topic ${current.ti+1} of ${chapter.topics.length}`;
+        el('textbookPrevious').disabled=current.ci===0&&current.ti===0;
+        el('textbookNext').disabled=current.ci===subject.chapters.length-1&&current.ti===chapter.topics.length-1;
+        renderContents();
+        showNotes();
+        if(preferOriginal&&hasPdf)showOriginal();
+        el('textbookReadingPane').scrollTop=0;
+    }
+    function open(key,chNo,ti=0) {
+        const subject=getSubject(key);
+        if(!subject||!subject.chapters.length)return;
+        if(el('pdfViewerModal').classList.contains('active')&&!current)PdfViewer.close();
+        previousFocus=document.activeElement;
+        const ci=subject.chapters.findIndex(ch=>String(ch.no)===String(chNo));
+        current={key,ci:ci<0?0:ci,ti:Number(ti)||0};
+        el('pdfViewerFrame').src='about:blank';
+        el('pdfViewerFrame').hidden=true;
+        el('pdfViewerSourceCard').hidden=true;
+        el('pdfViewerModal').classList.add('active','reader-mode');
+        document.body.style.overflow='hidden';
+        render(true);
+        el('textbookNotesTab').focus();
+    }
+    function close() {
+        for(const url of downloadedPdfs.values())URL.revokeObjectURL(url);downloadedPdfs.clear();
+        pdfRequest++; if(pdfAbort){pdfAbort.abort();pdfAbort=null;}
+        el('textbookOriginalFrame').src='about:blank';
+        el('textbookLesson').innerHTML='';
+        el('textbookContents').innerHTML='';
+        el('pdfViewerModal').classList.remove('active','reader-mode');
+        document.body.style.overflow=document.querySelector('.modal.active')?'hidden':'';
+        current=null;
+        if(previousFocus&&previousFocus.isConnected)previousFocus.focus();
+    }
+    function move(direction) {
+        if(!current)return;
+        const subject=getSubject(current.key);
+        let ci=current.ci,ti=current.ti+direction;
+        if(ti<0&&ci>0){ci--;ti=subject.chapters[ci].topics.length-1;}
+        else if(ti>=subject.chapters[ci].topics.length&&ci+1<subject.chapters.length){ci++;ti=0;}
+        else if(ti<0||ti>=subject.chapters[ci].topics.length)return;
+        const preferOriginal=!el('textbookOriginal').hidden;
+        current.ci=ci;current.ti=ti;render(preferOriginal);
+    }
+    async function importPdf(event) {
+        const file=event.target.files&&event.target.files[0];
+        event.target.value='';
+        if(!file||!current)return;
+        const target={...current};
+        try {
+            const magic=new TextDecoder().decode(await file.slice(0,5).arrayBuffer());
+            if(magic!=='%PDF-')throw Error('Please select an actual PDF file.');
+            const chapter=getSubject(target.key).chapters[target.ci];
+            const id=`${target.key}:${chapter.no}`;
+            const old=sessionPdfs.get(id);if(old)URL.revokeObjectURL(old.url);
+            sessionPdfs.set(id,{url:URL.createObjectURL(file),name:file.name});
+            if(current&&current.key===target.key&&current.ci===target.ci)render(true);
+        }catch(error){el('textbookReaderMessage').textContent=error.message||'The PDF could not be opened.';}
+    }
+    function resourceButton(resource) {
+        const source=resource.source||{};
+        if(!source.subjectKey||!getSubject(source.subjectKey))return '<p class="textbook-source-note">No lesson is available for this selection.</p>';
+        const subject=getSubject(source.subjectKey),chapter=subject.chapters.find(ch=>String(ch.no)===String(source.chNo));
+        return `<button type="button" class="pdf-download-btn textbook-reader-open" data-reader-subject="${esc(source.subjectKey)}" data-reader-chapter-no="${esc(source.chNo)}" data-reader-topic-index="${esc(source.ti)}">📖 ${chapter&&bookFile(source.subjectKey,chapter)?'Read textbook PDF':'Read lesson notes'} in website</button>`;
+    }
+    function init() {
+        document.addEventListener('click',event=>{
+            const openButton=event.target.closest('.textbook-reader-open');
+            if(openButton){open(openButton.dataset.readerSubject,openButton.dataset.readerChapterNo,openButton.dataset.readerTopicIndex);return;}
+            const topicButton=event.target.closest('[data-reader-chapter][data-reader-topic]');
+            if(topicButton&&current){const preferOriginal=!el('textbookOriginal').hidden;current.ci=Number(topicButton.dataset.readerChapter);current.ti=Number(topicButton.dataset.readerTopic);render(preferOriginal);}
+        });
+        el('textbookNotesTab').addEventListener('click',showNotes);
+        el('textbookPdfTab').addEventListener('click',showOriginal);
+        el('textbookPrevious').addEventListener('click',()=>move(-1));
+        el('textbookNext').addEventListener('click',()=>move(1));
+        el('textbookPdfInput').addEventListener('change',importPdf);
+        el('textbookFontDown').addEventListener('click',()=>{fontSize=Math.max(14,fontSize-2);el('textbookLesson').style.fontSize=fontSize+'px';});
+        el('textbookFontUp').addEventListener('click',()=>{fontSize=Math.min(28,fontSize+2);el('textbookLesson').style.fontSize=fontSize+'px';});
+        if(window.location){
+            const params=new URL(window.location.href).searchParams;
+            if(params.has('textbook'))open(params.get('textbook'),params.get('chapter')||1,params.get('topic')||0);
+        }
+    }
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+    window.TextbookReader={open,close,resourceButton,contentFor,bookFile,move};
+})();

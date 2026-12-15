@@ -56,7 +56,7 @@ A comprehensive education platform with curriculum syllabus for multiple boards 
 2. Select a board tab (CBSE, ICSE, State Boards, Olympiads, or IB World School)
 3. Click on a class card to view subjects
 4. Click on a subject chip to see chapter-wise syllabus with topics and concepts
-5. Click a chapter to expand its topics, then click a topic to view its **7 learning resources**:
+5. Click a chapter to expand its topics, then click a topic to view its **8 learning resources**:
    - 📚 **Textbook** — topic explanation and key concepts
    - ✍️ **Practice Questions** — 5 questions per topic
    - ✅ **Practice Solutions** — model answers
@@ -64,10 +64,11 @@ A comprehensive education platform with curriculum syllabus for multiple boards 
    - 🔑 **Worksheet Solutions** — model answers
    - 🧠 **Quiz** — 5 interactive MCQs (click to check answers)
    - 📄 **Test** — chapter test paper outline
+   - 🎯 **Activity** — topic practice with visual guides, examples, a timer, and progress tracking. Written responses without an answer key are not automatically graded.
 
 ## Resource System
 
-Each topic in ICSE subjects generates a complete learning module with the 7 resource types above. Resources are generated dynamically using curriculum-aligned templates based on subject type (Math, Science, English, Hindi, Social, Computer). The `resources.js` file contains the generation engine with subject-specific templates.
+Each topic in ICSE subjects generates a complete learning module with the 8 resource types above. Resources are generated dynamically using curriculum-aligned templates based on subject type (Math, Science, English, Hindi, Social, Computer). The `resources.js` file contains the generation engine with subject-specific templates.
 
 **Coverage:** All 81 ICSE/ISC subjects × 741 chapters × 1,406 topics = full resource generation across the entire ICSE board.
 
@@ -83,3 +84,10 @@ Then visit `http://127.0.0.1:8091/`
 ## License
 
 This project is for educational purposes.
+
+
+## CBSE 2026–27 catalogue update
+
+Run `node --use-system-ca preview-server.cjs` from this directory, then open http://127.0.0.1:8091/. The local server enables original NCERT chapters in the website’s reader; the first request downloads the chapter. Requires Node.js and curl.exe on Windows.
+
+See [curriculum-audit/REPORT.md](curriculum-audit/REPORT.md) for coverage, official sources, checks and content limitations. This is an available core-course catalogue; supplementary practice is not a complete NCERT answer key.
