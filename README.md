@@ -100,3 +100,10 @@ The source repository remains private. Static website assets are deployed separa
 Run `node scripts/build-pages.cjs` with no existing dist-pages directory to export the public assets. Research downloads, audit metadata, server code and source history are excluded. Publish the generated files to the deployment repository main branch; GitHub Pages builds from its root.
 
 GitHub Pages does not run the local Node PDF proxy. On the live site, students can read notes, open original chapters using official links, or import a downloaded PDF into the in-site reader. Classes, topic resources, quizzes and activities run in the browser.
+
+
+### In-site PDF reader update
+
+Textbook actions now stay in the website. Attached PDF files are used before the local server. The live reader supports an individual PDF or a matching textbook folder, with no upload. The folder reader is tested against all 843 CBSE chapter filename mappings. This does not mean that all original books are publicly hosted: missing originals are clearly identified. Automatic originals for every visitor require publishable PDF files attached to the project.
+
+Refresh an existing managed dist-pages export with `node scripts/build-pages.cjs`, then commit and push that deployment repository. Its .nojekyll marker identifies the managed output directory; the build never deletes its Git history.

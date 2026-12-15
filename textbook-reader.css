@@ -37,3 +37,5 @@
     .textbook-original { height: 70vh; }
     .textbook-reader-toolbar { padding: 8px; gap: 6px; }
 }
+
+.textbook-folder-controls{display:flex;gap:16px;align-items:center;padding:10px 18px;background:#fff;border-bottom:1px solid #dce5ef}.textbook-folder-controls p{font-size:.78rem;color:#526278;line-height:1.6;margin:0}.textbook-folder-controls .reader-import-label{flex-shrink:0}@media(max-width:750px){.textbook-folder-controls{align-items:flex-start;flex-direction:column;gap:6px;padding:8px}}

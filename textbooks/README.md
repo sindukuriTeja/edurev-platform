@@ -16,3 +16,9 @@ Original PDFs and supplementary EduLearn lesson notes are separate tabs. A lesso
 Copy an authorised PDF under textbooks/ and add an exact subject/chapter title mapping to textbook-library.js. The rest of the original textbook files are not included in this repository. Commercial or unavailable books are not fabricated from lesson notes.
 
 You can also choose a PDF through the reader's file control to read it in the current browser session. This does not upload it or permanently add it to the website.
+
+## Live-site PDF folder reader
+
+The live reader can open an individual PDF, or connect a whole local folder without uploading its contents. Chapter filenames matching NCERT book code plus PDF index (for example aejm101.pdf and iemh201.pdf) are matched across the current CBSE catalogue. Other subjects can use subjectKey_chN.pdf. Whole-book files can use bookCode.pdf or subjectKey.pdf; these open the full PDF and do not imply a verified chapter page offset. Ambiguous duplicate filenames are skipped. Files remain available only for the current browser session.
+
+A local proxy does not run on GitHub Pages. To make originals load automatically for every visitor, attach PDF files you are permitted to publish in textbook-library.js and include them in the public deployment. Publisher pages and missing files are not treated as original textbooks.

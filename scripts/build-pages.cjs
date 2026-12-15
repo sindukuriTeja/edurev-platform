@@ -1,8 +1,8 @@
 /* Export only public website assets, leaving research files and server code out. */
 const fs=require('fs'),path=require('path'),vm=require('vm');
 const root=path.resolve(__dirname,'..'),out=path.join(root,'dist-pages');
-if(fs.existsSync(out))throw Error('dist-pages already exists. Export into a clean directory to avoid including stale files.');
-fs.mkdirSync(out);
+if(fs.existsSync(out)&&!fs.existsSync(path.join(out,'.nojekyll')))throw Error('Refusing to overwrite an unrelated output directory.');
+fs.mkdirSync(out,{recursive:true});
 const files=new Set(['index.html']);
 function add(relative){
     const name=relative.split(/[?#]/)[0];if(!name||/^(?:https?:|data:|about:|mailto:)/.test(name))return;
