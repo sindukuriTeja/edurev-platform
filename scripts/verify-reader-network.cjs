@@ -16,7 +16,7 @@ const pdf=()=>({ok:true,blob:async()=>new Blob(['%PDF-1.7\nreader test stub\n%%E
     c.location.hostname='sindukuriteja.github.io';
     assert.equal(c.TextbookReader.bookFile('cbse_math_1',vm.runInContext('fullSyllabus.cbse_math_1.chapters[0]',c)),null);
     assert.ok(!c.TextbookReader.resourceButton({source:{subjectKey:'cbse_math_1',chNo:1,ti:0}}).includes('target="_blank"'));
-    c.TextbookReader.open('cbse_math_1',1);assert.equal(pending.length,0);assert.equal(node('textbookPdfTab').hidden,true);assert.match(node('textbookReaderMessage').textContent,/original PDF is not attached/);c.TextbookReader.close();
+    c.TextbookReader.open('cbse_math_1',1);assert.equal(pending.length,0);assert.equal(node('textbookPdfTab').hidden,true);assert.match(node('textbookReaderMessage').textContent,/original textbook PDF is not available/);c.TextbookReader.close();
     console.log('PASS: static GitHub Pages fallback does not request a nonexistent backend; reader remains inside the website and clearly identifies missing PDF attachments.');
     console.log('PASS: original-PDF loading, successful display, server failure, rejection of HTML masquerading as PDF, retry, cancellation, and stale response cleanup.');
 })().catch(error=>{console.error(error);process.exitCode=1});

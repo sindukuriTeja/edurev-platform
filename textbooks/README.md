@@ -22,3 +22,17 @@ You can also choose a PDF through the reader's file control to read it in the cu
 The live reader can open an individual PDF, or connect a whole local folder without uploading its contents. Chapter filenames matching NCERT book code plus PDF index (for example aejm101.pdf and iemh201.pdf) are matched across the current CBSE catalogue. Other subjects can use subjectKey_chN.pdf. Whole-book files can use bookCode.pdf or subjectKey.pdf; these open the full PDF and do not imply a verified chapter page offset. Ambiguous duplicate filenames are skipped. Files remain available only for the current browser session.
 
 A local proxy does not run on GitHub Pages. To make originals load automatically for every visitor, attach PDF files you are permitted to publish in textbook-library.js and include them in the public deployment. Publisher pages and missing files are not treated as original textbooks.
+
+
+## ICSE / ISC publisher textbooks
+
+The same in-site reader supports these PDFs. The published manifest is `cisce-textbook-manifest.js`; its current empty `books` array means no ICSE/ISC publisher files have been provided. It must not be populated with syllabus PDFs, generated lesson notes or unrelated NCERT books.
+
+1. Obtain the actual selected school/publisher PDFs with permission to publish them.
+2. Generate a private mapping template: `python scripts/publish-cisce-textbooks.py --template textbooks/cisce-import/books.json`.
+3. Fill the real title, edition, sourceFile, class and examination year. Remove unused school book alternatives. Confirm each unit's matching PDF page and optional topic pages. A book may map to several units; different prescribed readers can map to different units of one subject.
+4. Validate: `python scripts/publish-cisce-textbooks.py --manifest textbooks/cisce-import/books.json --check`.
+5. Prepare: run the same command without `--check`. It copies verified PDFs under `textbooks/cisce/` and builds the public manifest. Private local source paths are excluded from the public manifest.
+6. Run reader/catalogue/browser checks and `node scripts/build-pages.cjs`, then deploy the resulting assets to Pages. The builder verifies the PDF signatures and hashes and includes every mapped file. Links stay on the website's own origin and respect the GitHub project path.
+
+The importer rejects wrong class/year/title mappings, duplicates, out-of-range pages, missing or damaged PDFs and password-protected documents. A single file above 90 MiB or a collection above 850 MiB needs the PDF storage service instead of this static publishing path. It does not claim that missing source files were published.

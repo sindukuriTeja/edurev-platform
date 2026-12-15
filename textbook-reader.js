@@ -46,7 +46,7 @@
         el('textbookLesson').hidden=false;
         el('textbookNotesTab').setAttribute('aria-pressed','true');
         el('textbookPdfTab').setAttribute('aria-pressed','false');
-        el('textbookReaderMessage').textContent=isStaticHost()&&!sessionPdfs.has(`${current.key}:${getSubject(current.key).chapters[current.ci].no}`)&&!bookFile(current.key,getSubject(current.key).chapters[current.ci])?'The original PDF is not attached for this chapter. Choose your PDF or textbook folder to read it here. Files stay on your device.':'Reading the website’s supplementary lesson notes. Use Original PDF to read an available chapter inside the website.';
+        el('textbookReaderMessage').textContent=!sessionPdfs.has(`${current.key}:${getSubject(current.key).chapters[current.ci].no}`)&&!bookFile(current.key,getSubject(current.key).chapters[current.ci])?'The original textbook PDF is not available for this chapter yet. Open your PDF or textbook folder to read your copy here. Files selected from your device are not uploaded.':'Reading the website’s supplementary lesson notes. Use Original PDF to read an available chapter inside the website.';
     }
     async function showOriginal() {
         if(!current)return;
@@ -54,7 +54,7 @@
         const imported=sessionPdfs.get(`${current.key}:${chapter.no}`),published=bookFile(current.key,chapter);
         if(!imported&&!published)return;
         const frame=el('textbookOriginalFrame');
-        const page=imported?1:published&&published.topicPages&&published.topicPages[current.ti]||1;
+        const page=imported?1:published&&published.topicPages&&published.topicPages[current.ti]||published&&published.startPage||1;
         let pdfUrl=imported?imported.url:new URL(published.file,document.baseURI).href;
         if(published?.remote&&published.rangeReader&&!imported){
             const request=++pdfRequest;if(pdfAbort)pdfAbort.abort();pdfAbort=new AbortController();
@@ -84,7 +84,7 @@
         el('textbookLesson').hidden=true;
         el('textbookNotesTab').setAttribute('aria-pressed','false');
         el('textbookPdfTab').setAttribute('aria-pressed','true');
-        el('textbookReaderMessage').textContent=imported?`Reading your selected PDF: ${imported.name}${imported.scope==='book'?' (whole book)':''}. It stays in this browser session.`:`Original chapter PDF · ${published.edition}. ${published.remote?"Loaded from NCERT into this website’s reader.":"This file is bundled with the website."}`;
+        el('textbookReaderMessage').textContent=imported?`Reading your selected PDF: ${imported.name}${imported.scope==='book'?' (whole book)':''}. It stays in this browser session.`:`Original ${published.scope==='book'?'textbook':'chapter'} PDF · ${published.bookTitle?published.bookTitle+' · ':''}${published.edition}. ${published.remote?"Loaded from NCERT into this website’s reader.":"This file is bundled with the website."}`;
     }
     function render(preferOriginal=false) {
         const subject=getSubject(current.key),chapter=subject.chapters[current.ci];

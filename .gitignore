@@ -20,3 +20,8 @@ dist-pages/
 curriculum-audit/cisce/sources/
 curriculum-audit/cisce/*-extraction.json
 curriculum-audit/cisce/catalogue.json
+
+# Private source locations and textbook mapping preparation
+textbooks/cisce-import/
+
+__pycache__/

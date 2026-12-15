@@ -12,8 +12,9 @@ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 for(const m of html.matchAll(/<(?:script|img|iframe)\b[^>]*\bsrc="([^"]+)"/g))add(m[1]);
 for(const m of html.matchAll(/<link\b[^>]*\bhref="([^"]+)"/g))add(m[1]);
 for(const file of files)if(file.endsWith('.css'))for(const m of fs.readFileSync(path.join(root,file),'utf8').matchAll(/url\(\s*['"]?([^)'"\s]+)['"]?\s*\)/g))if(!/^(?:https?:|data:)/.test(m[1]))add(path.join(path.dirname(file),m[1]));
-const c={window:{}};vm.createContext(c);vm.runInContext(fs.readFileSync(path.join(root,'textbook-library.js'),'utf8'),c);
+const c={window:{}};vm.createContext(c);for(const name of ['syllabus.js','syllabus-full.js','cisce-curriculum.js','textbook-library.js','cisce-textbook-manifest.js','cisce-textbook-loader.js'])vm.runInContext(fs.readFileSync(path.join(root,name),'utf8'),c,{filename:name});
 for(const book of Object.values(c.window.TEXTBOOK_LIBRARY))for(const chapter of Object.values(book.chapters))add(chapter.file);
+for(const book of c.window.CISCE_TEXTBOOK_MANIFEST.books){const file=fs.readFileSync(path.join(root,book.file));if(file.subarray(0,5).toString()!=='%PDF-'||!file.subarray(-2048).includes(Buffer.from('%%EOF'))||require('crypto').createHash('sha256').update(file).digest('hex')!==book.sha256)throw Error('Published textbook failed PDF/hash verification: '+book.file);}
 let bytes=0;
 for(const file of files){const target=path.join(out,file);fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(path.join(root,file),target);bytes+=fs.statSync(target).size;}
 fs.writeFileSync(path.join(out,'.nojekyll'),'');
