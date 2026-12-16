@@ -10,24 +10,24 @@
     },
     "icse": {
       "courses": 204,
-      "topics": 5461,
-      "matchedConcepts": 1037,
-      "detailedWalkthroughs": 664,
-      "foundationGuides": 4424
+      "topics": 5459,
+      "matchedConcepts": 1080,
+      "detailedWalkthroughs": 715,
+      "foundationGuides": 4379
     },
     "state": {
       "courses": 50,
       "topics": 1012,
-      "matchedConcepts": 284,
-      "detailedWalkthroughs": 129,
-      "foundationGuides": 728
+      "matchedConcepts": 288,
+      "detailedWalkthroughs": 135,
+      "foundationGuides": 724
     },
     "olympiad": {
       "courses": 106,
       "topics": 3993,
-      "matchedConcepts": 1562,
-      "detailedWalkthroughs": 958,
-      "foundationGuides": 2431
+      "matchedConcepts": 1570,
+      "detailedWalkthroughs": 967,
+      "foundationGuides": 2423
     },
     "ib": {
       "courses": 110,
@@ -45,7 +45,7 @@
     }
   },
   "subjectFoundations": 30,
-  "topicExplanations": 116,
+  "topicExplanations": 126,
   "checks": "Every catalogue topic has expanded notes, examples, vocabulary, recap answers; age gates, no invented literary events, idempotence and unchanged PDFs/exercises",
   "reviewedOn": "2026-12-16"
 }

@@ -47,7 +47,7 @@
  function resolve(topic,ch,course,domain,grade){
   const domains=domain==='science'?['science','physics','chemistry','biology']:domain==='astronomy'?['astronomy','physics','math']:[domain];
   const readiness=course.examCode==='ZIOZCO'?12:grade;
-  return entries.find(e=>domains.includes(e.domain)&&(!readiness||readiness>=e.min)&&e.pattern.test(topic))||null;
+  return entries.find(e=>domains.includes(e.domain)&&(!readiness||readiness>=e.min)&&(!e.max||readiness<=e.max)&&e.pattern.test(topic))||null;
  }
  window.LessonDetails={entries,resolve};
 })();

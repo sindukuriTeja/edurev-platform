@@ -1,6 +1,6 @@
 # CISCE curriculum update — 16 December 2026
 
-The website now contains 204 class/course entries, 1,385 syllabus/framework units and 5,461 topic entries across Classes 1–12. Hindi is the second-language option; Sanskrit is the third-language option in VI–VIII and an optional classical-language course in IX–XII.
+The website now contains 204 class/course entries, 1,385 syllabus/framework units and 5,459 topic entries across Classes 1–12. Hindi is the second-language option; Sanskrit is the third-language option in VI–VIII and an optional classical-language course in IX–XII.
 
 ## Edition and scope
 
@@ -39,3 +39,5 @@ An installed Chromium runner exercised real navigation, filters, answer tabs, qu
 ## Maintenance
 
 The parsers in `scripts/parse-cisce-frameworks.py` and `scripts/parse-cisce-exam-outline.py` read locally downloaded research files. `scripts/build-cisce.py` builds the runtime catalogue from their outputs and the explicit corrections/options in that script. Generated unit headings and selected topic descriptors are an index to the syllabus, not a substitute for its full text. Re-run the catalogue and browser checks after a future source revision.
+
+Class VI Biology extraction corrections and the digestion preview remapping are documented in `topic-corrections.json` and `../expanded-lesson-notes.md`.

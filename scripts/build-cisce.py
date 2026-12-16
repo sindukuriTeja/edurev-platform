@@ -5,6 +5,11 @@ root=Path(__file__).resolve().parents[1]
 audit=root/'curriculum-audit/cisce'
 framework=json.loads((audit/'framework-extraction.json').read_text(encoding='utf-8'))
 exam=json.loads((audit/'exam-outline-extraction.json').read_text(encoding='utf-8'))
+corrections=json.loads((audit/'topic-corrections.json').read_text(encoding='utf-8'))
+for chapter in framework:
+ if chapter['grade']==6 and chapter['slug']=='biology' and chapter['title'] in corrections['chapters']:
+  chapter['topics']=corrections['chapters'][chapter['title']]
+
 courses=[]
 primary='https://cisce.org/wp-content/uploads/2025/03/PrimaryCurriculum.pdf'
 upper='https://cisce.org/wp-content/uploads/2025/03/UpperPrimary.pdf'
@@ -32,7 +37,7 @@ def add(g,slug,name,chapters,source=None,**kw):
  c.update(kw)
  if g>=9:c['examYear']=2028
  for x in chapters:
-  title=tidy(x['title']);ts=list(dict.fromkeys(topic(t) for t in x.get('topics',[]) if topic(t)))
+  title=tidy(x['title']);ts=list(dict.fromkeys((tidy(t) if g==6 and slug=='biology' else topic(t)) for t in x.get('topics',[]) if topic(t)))
   ts=[t for t in ts if len(t)>3 and not re.search(r'^(?:All physical quantities|Numerical problems are included|Candidates|The following terms|To develop|To enable|Since |Note |Practical problems|Scope |Students will)',t,re.I)]
   if not ts:ts=[title]
   unit=dict(no=len(c['chapters'])+1,title=title,bookTitle='CISCE framework' if g<=8 else f'{c["boardLabel"]} syllabus · 2028',bookChapterNo=len(c['chapters'])+1,topics=ts,concepts=[],topicCoverage='curriculum unit')

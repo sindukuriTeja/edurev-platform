@@ -278,17 +278,16 @@
           "chapterNo": 3,
           "chapterTitle": "Human Body",
           "topicPages": {
-            "0": 6,
-            "2": 6,
-            "3": 6,
-            "14": 6
+            "0": 7,
+            "1": 7,
+            "2": 10
           }
         }
       ],
       "evidence": {
         "file": "inspired-science-6-18f05b0c.pdf",
         "bodyPages": [
-          6,
+          7,
           16
         ]
       }

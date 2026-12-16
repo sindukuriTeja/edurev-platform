@@ -1,7 +1,7 @@
 const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('assert/strict'),crypto=require('crypto');
 const root=path.resolve(__dirname,'..'),c={window:{},URL};vm.createContext(c);
 for(const file of ['syllabus.js','syllabus-full.js','cisce-curriculum.js','textbook-library.js','cisce-textbook-manifest.js','cisce-textbook-loader.js','cisce-publisher-pdfs.js','cisce-publisher-pdf-runtime.js'])vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),c,{filename:file});
-assert.equal(c.window.PublisherPdfs.books.length,63);assert.equal(c.window.PublisherPdfs.topicLinks,256);
+assert.equal(c.window.PublisherPdfs.books.length,63);assert.equal(c.window.PublisherPdfs.topicLinks,255);
 const sy=vm.runInContext('fullSyllabus',c),p=c.window.PublisherPdfs,hash=s=>crypto.createHash('sha256').update(s).digest('hex');let sourceChecks=0;
 for(const book of p.books){
  assert.equal(book.kind,'sample');assert.ok(book.coverageNote.includes('not a complete textbook'));assert.ok(book.mappings.length);assert.match(book.sourcePage,/^https:\/\/(?:orientblackswan|www.kopykitab)\.com\//);
@@ -18,3 +18,5 @@ const courses=c.window.CISCE_CURRICULUM.courses,rows=['class,course,linked_pdf_t
 for(const course of courses){let linked=0,total=0;for(const ch of course.chapters)for(const [ti]of ch.topics.entries()){total++;if(c.window.TEXTBOOK_LIBRARY[course.key]?.chapters[ch.no]||p.resolve(course.key,ch,ti))linked++;}if(linked)linkedCourses++;rows.push([course.grade,'"'+course.name.replace(/"/g,'""')+'"',linked,total,linked?'Verified PDF links available':'No verified public textbook PDF linked'].join(','));}
 fs.writeFileSync(path.join(root,'curriculum-audit/cisce/pdf-availability.csv'),rows.join('\n')+'\n');
 assert.equal(linkedCourses,67);console.log(JSON.stringify({result:'PASS',publisherSamples:63,completeHistoricalWorks:2,linkedCourses,topicLinks:p.topicLinks+fullTopics,originalSourceHashChecks:sourceChecks,checks:'Exact class/chapter/topic/page mapping, no unrelated topic fallbacks, publisher attribution, sample/full-text labels, real PDF bytes and unchanged source scans'}));
+
+const biology=sy.cisce_biology_6.chapters.find(ch=>ch.title==='Human Body');assert.equal(p.resolve('cisce_biology_6',biology,2).startPage,10);assert.equal(p.resolve('cisce_biology_6',biology,12),null,'Digestion preview must not be assigned to heart-health habits');

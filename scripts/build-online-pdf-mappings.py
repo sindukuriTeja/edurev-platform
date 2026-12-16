@@ -29,7 +29,12 @@ bind('inspired-science-4-d53',4,'science',r'Adaptation in Animals',r'.',5,'Inspi
 bind('inspired-science-5-e5f',5,'science',r'Work and Energy',r'.',5,'Inspired Science 5 · Work and Energy')
 bind('inspired-science-6-99e',6,'physics',r'Force',r'.',6,'Inspired Physics 6 · Force')
 bind('inspired-science-6-147',6,'chemistry',r'Matter',r'.',6,'Inspired Chemistry 6 · Matter')
-bind('inspired-science-6-18f',6,'biology',r'Human Body',r'digest|nutrition|teeth|food|alimentary',6,'Inspired Biology 6 · Digestion')
+bind('inspired-science-6-18f',6,'biology',r'Human Body',r'digest|carbohydrate|alimentary',7,'Inspired Biology 6 · Digestion')
+# Start the macronutrient digestion topic at the actual chemical-digestion pages.
+for book in books:
+ if book['id']=='inspired-science-6-18f05b0c':
+  book['mappings'][0]['topicPages']['2']=10
+
 bind('inspired-science-7-23e',7,'physics',r'Light',r'.',6,'Inspired Physics 7 · Light Energy')
 bind('inspired-science-7-dd0',7,'chemistry',r'Elements|Compounds|Mixtures',r'.',6,'Inspired Chemistry 7 · Elements, Compounds and Mixtures')
 bind('inspired-science-7-775',7,'biology',r'Plant Life',r'photosynth|transport|xylem|phloem',6,'Inspired Biology 7 · Plant Life')

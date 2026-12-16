@@ -26,3 +26,10 @@ assert.equal(c.LessonDetails.resolve('Right-angled triangles',{}, {},'math',2),n
 const detailedFixtures=[['math',8,'Angles','angles'],['math',9,'Pythagoras','triangle'],['computer',9,'Loops','loop'],['physics',9,'Reflection','reflection'],['chemistry',9,'Chemical reactions','particles'],['biology',10,'Genetics','inheritance']];
 for(const [d,g,t,k]of detailedFixtures){const n=fixture(d,g,t);assert.ok(n.detailed);assert.ok(n.diagramHTML.includes('data-diagram-kind="'+k+'"'));}
 console.log(JSON.stringify({result:'PASS',boards:counts,subjectFoundations:Object.keys(c.LessonNotes.foundations).length,topicExplanations:c.LessonNotes.concepts.length+c.LessonDetails.entries.length,checks:'Every catalogue topic has expanded notes, examples, vocabulary, recap answers; age gates, no invented literary events, idempotence and unchanged PDFs/exercises'}));
+
+const bio=syllabus.cisce_biology_6;
+assert.equal(bio.chapters.reduce((n,ch)=>n+ch.topics.length,0),46);
+for(const ch of bio.chapters)for(const [i,t]of ch.topics.entries())assert.ok(c.LessonNotes.build(t,ch,bio.key,i).matched,t);
+assert.ok(bio.chapters[2].topics.includes('Respiratory organs and their functions'));
+assert.ok(!bio.chapters.some(ch=>ch.topics.includes('system')));
+assert.ok(bio.chapters[0].topics.some(t=>t.includes('external structure and functions')));

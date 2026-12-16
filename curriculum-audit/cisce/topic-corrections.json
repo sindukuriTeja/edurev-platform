@@ -1,0 +1,73 @@
+{
+  "reviewedOn": "2026-12-16",
+  "course": "cisce_biology_6",
+  "source": "https://cisce.org/wp-content/uploads/2025/03/UpperPrimary.pdf",
+  "sourcePdfPages": [
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277
+  ],
+  "reason": "Repair clipped words, joined headings and continuation-line fragments using the source tables. Wording is a concise editorial restatement of syllabus scope. Integration/teaching-activity fragments are not separate content topics.",
+  "chapters": {
+    "Plant Life": [
+      "Leaf: external structure and functions",
+      "Simple and compound leaves",
+      "Reticulate and parallel venation",
+      "Photosynthesis, gas exchange and transpiration in leaves",
+      "Leaf modifications: tendrils, spines and scale leaves",
+      "Insectivorous plants: nutrient supply and a pitcher-plant example",
+      "Vegetative propagation from a Bryophyllum leaf",
+      "Flower: four whorls and their functions",
+      "Self-pollination and cross-pollination",
+      "Pollinating agents: wind, water and insects",
+      "Fertilization in flowering plants",
+      "Changes from flower to fruit after fertilization",
+      "Dry and fleshy fruits",
+      "Pericarp: epicarp, mesocarp and endocarp",
+      "Seed structure: cotyledon, embryo, radicle and plumule",
+      "Monocot and dicot seeds; conditions for germination"
+    ],
+    "The Cell": [
+      "Plant-cell organelles and their functions",
+      "Animal-cell organelles and their functions",
+      "Labelled diagrams of plant and animal cells",
+      "Cell wall, membrane, plastids, nucleus, vacuole and cytoplasm",
+      "Differences between plant and animal cells"
+    ],
+    "Human Body": [
+      "Digestive system: overview",
+      "Digestive organs and their functions",
+      "Digestion of carbohydrates, proteins and fats",
+      "Respiratory organs and their functions",
+      "Respiration and breathing: differences",
+      "Diaphragm and rib movements during inhalation and exhalation",
+      "Respiratory diseases: asthma, bronchitis, pneumonia and tuberculosis",
+      "Heart, blood and blood vessels",
+      "Circulation of blood",
+      "Blood components: plasma, red cells, white cells and platelets",
+      "ABO blood groups: A, B, AB and O",
+      "Blood pressure, heartbeat and pulse: concepts",
+      "Heart health: physical activity and food habits"
+    ],
+    "Health and Hygiene": [
+      "Communicable and noncommunicable diseases",
+      "Bacterial, viral, protozoal and worm-related diseases: examples",
+      "Transmission through air, water, food and insect vectors",
+      "Prevention of communicable diseases",
+      "Noncommunicable diseases: examples and risk reduction",
+      "Environmental hygiene, waste disposal and healthy habits"
+    ],
+    "Adaptation": [
+      "Habitat: meaning and examples",
+      "Adaptations: characteristics suited to a habitat",
+      "Aquatic adaptations in plants and fish",
+      "Desert adaptations in cacti and camels",
+      "Mountain adaptations in conifers and mountain goats",
+      "Adaptations for flight in birds and for life above ground in aerial plants"
+    ]
+  }
+}
