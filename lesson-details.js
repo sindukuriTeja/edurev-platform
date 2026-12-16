@@ -45,8 +45,9 @@
   if(e.title==='Light rays model direction')e.pattern=/^light$|reflection|refraction|lens|mirror/i;
  }
  function resolve(topic,ch,course,domain,grade){
-  const domains=domain==='science'?['science','physics','chemistry','biology']:[domain];
-  return entries.find(e=>domains.includes(e.domain)&&(!grade||grade>=e.min)&&e.pattern.test(topic))||null;
+  const domains=domain==='science'?['science','physics','chemistry','biology']:domain==='astronomy'?['astronomy','physics','math']:[domain];
+  const readiness=course.examCode==='ZIOZCO'?12:grade;
+  return entries.find(e=>domains.includes(e.domain)&&(!readiness||readiness>=e.min)&&e.pattern.test(topic))||null;
  }
  window.LessonDetails={entries,resolve};
 })();

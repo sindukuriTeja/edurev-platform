@@ -23,6 +23,7 @@ for(const book of Object.values(c.window.TEXTBOOK_LIBRARY))for(const chapter of 
 for(const book of c.window.CISCE_TEXTBOOK_MANIFEST.books){const file=fs.readFileSync(path.join(root,book.file));if(file.subarray(0,5).toString()!=='%PDF-'||!file.subarray(-2048).includes(Buffer.from('%%EOF'))||require('crypto').createHash('sha256').update(file).digest('hex')!==book.sha256)throw Error('Published textbook failed PDF/hash verification: '+book.file);}
 let bytes=0;
 for(const file of files){const target=path.join(out,file);fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(path.join(root,file),target);bytes+=fs.statSync(target).size;}
+const workflow=path.join(out,'.github/workflows/pages.yml');fs.mkdirSync(path.dirname(workflow),{recursive:true});fs.copyFileSync(path.join(root,'deployment/github-pages.yml'),workflow);
 fs.writeFileSync(path.join(out,'.nojekyll'),'');
 fs.writeFileSync(path.join(out,'README.md'),'# EduLearn website\n\nPublic static deployment assets. The full source project is maintained separately.\n');
 if(/(?:src|href)="\/(?!\/)/.test(html))throw Error('Root-relative links would break the GitHub Pages project path.');

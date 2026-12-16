@@ -12,8 +12,9 @@
   const t=n.title.toLowerCase();
   return /fractions/.test(t)?'fractions':/cell.*structure/.test(t)?'cell':/atomic/.test(t)?'atom':/water changes/.test(t)?'water':/circuit/.test(t)?'circuit':/perimeter/.test(t)?'rectangle':/digit.*position/.test(t)?'placevalue':/equal groups/.test(t)?'groups':/light energy and the making/.test(t)?'photosynthesis':/organisms interact/.test(t)?'foodchain':/probab/.test(t)?'probability':'concept';
  }
+ const custom={};
  function model(n){
-  const kind=profile(n);let body='',caption='',explain='';
+  const kind=profile(n);if(custom[kind])return {kind,...custom[kind](n)};let body='',caption='',explain='';
   if(kind==='fractions'){
    ['1/2 = 2/4','1/4','3/4'].forEach((s,i)=>{const y=35+i*65;for(let j=0;j<4;j++)body+=box(170+j*65,y,63,43,j<[2,1,3][i]?'#bdb4ff':'#fff');body+=label(90,y+28,s);});
    caption='The same-sized whole is divided into four equal parts: 2/4 + 1/4 = 3/4.';explain='Each shaded section is one fourth of the same whole. The denominator stays four because the size of each part stays the same.';
@@ -73,5 +74,5 @@
  function render(n,topic){
   const m=model(n);return `<figure class="lesson-diagram" data-diagram-kind="${esc(m.kind)}"><div class="lesson-diagram-heading"><span>VISUAL EXPLANATION</span><strong>${esc(n.title)}</strong></div><div class="lesson-diagram-canvas" tabindex="0" role="region" aria-label="Scrollable lesson diagram"><svg viewBox="0 0 600 260" role="img" aria-label="${esc(m.caption)}" xmlns="http://www.w3.org/2000/svg"><title>${esc(n.title)}</title><desc>${esc(m.caption)}</desc><rect width="600" height="260" rx="16" fill="#f8faff"/>${m.body}</svg></div><figcaption>${esc(m.caption)}</figcaption><details class="lesson-model-explanation"><summary>How to read this model</summary><p>${esc(m.explain)}</p><p>Selected topic: ${esc(topic)}. Models simplify information; use the lesson’s definitions and stated assumptions.</p></details></figure>`;
  }
- window.LessonDiagrams={render,model,profile};
+ window.LessonDiagrams={render,model,profile,custom};
 })();
