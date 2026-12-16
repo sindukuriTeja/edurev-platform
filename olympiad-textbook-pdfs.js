@@ -1256,6 +1256,196 @@ window.OLYMPIAD_READING_BOOKS={
       "sha256": "81cf019e2cf4a37c3bb98ddf0b7c52719a1c67511947ddf954a9eeb097b6bcd0",
       "coverageNote": "Complete historical Olympiad theory-paper collection, not a lesson textbook or a worked-solutions book. HBCSE blocks embedded viewing and reserves republication rights. The PDF remains on HBCSE.",
       "mappings": []
+    },
+    {
+      "id": "number-theory",
+      "title": "Olympiad Number Theory Through Challenging Problems",
+      "author": "Justin Stevens",
+      "url": "https://s3.amazonaws.com/aops-cdn.artofproblemsolving.com/resources/articles/olympiad-number-theory.pdf",
+      "sourcePage": "https://numbertheoryguy.com/publications/olympiad-number-theory-book/",
+      "edition": "Third edition · December 2016",
+      "kind": "preparation-textbook",
+      "embedded": true,
+      "pages": 129,
+      "sha256": "8f8f9b35e1ece79868e3ed755a9ba7807fdd44a35bda8f8570377c83c3b80ef4",
+      "coverageNote": "Complete third-edition Olympiad Number Theory textbook, still offered by the author. This is the older free third edition, not the paid fourth edition or its three-chapter sample. Supports the IOQM Number Theory unit only; other mathematical areas require separate books.",
+      "mappings": [
+        {
+          "subjectKey": "olympiad_ioqm_8",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Divisibility",
+          "page": 4,
+          "bookSection": "Divisibility"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_8",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Primes and factorisation",
+          "page": 22,
+          "bookSection": "Fundamental Theorem of Arithmetic"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_8",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "GCD and LCM",
+          "page": 23,
+          "bookSection": "GCD and LCM via prime factorisation"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_8",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Congruences",
+          "page": 38,
+          "bookSection": "Modular Arithmetic"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_8",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Diophantine equations",
+          "page": 85,
+          "bookSection": "Diophantine equations"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_9",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Divisibility",
+          "page": 4,
+          "bookSection": "Divisibility"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_9",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Primes and factorisation",
+          "page": 22,
+          "bookSection": "Fundamental Theorem of Arithmetic"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_9",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "GCD and LCM",
+          "page": 23,
+          "bookSection": "GCD and LCM via prime factorisation"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_9",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Congruences",
+          "page": 38,
+          "bookSection": "Modular Arithmetic"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_9",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Diophantine equations",
+          "page": 85,
+          "bookSection": "Diophantine equations"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_10",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Divisibility",
+          "page": 4,
+          "bookSection": "Divisibility"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_10",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Primes and factorisation",
+          "page": 22,
+          "bookSection": "Fundamental Theorem of Arithmetic"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_10",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "GCD and LCM",
+          "page": 23,
+          "bookSection": "GCD and LCM via prime factorisation"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_10",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Congruences",
+          "page": 38,
+          "bookSection": "Modular Arithmetic"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_10",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Diophantine equations",
+          "page": 85,
+          "bookSection": "Diophantine equations"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_11",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Divisibility",
+          "page": 4,
+          "bookSection": "Divisibility"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_11",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Primes and factorisation",
+          "page": 22,
+          "bookSection": "Fundamental Theorem of Arithmetic"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_11",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "GCD and LCM",
+          "page": 23,
+          "bookSection": "GCD and LCM via prime factorisation"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_11",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Congruences",
+          "page": 38,
+          "bookSection": "Modular Arithmetic"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_11",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Diophantine equations",
+          "page": 85,
+          "bookSection": "Diophantine equations"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_12",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Divisibility",
+          "page": 4,
+          "bookSection": "Divisibility"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_12",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Primes and factorisation",
+          "page": 22,
+          "bookSection": "Fundamental Theorem of Arithmetic"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_12",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "GCD and LCM",
+          "page": 23,
+          "bookSection": "GCD and LCM via prime factorisation"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_12",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Congruences",
+          "page": 38,
+          "bookSection": "Modular Arithmetic"
+        },
+        {
+          "subjectKey": "olympiad_ioqm_12",
+          "chapterTitle": "Number Theory",
+          "topicTitle": "Diophantine equations",
+          "page": 85,
+          "bookSection": "Diophantine equations"
+        }
+      ]
     }
   ],
   "sources": {

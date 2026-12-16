@@ -66,3 +66,12 @@ All 74 SOF class-course book-recommendation pages were checked. Their exact orga
 The book panel appears under Concept Explanations while preserving the twelve tabs. Unmatched topics explicitly say no verified embeddable full book is matched. A private-file reader option works without uploading the user’s PDF. Other boards retain their existing reader behaviour.
 
 `node scripts/verify-olympiad-books.cjs` validates every topic’s mapped/unmapped state, all 171 links, source hashes, page bounds, blocked-host handling, class-specific source links and metadata rejection. `node scripts/verify-olympiad-book-browser.cjs` checks actual source-hosted PDF responses, exact page jumps, attribution, unavailable-book states and mobile reader size. Research PDFs, extracted text and screenshots remain ignored; none are copied into the public deployment.
+
+
+### Additional mathematics search
+
+The author’s current page, https://numbertheoryguy.com/publications/olympiad-number-theory-book/, still links the complete third edition of Justin Stevens’ *Olympiad Number Theory Through Challenging Problems* from December 2016. The actual PDF has 129 pages. This is distinct from the currently sold 307-page fourth edition and its free three-chapter sample. The old complete edition remains on the author-linked AoPS S3 path; it is embedded directly, not copied to this deployment. Five reviewed Number Theory topic sections are linked in each IOQM Class 8–12 selection (25 additional links).
+
+Current total: five full publications in the manifest, three compatible with in-site reading, and 196 exact topic links. The other two remain external-only HBCSE books. The new textbook supplies the Number Theory unit; it does not imply coverage of IOQM Algebra, Geometry or Combinatorics, SOF workbooks, or primary classes. Those unmapped states remain explicit.
+
+A further check of SOF/MTG and HBCSE official book sources did not locate authorised complete PDFs for all remaining subject/class combinations. MTG’s current terms at https://mtg.in/user-terms-conditions/ restrict private downloads and require permission for republication. No paid or unauthorised book copies were added. Source assessment is not a claim that no other authorised edition could ever be released.
