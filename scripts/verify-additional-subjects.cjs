@@ -69,7 +69,7 @@ for(const grade of classes)for(const subject of grade.subjects){
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 for(const src of Array.from(html.matchAll(/<script[^>]+src="([^"]+)"/g),m=>m[1].split('?')[0]))assert.ok(fs.existsSync(path.join(root,src)),src);
 assert.ok(html.indexOf('cbse-curriculum-2026.js')>html.indexOf('syllabus-full.js'));
-assert.ok(html.indexOf('cbse-resources.js')<html.indexOf('resources.js'));
+assert.ok(html.indexOf('src="cbse-resources.js')<html.indexOf('src="resources.js'));
 console.log(`PASS: ${classes.length} classes, ${data.courses.length} courses, ${chapters} chapters, ${topics} topics; current-book regression fixtures; routes and legacy links; 8 resource tabs; paired answers; activity visuals; original-PDF mapping; other-board isolation.`);
 
 const required={};for(let g=1;g<=12;g++)required[g]=g<=2?['english','hindi','math','art','pe']:g<=5?['english','hindi','math','evs','art','pe']:g<=8?['english','hindi','math','science','social','sanskrit','computer','vocational','art','pe']:g<=10?['english',g===10?'hindiA':'hindi','math','science','social','it','pe']:['english','physics','chemistry','math','biology','computer','informatics','accountancy','business','economics','appliedmath','entrepreneurship','history','geography','political','psychology','sociology','legal','hindi','sanskrit','pe','finearts','home','ai'];

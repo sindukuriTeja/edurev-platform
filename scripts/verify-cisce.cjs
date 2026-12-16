@@ -5,10 +5,10 @@ const c={console,URL,location:{protocol:'http:',hostname:'localhost',hash:''},do
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8');let otherBoards;
 for(const [,src]of html.matchAll(/<script[^>]+src="([^"]+)"/g)){
  const file=src.split('?')[0];
- if(file==='cisce-curriculum.js')otherBoards=vm.runInContext('JSON.stringify({cbse:classData.cbse,state:classData.state,ib:classData.ib,olympiad:classData.olympiad})',c);
+ if(file==='cisce-curriculum.js')otherBoards=vm.runInContext('JSON.stringify({cbse:classData.cbse,state:classData.state,ib:classData.ib})',c);
  vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),c,{filename:file});
 }
-assert.equal(vm.runInContext('JSON.stringify({cbse:classData.cbse,state:classData.state,ib:classData.ib,olympiad:classData.olympiad})',c),otherBoards);
+assert.equal(vm.runInContext('JSON.stringify({cbse:classData.cbse,state:classData.state,ib:classData.ib})',c),otherBoards);
 const catalogue=c.CISCE_CURRICULUM,classes=vm.runInContext('classData.icse',c),syllabus=vm.runInContext('fullSyllabus',c);
 assert.equal(catalogue.courses.length,204);assert.equal(classes.length,12);
 const required=g=>g<=2?['english','hindi','math','evs','computer','art','pe']:g<=5?['english','hindi','math','science','social','computer','art','pe']:g<=8?['englishlanguage','englishliterature','hindi','sanskrit','math','physics','chemistry','biology','history','civics','geography','computer','art','pe']:g<=10?['englishlanguage','englishliterature','hindi','sanskrit','math','physics','chemistry','biology','history','civics','geography','computerapplications','economics','commercialstudies','environmental','skills','pe','healthpe']:['english','hindi','sanskrit','math','appliedmath','physics','chemistry','biology','computer','biotechnology','accountancy','business','economics','entrepreneurship','history','geography','political','psychology','sociology','legal','art','music','pe','healthpe','homescience','fashion','environmental','massmedia','hospitality','ai','robotics'];

@@ -25,10 +25,10 @@ function renderClassPage(classInfo, board) {
     const counts = ClassExplorer.stats(classInfo);
     content.setAttribute('data-board', board);
     content.setAttribute('data-class', classInfo.class);
-    content.innerHTML = `<nav class="class-page-breadcrumb" aria-label="Breadcrumb"><a href="#schools">← All classes</a><span aria-hidden="true">/</span><span>${boardName}</span><span aria-hidden="true">/</span><span>${classInfo.name}</span></nav><div class="class-modal-header"><span class="class-modal-eyebrow">${boardName}${classInfo.academicYear ? " · " + classInfo.academicYear : ""} · Your learning space</span><h1 id="classPageTitle" tabindex="-1">${classInfo.name}</h1><p>${counts.subjects} subjects · ${counts.chapters} ${board==='igcse'?'units':'chapters'} · One step at a time.</p></div>
+    content.innerHTML = `<nav class="class-page-breadcrumb" aria-label="Breadcrumb"><a href="#schools">← All classes</a><span aria-hidden="true">/</span><span>${boardName}</span><span aria-hidden="true">/</span><span>${classInfo.name}</span></nav><div class="class-modal-header"><span class="class-modal-eyebrow">${boardName}${classInfo.academicYear ? " · " + classInfo.academicYear : ""} · Your learning space</span><h1 id="classPageTitle" tabindex="-1">${classInfo.name}</h1><p>${counts.subjects} subjects · ${counts.chapters} ${['igcse','olympiad'].includes(board)?'units':'chapters'} · One step at a time.</p></div>
         <div class="class-page-layout"><aside class="class-page-subjects"><h2>Your subjects</h2>
         <label class="subject-search-label" for="subjectSearch">Find a subject</label><input id="subjectSearch" class="subject-search" type="search" placeholder="Search subjects" autocomplete="off">
-        ${board==='igcse'?'<label class="subject-search-label" for="subjectGroup">Subject area</label><select id="subjectGroup" class="subject-search"><option value="all">All subjects</option><option value="languages">Languages</option><option value="science">Sciences and mathematics</option><option value="humanities">Humanities</option><option value="business">Business and economics</option><option value="creative">Creative and practical</option><option value="technical">Computing and technology</option></select>':(board==='cbse'||board==='icse')&&classInfo.class>=11?'<label class="subject-search-label" for="subjectGroup">Explore a stream</label><select id="subjectGroup" class="subject-search"><option value="all">All subjects</option><option value="science">Science</option><option value="commerce">Commerce</option><option value="humanities">Humanities</option><option value="additional">Additional electives</option><option value="skills">Skill subjects</option></select>':''}
+        ${board==='olympiad'?'<label class="subject-search-label" for="subjectGroup">Competition pathway</label><select id="subjectGroup" class="subject-search"><option value="all">All competitions</option><option value="sof">SOF Olympiads</option><option value="national">National selection exams</option></select>':board==='igcse'?'<label class="subject-search-label" for="subjectGroup">Subject area</label><select id="subjectGroup" class="subject-search"><option value="all">All subjects</option><option value="languages">Languages</option><option value="science">Sciences and mathematics</option><option value="humanities">Humanities</option><option value="business">Business and economics</option><option value="creative">Creative and practical</option><option value="technical">Computing and technology</option></select>':(board==='cbse'||board==='icse')&&classInfo.class>=11?'<label class="subject-search-label" for="subjectGroup">Explore a stream</label><select id="subjectGroup" class="subject-search"><option value="all">All subjects</option><option value="science">Science</option><option value="commerce">Commerce</option><option value="humanities">Humanities</option><option value="additional">Additional electives</option><option value="skills">Skill subjects</option></select>':''}
         <p class="subject-filter-status" id="subjectFilterStatus" role="status" aria-live="polite">${counts.subjects} subjects</p>
         <div class="subjects-grid">${classInfo.subjects.map(subject => `<button type="button" class="subject-chip" data-subject-key="${subject.key}" data-groups="${(subject.groups||[]).join(" ")}"><span class="s-icon" aria-hidden="true">${subject.icon}</span><span class="s-name">${subject.name}</span></button>`).join('')}</div></aside>
         <div id="subjectSyllabusArea"><div class="explorer-modal-empty"><h4>Every subject starts a new adventure.</h4><p>Choose a subject above to discover its chapters, lesson notes, practice questions, quizzes, and activities.</p></div></div></div>`;
@@ -62,6 +62,7 @@ function textbookPdfCoverage(subject){
 
 function curriculumSummary(subject) {
     if(!subject.academicYear)return '';
+    if(subject.board==='olympiad')return `<aside class="curriculum-note"><strong>${TopicWorkspace.inline(subject.name)} · ${subject.academicYear}</strong><p>${TopicWorkspace.inline(subject.coverageNote)}</p><p><strong>Eligibility:</strong> ${TopicWorkspace.inline(subject.eligibility)}</p><div class="curriculum-links"><a href="${subject.syllabusUrl}" target="_blank" rel="noopener noreferrer">Official syllabus ↗</a><a href="${subject.eligibilityUrl||subject.syllabusUrl}" target="_blank" rel="noopener noreferrer">Organiser rules ↗</a></div></aside>`;
     const cisce=subject.board==='icse',igcse=subject.board==='igcse';
     const label=igcse?`Cambridge IGCSE ${subject.subjectCode} · Exams ${subject.examYears} · Class ${subject.grade}`:cisce?`${subject.boardLabel} · ${subject.examYear?'Examination '+subject.examYear:'Framework curriculum'} · Class ${subject.grade}`:`CBSE ${subject.academicYear} · Class ${subject.grade}`;
     const description=igcse?'Official syllabus units and topic outlines. Core / Extended options and optional units follow the linked examination syllabus. Lesson notes and worked practice are supplementary; textbook chapters vary by publisher.':cisce?'Syllabus themes, skills and prescribed reading selections. Practice and lesson notes are original supplementary material.':subject.coverage==='units'?'Curriculum learning units and course requirements. These are not published textbook chapters.':'NCERT reference book contents. Topics follow published contents; chapters without a section list open as a whole lesson.';
@@ -97,7 +98,7 @@ function showSubjectSyllabus(key) {
             <div class="chapter-block">
                 <button type="button" class="chapter-header" aria-expanded="false" aria-controls="chapter-${key}-${ch.no}" data-ch="${ch.no}">
                     <span class="ch-no">${ch.bookChapterNo||ch.no}</span>
-                    <strong>${TopicWorkspace.inline(ch.title)}${ch.bookTitle ? `<span class="chapter-book">${TopicWorkspace.inline(ch.bookTitle)}${ch.bookSection ? " · " + ch.bookSection : ""} · ${ch.bookCode ? "Chapter" : "Unit"} ${ch.bookChapterNo}</span>` : ""}</strong>
+                    <strong>${TopicWorkspace.inline(ch.title)}${board==='olympiad'&&ch.section?`<span class="chapter-book">${TopicWorkspace.inline(ch.section)}</span>`:''}${ch.bookTitle ? `<span class="chapter-book">${TopicWorkspace.inline(ch.bookTitle)}${ch.bookSection ? " · " + ch.bookSection : ""} · ${ch.bookCode ? "Chapter" : "Unit"} ${ch.bookChapterNo}</span>` : ""}</strong>
                     <span class="ch-toggle" aria-hidden="true">▼</span>
                 </button>
                 <div class="chapter-content" id="chapter-${key}-${ch.no}" hidden>
@@ -124,7 +125,7 @@ function showSubjectSyllabus(key) {
         <div class="syllabus-preview" style="border:2px solid var(--primary);">
             ${curriculumSummary(subject)}
             <h4 style="font-size:1.1rem;margin-bottom:12px;">📖 ${subject.title} ${subject.coverage==='units'?(subject.unitLabel||'Learning Units'):'Syllabus'}${subject.textbook ? ' (' + subject.textbook + ')' : ''}</h4>
-            <p style="font-size:0.85rem;color:var(--text-light);margin-bottom:16px;">${subject.coverage==='units'?'Choose a learning unit':'Click a chapter to expand'}, then click a topic to view its 8 learning resources.</p>
+            <p style="font-size:0.85rem;color:var(--text-light);margin-bottom:16px;">${subject.coverage==='units'?'Choose a learning unit':'Click a chapter to expand'}, then click a topic to view its ${board==='olympiad'?12:8} learning resources.</p>
             ${(subject.syllabusAreas||[]).map(section=>`<details class="curriculum-note"><summary>${TopicWorkspace.inline(section.title)}</summary><ul>${section.topics.map(t=>`<li>${TopicWorkspace.inline(t)}</li>`).join("")}</ul><a href="${subject.syllabusUrl}" target="_blank" rel="noopener noreferrer">Read the official requirements ↗</a></details>`).join("")}
             ${chaptersHTML}
             ${grammarHTML}
@@ -174,6 +175,7 @@ function showSubjectSyllabus(key) {
 
             resArea.innerHTML = generateTopicResourceHTML(key, chapter, ti, topicStr, ti, board);
             TopicActivity.attach(resArea, {key, chapter, topic: topicStr, topicIndex: ti, board});
+            if(board==='olympiad')OlympiadResources.attach(resArea);
             TopicWorkspace.attach(resArea, {onMove: step => {
                 const next = ti + step;
                 const destination = tip.parentElement.querySelector('[data-ti="' + next + '"]');
@@ -245,6 +247,7 @@ function attachSkillHandlers(container) {
 
 // ===== Generate Topic Resource HTML =====
 function generateTopicResourceHTML(key, chapter, ti, topicStr, topicIndex, board) {
+    if(board==='olympiad')return TopicWorkspace.render({key,chapter,ti,topic:topicStr,board,resources:OlympiadResources.sections(key,chapter,ti,topicStr)});
     const resources = generateTopicResources(topicStr, chapter, key, topicIndex);
     const resList = [
         { icon: '📚', title: 'Textbook', type: 'text', content: resources.textbook.content, pdfUrl: resources.textbook.pdfUrl || null, source: PdfViewer.resolve({subjectKey: key, chNo: chapter.no, ti, pdfUrl: resources.textbook.pdfUrl}), cls: 'res-textbook' },
@@ -329,6 +332,7 @@ function renderSkillQuestions(skill) {
 }
 
 function renderResourceSection(r) {
+    if(r.type==='olympiad')return OlympiadResources.render(r);
     if (r.cls === 'res-sol' || r.cls === 'res-wsol') {
         return `<div class="resource-section ${r.cls}"><div class="solution-cards">${r.items.map((answer,i) => `<article class="solution-card"><div class="solution-question"><span>QUESTION ${i+1}</span>${TopicWorkspace.inline(r.questions[i])}</div><div class="solution-answer"><span>${TopicWorkspace.inline(r.answerLabel || 'Answer and explanation')}</span>${TopicWorkspace.format(answer)}</div></article>`).join('')}</div></div>`;
     }

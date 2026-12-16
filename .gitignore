@@ -30,3 +30,8 @@ __pycache__/
 curriculum-audit/igcse/sources/
 curriculum-audit/igcse/headings.json
 curriculum-audit/igcse/catalogue.json
+
+# Organiser research pages are linked, not republished
+curriculum-audit/olympiad/sources/
+curriculum-audit/olympiad/*-extraction.json
+curriculum-audit/olympiad/catalogue.json

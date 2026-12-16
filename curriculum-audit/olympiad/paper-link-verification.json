@@ -1,0 +1,806 @@
+{
+  "checkedOn": "2026-12-16",
+  "results": [
+    {
+      "url": "https://iapt.org.in/wp-content/uploads/images/NSEA_-_2025_Final_Answer_Key.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": "upgrade-insecure-requests"
+    },
+    {
+      "url": "https://iapt.org.in/wp-content/uploads/images/NSEA_-_2025_Set_411.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": "upgrade-insecure-requests"
+    },
+    {
+      "url": "https://iapt.org.in/wp-content/uploads/images/NSEB_-_2025_Final_Answer_Key_UPDATED.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": "upgrade-insecure-requests"
+    },
+    {
+      "url": "https://iapt.org.in/wp-content/uploads/images/NSEB_-_2025_Set_211.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": "upgrade-insecure-requests"
+    },
+    {
+      "url": "https://iapt.org.in/wp-content/uploads/images/NSEC_-_2025_Final_Answer_Key.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": "upgrade-insecure-requests"
+    },
+    {
+      "url": "https://iapt.org.in/wp-content/uploads/images/NSEC_-_2025_Set_311.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": "upgrade-insecure-requests"
+    },
+    {
+      "url": "https://iapt.org.in/wp-content/uploads/images/NSEJS_-_2025_Final_Answer_key.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": "upgrade-insecure-requests"
+    },
+    {
+      "url": "https://iapt.org.in/wp-content/uploads/images/NSEJS_-_2025_Set_511.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": "upgrade-insecure-requests"
+    },
+    {
+      "url": "https://iapt.org.in/wp-content/uploads/images/NSEP_-_2025_Final_Answer_Key.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": "upgrade-insecure-requests"
+    },
+    {
+      "url": "https://iapt.org.in/wp-content/uploads/images/NSEP_-_2025_Set_611.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": "upgrade-insecure-requests"
+    },
+    {
+      "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/ioqm-2024-english.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": "SAMEORIGIN",
+      "csp": "default-src 'self'; script-src 'self' https://cdn.gtranslate.net https://translate.google.com https://translate.googleapis.com https://www.gstatic.com 'unsafe-inline' 'unsafe-eval' blob: https://ajax.googleapis.com https://kit.fontawesome.com https://ka-f.fontawesome.com https://www.youtube.com https://maps.googleapis.com https://www.google.com; style-src 'self' https://www.gstatic.com 'unsafe-inline' https://fonts.googleapis.com https://use.fontawesome.com https://kit.fontawesome.com https://ka-f.fontawesome.com; font-src 'self' https://fonts.gstatic.com https://use.fontawesome.com https://kit.fontawesome.com https://ka-f.fontawesome.com data:; img-src 'self' data: blob: https:; frame-src 'self' blob: https://www.youtube.com https://www.google.com https://docs.google.com; connect-src 'self' https://translate.googleapis.com https://translate-pa.googleapis.com https://cdn.gtranslate.net https://use.fontawesome.com https://api.fontawesome.com https://kit.fontawesome.com https://ka-f.fontawesome.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';"
+    },
+    {
+      "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/ioqm2024-answerkey.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": "SAMEORIGIN",
+      "csp": "default-src 'self'; script-src 'self' https://cdn.gtranslate.net https://translate.google.com https://translate.googleapis.com https://www.gstatic.com 'unsafe-inline' 'unsafe-eval' blob: https://ajax.googleapis.com https://kit.fontawesome.com https://ka-f.fontawesome.com https://www.youtube.com https://maps.googleapis.com https://www.google.com; style-src 'self' https://www.gstatic.com 'unsafe-inline' https://fonts.googleapis.com https://use.fontawesome.com https://kit.fontawesome.com https://ka-f.fontawesome.com; font-src 'self' https://fonts.gstatic.com https://use.fontawesome.com https://kit.fontawesome.com https://ka-f.fontawesome.com data:; img-src 'self' data: blob: https:; frame-src 'self' blob: https://www.youtube.com https://www.google.com https://docs.google.com; connect-src 'self' https://translate.googleapis.com https://translate-pa.googleapis.com https://cdn.gtranslate.net https://use.fontawesome.com https://api.fontawesome.com https://kit.fontawesome.com https://ka-f.fontawesome.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';"
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73653",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ieo_sample_paper_class-1_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73656",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ieo_sample_paper_class-2_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73658",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ieo_sample_paper_class-3_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73659",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ieo_sample_paper_class-4_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73660",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ieo_sample_paper_class-5_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73661",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ieo_sample_paper_class-6_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73662",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ieo_sample_paper_class-7_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73663",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ieo_sample_paper_class-8_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73664",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ieo_sample_paper_class-9_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73665",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ieo_sample_paper_class-10_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73666",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ieo_sample_paper_class-11_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73667",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ieo_sample_paper_class-12_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73668",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"icso_sample_paper_class-1_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73669",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"icso_sample_paper_class-2_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73673",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"icso_sample_paper_class-6_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73674",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"icso_sample_paper_class-7_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73675",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"icso_sample_paper_class-8_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73676",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"icso_sample_paper_class-9_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73677",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"icso_sample_paper_class-10_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73679",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ico_sample_paper_class-12_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73680",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"isso_sample_paper_class-3_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73681",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"isso_sample_paper_class-4_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73682",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"isso_sample_paper_class-5_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73683",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"isso_sample_paper_class-6_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73684",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"isso_sample_paper_class-7_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73685",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"isso_sample_paper_class-8_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73688",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"isso_sample_paper_class-10_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73689",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iso_sample_paper_class-1_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73690",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iso_sample_paper_class-2_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73691",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iso_sample_paper_class-3_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73692",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iso_sample_paper_class-4_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73693",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iso_sample_paper_class-5_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73694",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iso_sample_paper_class-6_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73695",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iso_sample_paper_class-7_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73696",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iso_sample_paper_class-8_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73697",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iso_sample_paper_class-9_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73698",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iso_sample_paper_class-10_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73700",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iso_sample_paper_class-12_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73701",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"igko_sample_paper_class-1_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73702",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"igko_sample_paper_class-2_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73703",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"igko_sample_paper_class-3_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73704",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"igko_sample_paper_class-4_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73705",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"igko_sample_paper_class-5_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73706",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"igko_sample_paper_class-6_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73707",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"igko_sample_paper_class-7_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73708",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"igko_sample_paper_class-8_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73709",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"igko_sample_paper_class-9_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73710",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"igko_sample_paper_class-10_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73711",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"imo_sample_paper_class-1_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73712",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"imo_sample_paper_class-2_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73713",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"imo_sample_paper_class-3_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73714",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"imo_sample_paper_class-4_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73715",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"imo_sample_paper_class-5_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73716",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"imo_sample_paper_class-6_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73717",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"imo_sample_paper_class-7_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73718",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"imo_sample_paper_class-8_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73719",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"imo_sample_paper_class-9_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73720",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"imo_sample_paper_class-10_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73722",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"imo_sample_paper_class-12_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73723",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iho_sample_paper_class-3_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73724",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iho_sample_paper_class-4_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73725",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iho_sample_paper_class-5_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73726",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iho_sample_paper_class-6_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73727",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iho_sample_paper_class-7_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73728",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iho_sample_paper_class-8_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73729",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iho_sample_paper_class-9_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73730",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iho_sample_paper_class-10_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73749",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"iso_sample_paper_class-11_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73750",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"imo_sample_paper_class-11_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73751",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"ico_sample_paper_class-11_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73752",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"isso_sample_paper_class-9_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73920",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"icso_sample_paper_class-3_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73921",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"icso_sample_paper_class-4_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://sofworld.org/download/file/fid/73922",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": "attachment; filename=\"icso_sample_paper_class-5_2026-27.pdf\"",
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.iarcs.org.in/inoi/2026/zco2026/zco2026-question-paper.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.iarcs.org.in/inoi/2026/zio2026/zio2026-question-paper.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.iarcs.org.in/inoi/2026/zio2026/zio2026-solutions.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "contentType": "application/pdf",
+      "disposition": null,
+      "framePolicy": null,
+      "csp": null
+    }
+  ]
+}

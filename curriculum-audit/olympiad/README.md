@@ -1,0 +1,51 @@
+# Olympiad catalogue review — 16 December 2026
+
+The Olympiad overlay replaces the former five-exam template catalogue with 15 competition groups and 106 class-course entries, using organiser-linked syllabus outlines. Unit numbers organise the site; they are not claims about a publisher's textbook chapter sequence.
+
+| Competition | Class catalogue |
+| --- | --- |
+| SOF IMO, ISO / former NSO, IEO | 1–12 |
+| SOF IGKO, ICSO | 1–10 |
+| SOF ISSO, IHO | 3–10 |
+| SOF ICO — Commerce | 11–12 |
+| IOQM | 8–12, additional eligibility conditions |
+| NSEJS | 8–10, additional eligibility conditions |
+| NSEP, NSEC, NSEB, NSEA | 10–12, additional eligibility conditions |
+| IARCS ZIO / ZCO | School students up to Class 12, no lower age limit |
+
+Class selection does not establish eligibility. The 2026/2026–27 rules, birth-date windows and organiser links are shown beside the syllabus. NSE and IOQM outlines are common examination syllabuses across the listed grades, not invented grade-specific courses. ZIO/ZCO is advanced algorithmic preparation even when selected from an early class.
+
+## Organiser sources
+
+- SOF current syllabus and class sample-paper pages: https://sofworld.org/. Exact class URLs are retained in every course. SOF's 2026–27 newsletter records the NSO → ISO rename: https://sofworld.org/download/file/fid/73415.
+- IHO starts at Class 3: https://sofworld.org/iho/about-iho-exam/how-participate-sof-iho. Hindi foundation learning in Classes 1–2 is not misrepresented as an eligible SOF IHO course.
+- National science and mathematics topic scope: https://olympiads.hbcse.tifr.res.in/syllabus/.
+- Senior science eligibility: https://olympiads.hbcse.tifr.res.in/eligibility-of-science-olympiad/.
+- NSEJS 2026 eligibility: https://iapt.manageexam.com/Student2026/Auth/Login.
+- IOQM 2026 rules: https://ioqm.mtai.org.in/documents/elcrIOQM.pdf.
+- Current HBCSE paper archive: https://olympiads.hbcse.tifr.res.in/past-papers-sample-questions/. The old `/subjects/mathematics/previous-question-papers-and-solutions/` URL returned 404 and is not used.
+- IAPT official 2025 papers and final answer keys: https://iapt.org.in/nse-2025-26/.
+- IARCS eligibility and language rules: https://www.iarcs.org.in/inoi/index.php.
+- IARCS Basic Topics: https://www.iarcs.org.in/inoi/online-study-material/topics/.
+- IARCS archive: https://www.iarcs.org.in/inoi/archives.php.
+
+## Resource scope
+
+Each topic has twelve tabs: syllabus, concepts, reasoning, practice, practice solutions, worksheet, worksheet solutions, quiz, mock test, previous-year papers, samples and detailed explanations. Other boards retain their established eight-tab workspace.
+
+The 74 original lesson packs contain six independently authored questions apiece, with worked answers. They teach named foundation/supporting skills; they are not a complete publisher coursebook, comprehensive coverage of every fine-grained syllabus point, or an official exam solution manual. The selected syllabus topic and supporting lesson name are both visible. Short mixed-unit mocks are explicitly labelled original foundation practice, with their actual question count, one-point scoring and no negative marking; they do not claim to reproduce IOQM's integer-answer format or NSE's multi-answer sections. Official linked papers supply the actual examination format and difficulty.
+
+SOF official samples are linked for all 74 SOF class courses. A free verified SOF past-paper archive was not identified; the previous-year tab states this instead of relabelling samples as past papers. Official answer keys are labelled answer keys; original worked explanations are not presented as explanations of an official paper. Original reasoning practice is supplementary where an exam has no separate reasoning section.
+
+PDFs remain on organiser hosts. Compatible direct PDF links also open in the existing in-site PDF viewer. SOF's download endpoint sends an `attachment` response, so it is honestly offered as an official download. No textbook, paid paper or publisher workbook is downloaded and republished as part of this update.
+
+Senior SOF ISO Mathematics/Biology options and SOF IMO Mathematics/Applied Mathematics alternatives are labelled. Senior IEO pages defer to the school-prescribed syllabus rather than listing detailed topics; those courses use the official section pattern, with this limitation stated.
+
+## Rebuild and verification
+
+Research HTML is kept in ignored `sources/`. `fetch-sof.py`, `fetch-national.py` and `fetch-samples.py` collect organiser pages; extracted text is ignored. `samples.json` stores class-specific public sample links. `scripts/build-olympiad-catalogue.py` builds the overlay from those reviewed inputs. Factual topic names are restructured; source prose and third-party exercises are not republished.
+
+- `node scripts/verify-olympiads.cjs`: class ranges, source types, all topics, twelve tabs, options, answers, aliases and unrelated-textbook isolation.
+- `node scripts/verify-olympiad-browser.cjs`: real Chromium navigation, filters, Hindi, Commerce, quiz scoring/reset, keyboard tabs, mobile overflow and in-site official PDF viewer.
+- `python scripts/verify-olympiad-links.py`: checks HTTP responses and PDF signatures for every unique linked paper/key; saves `paper-link-verification.json`.
+- Existing CBSE, CISCE and IGCSE regression checks retain their board-specific assertions. The CISCE isolation check no longer asserts that the intentionally replaced Olympiad catalogue is unchanged; Olympiad coverage now has its own exhaustive check.

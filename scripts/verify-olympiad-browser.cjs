@@ -1,0 +1,38 @@
+const fs=require('fs'),path=require('path'),assert=require('assert/strict');
+const root=process.env.EDULEARN_ROOT||path.resolve(__dirname,'..');
+const {chromium}=require(process.env.PLAYWRIGHT_RUNTIME||'C:/Users/HP/aivorah/wt-e2e-run/node_modules/playwright-core');
+const base=process.env.EDULEARN_URL||'http://127.0.0.1:8091/';
+(async()=>{const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE||'C:/Users/HP/AppData/Local/ms-playwright/chromium-1255/chrome-win64/chrome.exe'});try{
+ const page=await browser.newPage({viewport:{width:1440,height:1050}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base);await page.locator('#curriculum-olympiad').click();assert.equal(await page.locator('#olympiadClasses .class-card').count(),12);
+ await page.locator('#olympiadClasses .class-card[data-class="3"]').click();await page.locator('.chapter-header').first().waitFor();
+ assert.equal(await page.locator('.subject-chip').count(),8);assert.match(page.url(),/#learn\/olympiad\/3/);
+ await page.locator('[data-subject-key="olympiad_iho_3"]').click();assert.match(await page.locator('.curriculum-note').innerText(),/Class 3/);
+ await page.locator('.chapter-header').first().click();await page.locator('.topic-item:visible').first().click();assert.equal(await page.locator('.topic-resource-tab').count(),12);
+ await page.locator('.topic-resource-tab').nth(4).click();assert.match(await page.locator('.topic-resource-panel:visible').innerText(),/सीता|विलोम/);
+ await page.goto(base+'#learn/olympiad/8/olympiad_ioqm_8');await page.locator('.chapter-header').first().waitFor();
+ await page.selectOption('#subjectGroup','national');assert.ok(await page.locator('[data-subject-key="olympiad_ioqm_8"]').isVisible());assert.ok(!(await page.locator('[data-subject-key="olympiad_imo_8"]').isVisible()));
+ await page.selectOption('#subjectGroup','all');await page.fill('#subjectSearch','Computer');assert.equal(await page.locator('.subject-chip:visible').count(),1);await page.fill('#subjectSearch','');
+ await page.locator('.chapter-header').first().click();await page.locator('.topic-item:visible').first().click();
+ const tabs=page.locator('.topic-resource-tab');assert.equal(await tabs.count(),12);
+ await tabs.first().focus();await page.keyboard.press('End');assert.equal(await tabs.nth(11).getAttribute('aria-selected'),'true');await page.keyboard.press('Home');assert.equal(await tabs.first().getAttribute('aria-selected'),'true');
+ await tabs.nth(1).click();assert.match(await page.locator('.topic-resource-panel:visible').innerText(),/sum–product inequality/);
+ await tabs.nth(4).click();assert.equal(await page.locator('.topic-resource-panel:visible .solution-card').count(),3);
+ await tabs.nth(6).click();assert.equal(await page.locator('.topic-resource-panel:visible .solution-card').count(),3);
+ await tabs.nth(7).click();const form=page.locator('.topic-resource-panel:visible .olympiad-assessment');
+ const fields=form.locator('fieldset');const count=await fields.count();
+ for(let i=0;i<count;i++){const field=fields.nth(i),answer=await field.getAttribute('data-answer');await field.locator(`input[value="${answer}"]`).check();}
+ await form.locator('[type=submit]').click();assert.match(await form.locator('.olympiad-score').innerText(),new RegExp(`Score: ${count} / ${count}`));assert.equal(await form.locator('.olympiad-feedback:visible').count(),count);
+ await form.locator('[type=reset]').click();assert.equal(await form.locator('input:checked').count(),0);assert.equal(await form.locator('.olympiad-feedback:visible').count(),0);assert.ok(await form.locator('[type=submit]').isEnabled());
+ await form.locator('[type=submit]').click();assert.match(await form.locator('.olympiad-score').innerText(),/Score: 0 \/ 3 · Answered 0/);
+ await tabs.nth(8).click();assert.ok(await page.locator('.topic-resource-panel:visible fieldset').count()>=6);
+ await tabs.nth(9).click();assert.match(await page.locator('.topic-resource-panel:visible').innerText(),/IOQM 2024/);
+ await tabs.nth(10).click();assert.match(await page.locator('.topic-resource-panel:visible').innerText(),/Original topic practice sample/);
+ const dir=path.join(root,'curriculum-audit/olympiad/sources');fs.mkdirSync(dir,{recursive:true});await page.screenshot({path:path.join(dir,'desktop.png'),fullPage:false});
+ await page.goto(base+'#learn/olympiad/10/olympiad_nsep_10');await page.locator('.chapter-header').first().waitFor();await page.locator('.chapter-header').first().click();await page.locator('.topic-item:visible').first().click();await page.locator('.topic-resource-tab').nth(9).click();
+ await page.getByRole('button',{name:'Read inside website'}).first().click();await page.locator('#pdfViewerModal.active').waitFor();assert.match(await page.locator('#pdfViewerFrame').getAttribute('src'),/NSEP_-_2025_Set_611\.pdf/);await page.locator('#pdfViewerClose').click();
+ await page.setViewportSize({width:390,height:844});await page.goto(base+'#learn/olympiad/1/icoClass1');await page.locator('.chapter-header').first().waitFor();assert.match(await page.locator('.curriculum-note').innerText(),/ICSO/);
+ await page.locator('.chapter-header').first().click();await page.locator('.topic-item:visible').first().click();assert.equal(await page.locator('.topic-resource-tab').count(),12);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Mobile topic has no horizontal overflow');await page.locator('.topic-resource-tab').nth(7).click();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Mobile quiz fits');await page.screenshot({path:path.join(dir,'mobile.png'),fullPage:false});
+ await page.goto(base+'#learn/olympiad/12/olympiad_ico_12');await page.locator('.chapter-header').first().waitFor();assert.match(await page.locator('.curriculum-note').innerText(),/Commerce/);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Commerce syllabus fits mobile');
+ assert.deepEqual(errors,[]);console.log(JSON.stringify({result:'PASS',base,checks:'Chromium: all-class explorer, full-page course routes, Hindi, corrected ICO alias, Commerce, filters/search, 12 tabs, keyboard navigation, worked answers, quiz full/zero scoring and reset, short mock, official papers, in-site PDF reader and mobile overflow'}));
+}finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1});

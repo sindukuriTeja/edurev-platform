@@ -6,7 +6,7 @@
         icse:{name:'ICSE & ISC',title:'Go deeper into every subject.',description:'CISCE framework for Classes 1–8 and latest published 2028 examination courses for ICSE and ISC. Explore Hindi, Sanskrit, stream subjects and electives.'},
         igcse:{name:'Cambridge IGCSE',title:'Explore your world. Shape your next step.',description:'Two-year secondary courses for Classes 9–10. Browse official syllabus units, subject codes and examination years. Both classes share the complete course: your school chooses the teaching order. A*–G subject options; Cambridge Primary, Lower Secondary and AS & A Levels are separate programmes.'},
         state:{name:'State Boards',title:'Make your everyday learning count.',description:'Browse the subjects and chapters currently available in your class.'},
-        olympiad:{name:'Olympiads',title:'Big ideas for curious problem solvers.',description:'Discover the Olympiad subjects available for your class and start exploring.'},
+        olympiad:{name:'Olympiads',title:'Big ideas for curious problem solvers.',description:'Explore SOF competitions and national selection pathways, with organiser-linked topics, eligibility rules, worked practice, quizzes, mock tests and official paper links. IHO starts at Class 3; age and school-enrolment rules apply to national exams.'},
         ib:{name:'IB World School',title:'Explore, connect, and think independently.',description:'Discover the PYP, MYP, and DP subjects available at each class level.'}
     };
     const stages={foundation:'Foundation',middle:'Middle school',secondary:'Secondary',senior:'Senior secondary'};

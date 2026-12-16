@@ -1,0 +1,816 @@
+[
+  {
+    "exam": "imo",
+    "grade": 1,
+    "page": "https://sofworld.org/imo/class-1/sample-model-test-papers/imo-sample-papers-class-1",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73711"
+      }
+    ]
+  },
+  {
+    "exam": "imo",
+    "grade": 2,
+    "page": "https://sofworld.org/imo/class-2/sample-model-test-papers/imo-sample-papers-class-2",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73712"
+      }
+    ]
+  },
+  {
+    "exam": "imo",
+    "grade": 3,
+    "page": "https://sofworld.org/imo/class-3/sample-model-test-papers/imo-sample-papers-class-3",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73713"
+      }
+    ]
+  },
+  {
+    "exam": "imo",
+    "grade": 4,
+    "page": "https://sofworld.org/imo/class-4/sample-model-test-papers/imo-sample-papers-class-4",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73714"
+      }
+    ]
+  },
+  {
+    "exam": "imo",
+    "grade": 5,
+    "page": "https://sofworld.org/imo/class-5/sample-model-test-papers/imo-sample-papers-class-5",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73715"
+      }
+    ]
+  },
+  {
+    "exam": "imo",
+    "grade": 6,
+    "page": "https://sofworld.org/imo/class-6/sample-model-test-papers/imo-sample-papers-class-6",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73716"
+      }
+    ]
+  },
+  {
+    "exam": "imo",
+    "grade": 7,
+    "page": "https://sofworld.org/imo/class-7/sample-model-test-papers/imo-sample-papers-class-7",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73717"
+      }
+    ]
+  },
+  {
+    "exam": "imo",
+    "grade": 8,
+    "page": "https://sofworld.org/imo/class-8/sample-model-test-papers/imo-sample-papers-class-8",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73718"
+      }
+    ]
+  },
+  {
+    "exam": "imo",
+    "grade": 9,
+    "page": "https://sofworld.org/imo/class-9/sample-model-test-papers/imo-sample-papers-class-9",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73719"
+      }
+    ]
+  },
+  {
+    "exam": "imo",
+    "grade": 10,
+    "page": "https://sofworld.org/imo/class-10/sample-model-test-papers/imo-sample-papers-class-10",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73720"
+      }
+    ]
+  },
+  {
+    "exam": "imo",
+    "grade": 11,
+    "page": "https://sofworld.org/imo/class-11/sample-model-test-papers/imo-sample-papers-class-11",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73750"
+      }
+    ]
+  },
+  {
+    "exam": "imo",
+    "grade": 12,
+    "page": "https://sofworld.org/imo/class-12/sample-model-test-papers/imo-sample-papers-class-12",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73722"
+      }
+    ]
+  },
+  {
+    "exam": "iso",
+    "grade": 1,
+    "page": "https://sofworld.org/nso/class-1/sample-model-test-papers/nso-sample-papers-class-1",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73689"
+      }
+    ]
+  },
+  {
+    "exam": "iso",
+    "grade": 2,
+    "page": "https://sofworld.org/nso/class-2/sample-model-test-papers/nso-sample-papers-class-2",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73690"
+      }
+    ]
+  },
+  {
+    "exam": "iso",
+    "grade": 3,
+    "page": "https://sofworld.org/nso/class-3/sample-model-test-papers/nso-sample-papers-class-3",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73691"
+      }
+    ]
+  },
+  {
+    "exam": "iso",
+    "grade": 4,
+    "page": "https://sofworld.org/nso/class-4/sample-model-test-papers/nso-sample-papers-class-4",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73692"
+      }
+    ]
+  },
+  {
+    "exam": "iso",
+    "grade": 5,
+    "page": "https://sofworld.org/nso/class-5/sample-model-test-papers/nso-sample-papers-class-5",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73693"
+      }
+    ]
+  },
+  {
+    "exam": "iso",
+    "grade": 6,
+    "page": "https://sofworld.org/nso/class-6/sample-model-test-papers/nso-sample-papers-class-6",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73694"
+      }
+    ]
+  },
+  {
+    "exam": "iso",
+    "grade": 7,
+    "page": "https://sofworld.org/nso/class-7/sample-model-test-papers/nso-sample-papers-class-7",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73695"
+      }
+    ]
+  },
+  {
+    "exam": "iso",
+    "grade": 8,
+    "page": "https://sofworld.org/nso/class-8/sample-model-test-papers/nso-sample-papers-class-8",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73696"
+      }
+    ]
+  },
+  {
+    "exam": "iso",
+    "grade": 9,
+    "page": "https://sofworld.org/nso/class-9/sample-model-test-papers/nso-sample-papers-class-9",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73697"
+      }
+    ]
+  },
+  {
+    "exam": "iso",
+    "grade": 10,
+    "page": "https://sofworld.org/nso/class-10/sample-model-test-papers/nso-sample-papers-class-10",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73698"
+      }
+    ]
+  },
+  {
+    "exam": "iso",
+    "grade": 11,
+    "page": "https://sofworld.org/nso/class-11/sample-model-test-papers/nso-sample-papers-class-11",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73749"
+      }
+    ]
+  },
+  {
+    "exam": "iso",
+    "grade": 12,
+    "page": "https://sofworld.org/nso/class-12/sample-model-test-papers/nso-sample-papers-class-12",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73700"
+      }
+    ]
+  },
+  {
+    "exam": "ieo",
+    "grade": 1,
+    "page": "https://sofworld.org/ieo/class-1/sample-model-test-papers/ieo-sample-papers-class-1",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73653"
+      }
+    ]
+  },
+  {
+    "exam": "ieo",
+    "grade": 2,
+    "page": "https://sofworld.org/ieo/class-2/sample-model-test-papers/ieo-sample-papers-class-2",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73656"
+      }
+    ]
+  },
+  {
+    "exam": "ieo",
+    "grade": 3,
+    "page": "https://sofworld.org/ieo/class-3/sample-model-test-papers/ieo-sample-papers-class-3",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73658"
+      }
+    ]
+  },
+  {
+    "exam": "ieo",
+    "grade": 4,
+    "page": "https://sofworld.org/ieo/class-4/sample-model-test-papers/ieo-sample-papers-class-4",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73659"
+      }
+    ]
+  },
+  {
+    "exam": "ieo",
+    "grade": 5,
+    "page": "https://sofworld.org/ieo/class-5/sample-model-test-papers/ieo-sample-papers-class-5",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73660"
+      }
+    ]
+  },
+  {
+    "exam": "ieo",
+    "grade": 6,
+    "page": "https://sofworld.org/ieo/class-6/sample-model-test-papers/ieo-sample-papers-class-6",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73661"
+      }
+    ]
+  },
+  {
+    "exam": "ieo",
+    "grade": 7,
+    "page": "https://sofworld.org/ieo/class-7/sample-model-test-papers/ieo-sample-papers-class-7",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73662"
+      }
+    ]
+  },
+  {
+    "exam": "ieo",
+    "grade": 8,
+    "page": "https://sofworld.org/ieo/class-8/sample-model-test-papers/ieo-sample-papers-class-8",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73663"
+      }
+    ]
+  },
+  {
+    "exam": "ieo",
+    "grade": 9,
+    "page": "https://sofworld.org/ieo/class-9/sample-model-test-papers/ieo-sample-papers-class-9",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73664"
+      }
+    ]
+  },
+  {
+    "exam": "ieo",
+    "grade": 10,
+    "page": "https://sofworld.org/ieo/class-10/sample-model-test-papers/ieo-sample-papers-class-10",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73665"
+      }
+    ]
+  },
+  {
+    "exam": "ieo",
+    "grade": 11,
+    "page": "https://sofworld.org/ieo/class-11/sample-model-test-papers/ieo-sample-papers-class-11",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73666"
+      }
+    ]
+  },
+  {
+    "exam": "ieo",
+    "grade": 12,
+    "page": "https://sofworld.org/ieo/class-12/sample-model-test-papers/ieo-sample-papers-class-12",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73667"
+      }
+    ]
+  },
+  {
+    "exam": "igko",
+    "grade": 1,
+    "page": "https://sofworld.org/igko/class-1/sample-model-test-papers/igko-sample-papers-class-1",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73701"
+      }
+    ]
+  },
+  {
+    "exam": "igko",
+    "grade": 2,
+    "page": "https://sofworld.org/igko/class-2/sample-model-test-papers/igko-sample-papers-class-2",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73702"
+      }
+    ]
+  },
+  {
+    "exam": "igko",
+    "grade": 3,
+    "page": "https://sofworld.org/igko/class-3/sample-model-test-papers/igko-sample-papers-class-3",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73703"
+      }
+    ]
+  },
+  {
+    "exam": "igko",
+    "grade": 4,
+    "page": "https://sofworld.org/igko/class-4/sample-model-test-papers/igko-sample-papers-class-4",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73704"
+      }
+    ]
+  },
+  {
+    "exam": "igko",
+    "grade": 5,
+    "page": "https://sofworld.org/igko/class-5/sample-model-test-papers/igko-sample-papers-class-5",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73705"
+      }
+    ]
+  },
+  {
+    "exam": "igko",
+    "grade": 6,
+    "page": "https://sofworld.org/igko/class-6/sample-model-test-papers/igko-sample-papers-class-6",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73706"
+      }
+    ]
+  },
+  {
+    "exam": "igko",
+    "grade": 7,
+    "page": "https://sofworld.org/igko/class-7/sample-model-test-papers/igko-sample-papers-class-7",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73707"
+      }
+    ]
+  },
+  {
+    "exam": "igko",
+    "grade": 8,
+    "page": "https://sofworld.org/igko/class-8/sample-model-test-papers/igko-sample-papers-class-8",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73708"
+      }
+    ]
+  },
+  {
+    "exam": "igko",
+    "grade": 9,
+    "page": "https://sofworld.org/igko/class-9/sample-model-test-papers/igko-sample-papers-class-9",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73709"
+      }
+    ]
+  },
+  {
+    "exam": "igko",
+    "grade": 10,
+    "page": "https://sofworld.org/igko/class-10/sample-model-test-papers/igko-sample-papers-class-10",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73710"
+      }
+    ]
+  },
+  {
+    "exam": "icso",
+    "grade": 1,
+    "page": "https://sofworld.org/icso/class-1/sample-model-test-papers/icso-sample-papers-class-1",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73668"
+      }
+    ]
+  },
+  {
+    "exam": "icso",
+    "grade": 2,
+    "page": "https://sofworld.org/icso/class-2/sample-model-test-papers/icso-sample-papers-class-2",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73669"
+      }
+    ]
+  },
+  {
+    "exam": "icso",
+    "grade": 3,
+    "page": "https://sofworld.org/icso/class-3/sample-model-test-papers/icso-sample-papers-class-3",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73920"
+      }
+    ]
+  },
+  {
+    "exam": "icso",
+    "grade": 4,
+    "page": "https://sofworld.org/icso/class-4/sample-model-test-papers/icso-sample-papers-class-4",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73921"
+      }
+    ]
+  },
+  {
+    "exam": "icso",
+    "grade": 5,
+    "page": "https://sofworld.org/icso/class-5/sample-model-test-papers/icso-sample-papers-class-5",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73922"
+      }
+    ]
+  },
+  {
+    "exam": "icso",
+    "grade": 6,
+    "page": "https://sofworld.org/icso/class-6/sample-model-test-papers/icso-sample-papers-class-6",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73673"
+      }
+    ]
+  },
+  {
+    "exam": "icso",
+    "grade": 7,
+    "page": "https://sofworld.org/icso/class-7/sample-model-test-papers/icso-sample-papers-class-7",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73674"
+      }
+    ]
+  },
+  {
+    "exam": "icso",
+    "grade": 8,
+    "page": "https://sofworld.org/icso/class-8/sample-model-test-papers/icso-sample-papers-class-8",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73675"
+      }
+    ]
+  },
+  {
+    "exam": "icso",
+    "grade": 9,
+    "page": "https://sofworld.org/icso/class-9/sample-model-test-papers/icso-sample-papers-class-9",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73676"
+      }
+    ]
+  },
+  {
+    "exam": "icso",
+    "grade": 10,
+    "page": "https://sofworld.org/icso/class-10/sample-model-test-papers/icso-sample-papers-class-10",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73677"
+      }
+    ]
+  },
+  {
+    "exam": "isso",
+    "grade": 3,
+    "page": "https://sofworld.org/isso/class-3/sample-model-test-papers/sof-isso-sample-papers-class-3",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73680"
+      }
+    ]
+  },
+  {
+    "exam": "isso",
+    "grade": 4,
+    "page": "https://sofworld.org/isso/class-4/sample-model-test-papers/sof-isso-sample-papers-class-4",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73681"
+      }
+    ]
+  },
+  {
+    "exam": "isso",
+    "grade": 5,
+    "page": "https://sofworld.org/isso/class-5/sample-model-test-papers/sof-isso-sample-papers-class-5",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73682"
+      }
+    ]
+  },
+  {
+    "exam": "isso",
+    "grade": 6,
+    "page": "https://sofworld.org/isso/class-6/sample-model-test-papers/sof-isso-sample-papers-class-6",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73683"
+      }
+    ]
+  },
+  {
+    "exam": "isso",
+    "grade": 7,
+    "page": "https://sofworld.org/isso/class-7/sample-model-test-papers/sof-isso-sample-papers-class-7",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73684"
+      }
+    ]
+  },
+  {
+    "exam": "isso",
+    "grade": 8,
+    "page": "https://sofworld.org/isso/class-8/sample-model-test-papers/sof-isso-sample-papers-class-8",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73685"
+      }
+    ]
+  },
+  {
+    "exam": "isso",
+    "grade": 9,
+    "page": "https://sofworld.org/isso/class-9/sample-model-test-papers/sof-isso-sample-papers-class-9",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73752"
+      }
+    ]
+  },
+  {
+    "exam": "isso",
+    "grade": 10,
+    "page": "https://sofworld.org/isso/class-10/sample-model-test-papers/sof-isso-sample-papers-class-10",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73688"
+      }
+    ]
+  },
+  {
+    "exam": "iho",
+    "grade": 3,
+    "page": "https://sofworld.org/iho/class-3/sample-model-test-papers/sof-iho-sample-paper-class-3",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73723"
+      }
+    ]
+  },
+  {
+    "exam": "iho",
+    "grade": 4,
+    "page": "https://sofworld.org/iho/class-4/sample-model-test-papers/sof-iho-sample-paper-class-4",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73724"
+      }
+    ]
+  },
+  {
+    "exam": "iho",
+    "grade": 5,
+    "page": "https://sofworld.org/iho/class-5/sample-model-test-papers/sof-iho-sample-paper-class-5",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73725"
+      }
+    ]
+  },
+  {
+    "exam": "iho",
+    "grade": 6,
+    "page": "https://sofworld.org/iho/class-6/sample-model-test-papers/sof-iho-sample-paper-class-6",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73726"
+      }
+    ]
+  },
+  {
+    "exam": "iho",
+    "grade": 7,
+    "page": "https://sofworld.org/iho/class-7/sample-model-test-papers/sof-iho-sample-paper-class-7",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73727"
+      }
+    ]
+  },
+  {
+    "exam": "iho",
+    "grade": 8,
+    "page": "https://sofworld.org/iho/class-8/sample-model-test-papers/sof-iho-sample-paper-class-8",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73728"
+      }
+    ]
+  },
+  {
+    "exam": "iho",
+    "grade": 9,
+    "page": "https://sofworld.org/iho/class-9/sample-model-test-papers/sof-iho-sample-paper-class-9",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73729"
+      }
+    ]
+  },
+  {
+    "exam": "iho",
+    "grade": 10,
+    "page": "https://sofworld.org/iho/class-10/sample-model-test-papers/sof-iho-sample-paper-class-10",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73730"
+      }
+    ]
+  },
+  {
+    "exam": "ico",
+    "grade": 11,
+    "page": "https://sofworld.org/ico/class-11/sample-model-test-papers/sof-international-commerce-olympiad-ico-sample-paper-class-11",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73751"
+      }
+    ]
+  },
+  {
+    "exam": "ico",
+    "grade": 12,
+    "page": "https://sofworld.org/ico/class-12/sample-model-test-papers/sof-international-commerce-olympiad-ico-sample-paper-class-12",
+    "links": [
+      {
+        "title": "Download",
+        "url": "https://sofworld.org/download/file/fid/73679"
+      }
+    ]
+  }
+]
