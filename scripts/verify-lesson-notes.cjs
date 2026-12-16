@@ -33,3 +33,8 @@ for(const ch of bio.chapters)for(const [i,t]of ch.topics.entries())assert.ok(c.L
 assert.ok(bio.chapters[2].topics.includes('Respiratory organs and their functions'));
 assert.ok(!bio.chapters.some(ch=>ch.topics.includes('system')));
 assert.ok(bio.chapters[0].topics.some(t=>t.includes('external structure and functions')));
+
+const ellipse=fixture('math',11,'Ellipse');assert.ok(ellipse.matched);assert.match(ellipse.text,/c=4/);assert.ok(ellipse.diagramHTML.includes('data-diagram-kind="ellipse"'));
+assert.equal(fixture('math',4,'Ellipse').matched,false);
+assert.match(fixture('physics',10,'Specific heat capacity').text,/21,000 J/);
+assert.match(fixture('math',10,'Nature of roots').text,/D=0/);

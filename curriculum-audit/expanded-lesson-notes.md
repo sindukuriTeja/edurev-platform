@@ -46,3 +46,14 @@ Reviewed the Class VI Biology tables on PDF pages 271–277 of the project's off
 The digestion preview was checked against its cached original pages. Only digestive topics are linked, with overview/organ content starting at PDF page 7 and chemical digestion at page 10. The unrelated heart-health link was removed. All 63 cached publisher preview hashes remain unchanged. There are 255 sample topic links plus 10 historical-text links.
 
 The catalogue now has 18,138 topic entries after the two fragment removals. There are 4,360 matched-concept entries, including 2,686 detailed-walkthrough entries, and 13,778 foundation-only entries. The full requested remaining-topic authoring is **not complete**. All 46 Class VI Biology entries match a focused introductory lesson, which is matching coverage rather than independent academic certification. Whole-catalogue structure, CISCE regression, publisher page/source checks and six-curriculum local browser checks passed.
+
+
+## Mathematics and physics authoring batch
+
+Added 20 mathematics and 12 physics concept lessons, bringing the rule total to 158. Content is original, supplementary and bounded by subject/readiness. New mathematical examples include series, limits, dispersion, coordinate distances, roots, conics, counting and set operations. Physics examples specify assumptions and sign conventions for motion, gravitation, elasticity, fluids, calorimetry, thermodynamics, gases, oscillation, charge and capacitance.
+
+`mathematics-diagrams.js` adds numerical conic models, a removable-limit gap, a symmetry diagram and a count-consistent inclusion–exclusion model. The conic/gallery diagrams were visually checked. Captions distinguish screen scales, geometric coordinates and schematic areas. A bar-graph label is deliberately not treated as a pictograph match.
+
+The exact audit is 4,545 matched-concept entries and 13,593 remaining foundation entries. Matching is not independent certification of a full textbook lesson. This batch does not complete the user's entire remaining-topic authoring request. No foundation entries were marked complete simply to eliminate gaps. Prescribed-text details have not been fabricated.
+
+Whole-catalogue checks and six-curriculum browser checks passed locally, including parsing each new diagram, reader parity and mobile scrolling. The original PDF mappings, practice solutions and worksheet answers are preserved.

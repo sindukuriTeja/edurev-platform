@@ -4,48 +4,50 @@
     "cbse": {
       "courses": 235,
       "topics": 2839,
-      "matchedConcepts": 464,
-      "detailedWalkthroughs": 290,
-      "foundationGuides": 2375
+      "matchedConcepts": 516,
+      "detailedWalkthroughs": 356,
+      "foundationGuides": 2323
     },
     "icse": {
       "courses": 204,
       "topics": 5459,
-      "matchedConcepts": 1080,
-      "detailedWalkthroughs": 715,
-      "foundationGuides": 4379
+      "matchedConcepts": 1110,
+      "detailedWalkthroughs": 765,
+      "foundationGuides": 4349
     },
     "state": {
       "courses": 50,
       "topics": 1012,
-      "matchedConcepts": 288,
-      "detailedWalkthroughs": 135,
-      "foundationGuides": 724
+      "matchedConcepts": 303,
+      "detailedWalkthroughs": 157,
+      "foundationGuides": 709
     },
     "olympiad": {
       "courses": 106,
       "topics": 3993,
-      "matchedConcepts": 1570,
-      "detailedWalkthroughs": 967,
-      "foundationGuides": 2423
+      "matchedConcepts": 1641,
+      "detailedWalkthroughs": 1102,
+      "foundationGuides": 2352
     },
     "ib": {
       "courses": 110,
       "topics": 1325,
-      "matchedConcepts": 226,
-      "detailedWalkthroughs": 147,
-      "foundationGuides": 1099
+      "matchedConcepts": 227,
+      "detailedWalkthroughs": 149,
+      "foundationGuides": 1098
     },
     "igcse": {
       "courses": 138,
       "topics": 3510,
-      "matchedConcepts": 732,
-      "detailedWalkthroughs": 432,
-      "foundationGuides": 2778
+      "matchedConcepts": 748,
+      "detailedWalkthroughs": 452,
+      "foundationGuides": 2762
     }
   },
   "subjectFoundations": 30,
-  "topicExplanations": 126,
+  "topicExplanations": 158,
   "checks": "Every catalogue topic has expanded notes, examples, vocabulary, recap answers; age gates, no invented literary events, idempotence and unchanged PDFs/exercises",
-  "reviewedOn": "2026-12-16"
+  "reviewedOn": "2026-12-16",
+  "remainingFoundationEntries": 13593,
+  "matchedConceptEntries": 4545
 }
