@@ -57,3 +57,14 @@ Added 20 mathematics and 12 physics concept lessons, bringing the rule total to 
 The exact audit is 4,545 matched-concept entries and 13,593 remaining foundation entries. Matching is not independent certification of a full textbook lesson. This batch does not complete the user's entire remaining-topic authoring request. No foundation entries were marked complete simply to eliminate gaps. Prescribed-text details have not been fabricated.
 
 Whole-catalogue checks and six-curriculum browser checks passed locally, including parsing each new diagram, reader parity and mobile scrolling. The original PDF mappings, practice solutions and worksheet answers are preserved.
+
+
+## Chemistry authoring batch
+
+Added 14 original focused chemistry lessons and nine local visual models. The new material covers ionic/covalent bonding, shapes, hybrid orbitals, equilibrium, buffers, redox, solubility, rate laws, Gibbs energy, concentration, composition, hydrocarbons and isomers. Worked numerical values are independently constructed examples, not publisher exercise keys. Bonding/solution/kinetic/thermodynamic reference links point to the relevant OpenStax Chemistry 2e sections; the notes do not present OpenStax as a prescribed coursebook for the curricula.
+
+Models explicitly distinguish ionic arrays from molecules, shape sketches from full Lewis structures, equilibrium rates from amounts, and hypothetical solubility values from measurements of a named chemical. Rate-law axes use stated relative values. No laboratory procedures or full textbook PDFs were added.
+
+The audit now has 4,679 matched-concept entries and 13,459 foundation-only entries. The full requested remaining-topic library is still unfinished. Matching is a content-routing measure, not an independent guarantee of comprehensive academic coverage. Generic notes were not relabelled as complete lessons.
+
+The new molecular-structure match is checked explicitly to distinguish it from mole calculations. Low-grade buffer topics remain outside the senior lesson's readiness gate. Every catalogue topic and all new SVGs passed the local catalogue/browser tests. A final live test separately verifies the new chemistry pack is loaded.

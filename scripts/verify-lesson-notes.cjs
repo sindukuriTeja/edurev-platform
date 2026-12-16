@@ -18,7 +18,7 @@ for(const [board,grades]of Object.entries(classes)){
 }
 function fixture(domain,grade,topic){const key='notes_test';syllabus[key]={domain,grade,slug:domain};const n=c.LessonNotes.build(topic,{title:topic,topics:[topic],no:1},key);delete syllabus[key];return n;}
 assert.match(fixture('math',6,'Fractions').text,/3\/4/);assert.match(fixture('math',11,'Differentiation').text,/f′\(3\) = 6/);assert.equal(fixture('math',2,'Differentiation').matched,false);assert.match(fixture('chemistry',9,'Atomic structure').text,/proton/);assert.equal(fixture('english',7,'A literary story').matched,false);assert.match(fixture('english',7,'A literary story').text,/do not turn a title or an invented event into evidence/);
-assert.equal(c.LessonDetails.resolve('Molecular structure',{}, {},'chemistry',11),null);
+assert.equal(c.LessonDetails.resolve('Molecular structure',{}, {},'chemistry',11).title,'Electron domains help predict simple molecular shapes');
 assert.equal(c.LessonDetails.resolve('The Past',{}, {},'english',8),null);
 assert.equal(c.LessonDetails.resolve('Speed of light',{}, {},'physics',10),null);
 assert.equal(c.LessonDetails.resolve('Time and work',{}, {},'math',8),null);
@@ -38,3 +38,5 @@ const ellipse=fixture('math',11,'Ellipse');assert.ok(ellipse.matched);assert.mat
 assert.equal(fixture('math',4,'Ellipse').matched,false);
 assert.match(fixture('physics',10,'Specific heat capacity').text,/21,000 J/);
 assert.match(fixture('math',10,'Nature of roots').text,/D=0/);
+
+assert.match(fixture('chemistry',11,'Rate laws').text,/nine times/);assert.match(fixture('chemistry',10,'Ionic bonding').text,/CaCl₂/);assert.equal(fixture('chemistry',3,'Buffer solutions').matched,false);
