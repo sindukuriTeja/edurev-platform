@@ -1446,6 +1446,42 @@ window.OLYMPIAD_READING_BOOKS={
           "bookSection": "Diophantine equations"
         }
       ]
+    },
+    {
+      "id": "chem-experimental",
+      "title": "Experimental Problems in Chemistry (2003–2007)",
+      "author": "Savita Ladage, Swapna Narvekar and Indrani Sen",
+      "url": "https://chem.hbcse.tifr.res.in/wp-content/uploads/2019/05/Experimental-problems-in-Chemistry-2003-2007.pdf",
+      "sourcePage": "https://chem.hbcse.tifr.res.in/resources-by-hbcse/",
+      "edition": "Second edition · 2012",
+      "kind": "problem-book",
+      "embedded": true,
+      "pages": 111,
+      "sha256": "ff7f7ba4280e8013d6cb099ad23b7d38a6df203e60293006a2f917975c783834",
+      "coverageNote": "Complete HBCSE laboratory problem book, 111 PDF pages. Advanced OCSC experimental extension for supervised laboratory study, not a complete NSEC theory textbook. The kinetics task studies reaction rate and concentration and includes second-order analysis beyond NSEC’s zero/first-order integrated-rate scope. Hosted directly by HBCSE Chemistry Education; not copied here.",
+      "mappings": [
+        {
+          "subjectKey": "olympiad_nsec_10",
+          "chapterTitle": "Chemical Kinetics",
+          "topicTitle": "Rate of a reaction (Average and instantaneous), factors affecting rate of reaction: concentration, temperature, catalyst",
+          "page": 58,
+          "bookSection": "Kinetics: reaction rate and concentration (advanced laboratory extension)"
+        },
+        {
+          "subjectKey": "olympiad_nsec_11",
+          "chapterTitle": "Chemical Kinetics",
+          "topicTitle": "Rate of a reaction (Average and instantaneous), factors affecting rate of reaction: concentration, temperature, catalyst",
+          "page": 58,
+          "bookSection": "Kinetics: reaction rate and concentration (advanced laboratory extension)"
+        },
+        {
+          "subjectKey": "olympiad_nsec_12",
+          "chapterTitle": "Chemical Kinetics",
+          "topicTitle": "Rate of a reaction (Average and instantaneous), factors affecting rate of reaction: concentration, temperature, catalyst",
+          "page": 58,
+          "bookSection": "Kinetics: reaction rate and concentration (advanced laboratory extension)"
+        }
+      ]
     }
   ],
   "sources": {
