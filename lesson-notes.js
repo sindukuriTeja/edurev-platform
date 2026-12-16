@@ -95,11 +95,11 @@
  function build(topic,ch,key,index=0,resource){
   const original=typeof fullSyllabus!=='undefined'?fullSyllabus[key]||{}:{},grade=gradeFor(original,key),course={...original,grade},domain=infer(course,key,ch);
   const compatible=domain==='science'?['science','biology','physics','chemistry']:domain==='biology'?['biology','science']:[domain];
-  const direct=concepts.find(x=>compatible.includes(x.domain)&&(!grade||grade>=x.min)&&x.pattern.test(topic));
+  const direct=window.LessonDetails?.resolve(topic,ch,course,domain,grade)||concepts.find(x=>compatible.includes(x.domain)&&(!grade||grade>=x.min)&&x.pattern.test(topic));
   const p=direct||foundations[domain]||foundations.research;
   const early=grade>0&&grade<=3;
   const title=String(topic),vocabulary=p.terms;
-  let examples=[p.example];
+  let examples=[p.example,[p.question,p.answer]];
   // Use an existing matched exercise as a second supporting example, retaining its provenance.
   let pairs=[];
   if(course.board==='ib'&&window.IbResources){const pack=IbResources.choose(course,ch,title);pairs=pack.items.map(x=>[x.q,x.answer+' '+x.explanation]);}
@@ -107,12 +107,16 @@
   else if(course.board&&window.CisceResources?.choose){const pack=CisceResources.choose({...course,slug:course.slug||domain},title,ch);if(pack?.pairs)pairs=pack.pairs.map(x=>[x.q,x.a]);}
   else if(resource?.practiceQuestions?.questions&&resource?.practiceSolutions?.solutions)pairs=resource.practiceQuestions.questions.map((q,i)=>[q,resource.practiceSolutions.solutions[i]]);
   const second=pairs.find(x=>x[0]&&x[1]&&x[0]!==examples[0][0]&&!/refer.*textbook|we get the required|derived|which book|which chapter|undefined|concept [AB12]|explained above/i.test(x.join(' ')));
-  if(second)examples.push(second);
+  if(second){const words=title.toLowerCase().match(/[a-z]{4,}/g)||[];if(!direct||words.some(w=>second.join(' ').toLowerCase().includes(w)))examples.push(second);}
   const objectives=early?['Explain one new idea using your own words.','Show an example with objects, a drawing or a short sentence.','Tell someone how you checked your work.']:['Explain the key idea and use its vocabulary accurately.','Apply a method to an example and explain each decision.','Identify a limitation or common mistake and check your response.'];
   const recap=[{q:p.question,a:p.answer},{q:'How can you check your understanding of this lesson?',a:early?'Explain the idea to someone, show an example and check it together. If something is unclear, ask a question.':'Close the notes, explain the central idea, work through an example independently and compare your reasoning with the explanation. Identify the exact step that needs further work.'}];
   const scope=direct?'Topic explanation':'Supporting subject foundations';
   const text=`**Extended lesson notes**\n\n**Learning goals**\n${objectives.map(x=>'• '+x).join('\n')}\n\n**${scope}: ${p.title}**\n${!direct?'These foundations support study of the selected unit. They do not replace a text-specific explanation or the complete course requirements.\n\n':''}${p.explanation}\n\n**Key vocabulary**\n${vocabulary.map(x=>'• '+x).join('\n')}\n\n**Worked examples and reasoning**\n${examples.map((x,i)=>`**Example ${i+1}**\n${x[0]}\n${x[1]}`).join('\n\n')}\n\n**Common mistake and how to avoid it**\n${p.mistake}\n\n**Apply your learning**\n${early?'Draw, sort, act out or describe one example. Explain which feature helped you decide.':'Choose a new example from the selected topic. State the relevant idea, apply the method and explain the evidence or check that supports your response.'}\n\n**Quick recap**\n• ${p.title}.\n• ${vocabulary[0]}\n• ${p.mistake}\n\n**Check your understanding**\n${recap.map((x,i)=>`${i+1}. ${x.q}`).join('\n')}\n\n**Answers and explanations**\n${recap.map((x,i)=>`${i+1}. ${x.a}`).join('\n\n')}\n\n**Study next**\n${ch.topics.length>1?'Connect this lesson with another topic in the same unit: '+String(typeof ch.topics[(index+1)%ch.topics.length]==='string'?ch.topics[(index+1)%ch.topics.length]:ch.topics[(index+1)%ch.topics.length]?.topic||ch.title)+'.':'Revisit the unit’s explanation, then try its practice questions without looking at the worked answers.'}\nThese are original supplementary notes. Published textbooks and official programme requirements retain their separate status.`;
-  return {text,title:p.title,scope,domain,matched:!!direct,objectives,vocabulary,examples,recap};
+  const walkthrough=p.steps||[p.example[0],p.example[1],p.mistake];
+  const method=`**Guided reasoning**\n${walkthrough.map((step,i)=>`${i+1}. ${step}`).join('\n\n')}\n\n**Explain the model**\nState what each label represents. Identify which relationships the model includes, then identify something it leaves out. Use a worked example to check the labels rather than treating the drawing as proof.\n\n**Unit connection**\nYou are studying “${title}” within “${ch.title}”. ${direct?'The explanation above addresses a matched topic concept.':'The explanation above develops supporting foundations; it does not claim to cover the full selected topic.'} Compare its vocabulary with the other topics in this unit and write one precise question about a connection that still needs explaining.`;
+  const notes={text:text+'\n\n'+method,title:p.title,scope,domain,matched:!!direct,detailed:!!p.steps,diagram:p.diagram,walkthrough,objectives,vocabulary,examples,recap};
+  if(window.LessonDiagrams)notes.diagramHTML=LessonDiagrams.render(notes,title);
+  return notes;
  }
  function enhance(resource,topic,ch,key,index){
   if(!resource?.textbook||resource.lessonNotes)return resource;

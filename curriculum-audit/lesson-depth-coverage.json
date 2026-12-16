@@ -1,0 +1,51 @@
+{
+  "result": "PASS",
+  "boards": {
+    "cbse": {
+      "courses": 235,
+      "topics": 2839,
+      "matchedConcepts": 323,
+      "detailedWalkthroughs": 137,
+      "foundationGuides": 2516
+    },
+    "icse": {
+      "courses": 204,
+      "topics": 5461,
+      "matchedConcepts": 707,
+      "detailedWalkthroughs": 314,
+      "foundationGuides": 4754
+    },
+    "state": {
+      "courses": 50,
+      "topics": 1012,
+      "matchedConcepts": 250,
+      "detailedWalkthroughs": 82,
+      "foundationGuides": 762
+    },
+    "olympiad": {
+      "courses": 106,
+      "topics": 3993,
+      "matchedConcepts": 895,
+      "detailedWalkthroughs": 392,
+      "foundationGuides": 3098
+    },
+    "ib": {
+      "courses": 110,
+      "topics": 1325,
+      "matchedConcepts": 117,
+      "detailedWalkthroughs": 33,
+      "foundationGuides": 1208
+    },
+    "igcse": {
+      "courses": 138,
+      "topics": 3510,
+      "matchedConcepts": 586,
+      "detailedWalkthroughs": 270,
+      "foundationGuides": 2924
+    }
+  },
+  "subjectFoundations": 30,
+  "topicExplanations": 56,
+  "checks": "Every catalogue topic has expanded notes, examples, vocabulary, recap answers; age gates, no invented literary events, idempotence and unchanged PDFs/exercises",
+  "reviewedOn": "2026-12-16"
+}

@@ -252,7 +252,7 @@ function generateTopicResourceHTML(key, chapter, ti, topicStr, topicIndex, board
     if(board==='olympiad')return TopicWorkspace.render({key,chapter,ti,topic:topicStr,board,resources:OlympiadResources.sections(key,chapter,ti,topicStr)});
     const resources = generateTopicResources(topicStr, chapter, key, topicIndex);
     const resList = [
-        { icon: '📚', title: 'Textbook', type: 'text', content: resources.textbook.content, pdfUrl: resources.textbook.pdfUrl || null, source: PdfViewer.resolve({subjectKey: key, chNo: chapter.no, ti, pdfUrl: resources.textbook.pdfUrl}), cls: 'res-textbook' },
+        { icon: '📚', title: 'Textbook', type: 'text', content: resources.textbook.content, diagramHTML: resources.lessonNotes?.diagramHTML||'', pdfUrl: resources.textbook.pdfUrl || null, source: PdfViewer.resolve({subjectKey: key, chNo: chapter.no, ti, pdfUrl: resources.textbook.pdfUrl}), cls: 'res-textbook' },
         { icon: '✍️', title: 'Practice Questions', type: 'list', items: resources.practiceQuestions.questions, cls: 'res-practice' },
         { icon: '✅', title: 'Practice Question Solutions', type: 'list', items: resources.practiceSolutions.solutions, questions: resources.practiceQuestions.questions, answerLabel: resources.practiceSolutions.answerLabel, cls: 'res-sol' },
         { icon: '📝', title: 'Worksheets', type: 'list', items: resources.worksheet.questions, cls: 'res-worksheet' },
@@ -355,7 +355,7 @@ function renderResourceSection(r) {
             return `
                 <div class="resource-section ${r.cls}">
                     <h5 class="res-title">${r.icon} ${r.title}</h5>
-                    <div class="res-content">${TopicWorkspace.format(r.content)}</div>
+                    ${r.diagramHTML||''}<div class="res-content">${TopicWorkspace.format(r.content)}</div>
                     ${pdfBtn}
                 </div>
             `;
