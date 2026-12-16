@@ -732,7 +732,8 @@ const data={
           "topics": [
             "School choice from the 2028 prescribed prose list",
             "Character, setting and narrative perspective",
-            "Themes, language and essay responses"
+            "Themes, language and essay responses",
+            "Jane Austen · Pride and Prejudice (prescribed 2028 option)"
           ],
           "no": 2,
           "pdfUnavailable": true,
@@ -743,7 +744,8 @@ const data={
           "topics": [
             "School choice from the 2028 prescribed drama list",
             "Dialogue, dramatic action and stage effects",
-            "Unseen poetry and prose responses"
+            "Unseen poetry and prose responses",
+            "William Shakespeare · The Tempest (prescribed 2028 option)"
           ],
           "no": 3,
           "pdfUnavailable": true,

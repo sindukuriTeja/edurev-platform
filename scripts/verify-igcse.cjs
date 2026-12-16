@@ -19,7 +19,7 @@ for(const grade of classes){
   const titles=new Set();
   for(const [i,ch]of course.chapters.entries()){
    units++;assert.equal(ch.no,i+1);assert.ok(!titles.has(ch.title),course.subjectCode+' duplicate '+ch.title);titles.add(ch.title);
-   assert.ok(ch.topics.length);assert.equal(c.TextbookReader.bookFile(course.key,ch),null,'Do not substitute NCERT or a syllabus as an IGCSE textbook');
+   assert.ok(ch.topics.length);const pdf=c.TextbookReader.bookFile(course.key,ch);if(pdf)assert.doesNotMatch(pdf.file,/ncert|syllabus\.pdf/i,'Do not substitute NCERT or a syllabus as an IGCSE textbook');
    for(const [ti,t]of ch.topics.entries()){
     topics++;assert.ok(t.trim());assert.doesNotMatch(t,/Notes and examples|Extended content only|[\u0000-\u0008\u000e-\u001f]/);
     const r=c.generateTopicResources(t,ch,course.key,ti);assert.match(r.textbook.content,/Cambridge IGCSE/);assert.doesNotMatch(r.textbook.content,/CBSE|NCERT|CISCE|undefined/);

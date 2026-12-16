@@ -13,6 +13,12 @@ for(const m of html.matchAll(/<(?:script|img|iframe)\b[^>]*\bsrc="([^"]+)"/g))ad
 for(const m of html.matchAll(/<link\b[^>]*\bhref="([^"]+)"/g))add(m[1]);
 for(const file of files)if(file.endsWith('.css'))for(const m of fs.readFileSync(path.join(root,file),'utf8').matchAll(/url\(\s*['"]?([^)'"\s]+)['"]?\s*\)/g))if(!/^(?:https?:|data:)/.test(m[1]))add(path.join(path.dirname(file),m[1]));
 const c={window:{}};vm.createContext(c);for(const name of ['syllabus.js','syllabus-full.js','cisce-curriculum.js','textbook-library.js','cisce-textbook-manifest.js','cisce-textbook-loader.js'])vm.runInContext(fs.readFileSync(path.join(root,name),'utf8'),c,{filename:name});
+vm.runInContext(fs.readFileSync(path.join(root,'igcse-textbook-pdfs.js'),'utf8'),c);
+for(const book of c.window.IGCSE_TEXTBOOK_PDFS.books)if(book.kind==='full-text'){
+    const raw=fs.readFileSync(path.join(root,book.file));
+    if(require('crypto').createHash('sha256').update(raw).digest('hex')!==book.sha256)throw Error('IGCSE textbook hash mismatch');
+    add(book.file);
+}
 for(const book of Object.values(c.window.TEXTBOOK_LIBRARY))for(const chapter of Object.values(book.chapters))add(chapter.file);
 for(const book of c.window.CISCE_TEXTBOOK_MANIFEST.books){const file=fs.readFileSync(path.join(root,book.file));if(file.subarray(0,5).toString()!=='%PDF-'||!file.subarray(-2048).includes(Buffer.from('%%EOF'))||require('crypto').createHash('sha256').update(file).digest('hex')!==book.sha256)throw Error('Published textbook failed PDF/hash verification: '+book.file);}
 let bytes=0;

@@ -14,6 +14,7 @@
         const file=entry&&entry.chapters&&entry.chapters[chapter.no];
         if(file&&file.title.trim().toLowerCase()===chapter.title.trim().toLowerCase())return file;
         const publisher=window.PublisherPdfs?.resolve(key,chapter,topicIndex);if(publisher)return publisher;
+        const igcse=window.IgcseTextbookPdfs?.resolve(key,chapter,topicIndex);if(igcse)return igcse;
         const hosted=window.TextbookService?.resolve(key,chapter);if(hosted)return hosted;
         if(subject?.academicYear==='2026–27'&&!chapter.pdfUnavailable&&chapter.bookCode&&chapter.pdfIndex&&!isStaticHost()&&/^https?:$/.test(window.location.protocol))return {file:'api/ncert-pdf?file='+chapter.bookCode+String(chapter.pdfIndex).padStart(2,'0')+'.pdf',remote:true,edition:chapter.bookTitle+' · '+subject.academicYear};
         return null;
@@ -90,6 +91,8 @@
         el('textbookReaderMessage').textContent=published?.publisherHosted&&!imported?`Publisher sample PDF · ${published.bookTitle} · ${published.publisher}. ${published.coverageNote} ${published.edition}.`:imported?`Reading your selected PDF: ${imported.name}${imported.scope==='book'?' (whole book)':''}. It stays in this browser session.`:`Original ${published.scope==='full-text'?'full-text':published.scope==='book'?'textbook':'chapter'} PDF · ${published.bookTitle?published.bookTitle+' · ':''}${published.edition}. ${published.remote?"Loaded from NCERT into this website’s reader.":"This file is bundled with the website."}`;
     }
     function render(preferOriginal=false) {
+        el('textbookReader').classList.remove('reader-show-contents');
+        el('textbookContentsToggle')?.setAttribute('aria-expanded','false');
         const subject=getSubject(current.key),chapter=subject.chapters[current.ci];
         current.ti=Math.min(Math.max(0,current.ti),chapter.topics.length-1);
         el('pdfViewerTitle').textContent=`${subject.title} · ${chapter.title}`;
@@ -205,6 +208,10 @@
             if(openButton){open(openButton.dataset.readerSubject,openButton.dataset.readerChapterNo,openButton.dataset.readerTopicIndex,openButton.dataset.readerReferenceNote||'');return;}
             const topicButton=event.target.closest('[data-reader-chapter][data-reader-topic]');
             if(topicButton&&current){const preferOriginal=!el('textbookOriginal').hidden;current.ci=Number(topicButton.dataset.readerChapter);current.ti=Number(topicButton.dataset.readerTopic);render(preferOriginal);}
+        });
+        el('textbookContentsToggle')?.addEventListener('click',()=>{
+            const open=el('textbookReader').classList.toggle('reader-show-contents');
+            el('textbookContentsToggle').setAttribute('aria-expanded',String(open));
         });
         el('textbookNotesTab').addEventListener('click',showNotes);
         el('textbookPdfTab').addEventListener('click',showOriginal);

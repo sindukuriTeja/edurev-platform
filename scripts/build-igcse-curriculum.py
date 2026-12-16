@@ -68,6 +68,11 @@ for x in data:
   for cc in chapters:
    if not cc['topics']:cc['topics']=skills.get(cc['title'],[cc['title']])
  if not chapters:raise ValueError('No chapters for '+code)
+ # Prescribed 2028 options with verified complete historical PDFs.
+ if code=='0475':
+  for cc in chapters:
+   if cc['title']=='Prose':cc['topics'].append('Jane Austen · Pride and Prejudice (prescribed 2028 option)')
+   if cc['title']=='Drama and unseen texts':cc['topics'].append('William Shakespeare · The Tempest (prescribed 2028 option)')
  # Remove loose table section labels already represented by their detailed units.
  if code=='0493':chapters=[ch('Paper 1: '+t)for t in ['Major themes of the Qur’an','The history and importance of the Qur’an','The life and importance of the Prophet Muhammad (pbuh)','The first Islamic community']]+[ch('Paper 2: '+t)for t in ['Major teachings in the Hadiths of the Prophet','The history and importance of the Hadiths','The Rightly Guided Caliphs and their importance as leaders','The Articles of Faith and the Pillars of Islam']]
  if code=='0470':

@@ -8,7 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="activity-practice.css?v=7">
     <link rel="stylesheet" href="pdf-viewer.css?v=1">
-    <link rel="stylesheet" href="textbook-reader.css?v=2">
+    <link rel="stylesheet" href="textbook-reader.css?v=20261216-igcse-pdf">
     <link rel="stylesheet" href="class-explorer.css?v=1">
     <link rel="stylesheet" href="class-page.css?v=1">
     <link rel="stylesheet" href="topic-workspace.css?v=1">
@@ -585,11 +585,12 @@
                     <div id="textbookFolderControls" class="textbook-folder-controls"><label class="reader-import-label">Open textbook folder<input id="textbookFolderInput" type="file" accept="application/pdf,.pdf" webkitdirectory multiple></label><p id="textbookFolderStatus" role="status" aria-live="polite">Connect your PDF folder once to read matching textbooks here. Your files are not uploaded.</p></div>
                     <div id="textbookReferenceNotice" class="textbook-reader-message" hidden></div>
                     <div id="textbookReaderMessage" class="textbook-reader-message" role="status" aria-live="polite"></div>
+                    <button type="button" id="textbookContentsToggle" class="textbook-contents-toggle" aria-expanded="false" aria-controls="textbookContents">Chapters and topics ▾</button>
                     <div class="textbook-reader-layout">
                         <nav id="textbookContents" class="textbook-contents" aria-label="Chapters and topics"></nav>
                         <div id="textbookReadingPane" class="textbook-reading-pane">
                             <article id="textbookLesson" class="textbook-lesson"></article>
-                            <div id="textbookOriginal" class="textbook-original" hidden><iframe id="textbookOriginalFrame" src="about:blank" title="Locally hosted original textbook PDF"></iframe></div>
+                            <div id="textbookOriginal" class="textbook-original" hidden><iframe id="textbookOriginalFrame" src="about:blank" title="Original textbook PDF reader"></iframe></div>
                         </div>
                     </div>
                     <div class="textbook-navigation"><button id="textbookPrevious" type="button">← Previous</button><span id="textbookReaderPosition"></span><button id="textbookNext" type="button">Next →</button></div>
@@ -611,7 +612,7 @@
     <script src="physical-education-data.js?v=1"></script>
     <script src="physical-education.js?v=1"></script>
     <script src="cisce-curriculum.js?v=1"></script>
-    <script src="igcse-curriculum.js?v=1"></script>
+    <script src="igcse-curriculum.js?v=20261216-igcse-pdf"></script>
     <script src="textbook-pdfs.js"></script>
     <script src="inline-solutions.js?v=1"></script>
     <script src="cbse-resources.js?v=3"></script>
@@ -628,12 +629,14 @@
     <script src="cisce-textbook-loader.js?v=2"></script>
     <script src="cisce-publisher-pdfs.js?v=1"></script>
     <script src="cisce-publisher-pdf-runtime.js?v=1"></script>
+    <script src="igcse-textbook-pdfs.js?v=1"></script>
+    <script src="igcse-textbook-runtime.js?v=1"></script>
     <script src="textbook-service.js?v=5"></script>
-    <script src="textbook-reader.js?v=10"></script>
+    <script src="textbook-reader.js?v=20261216-igcse-pdf"></script>
     <script src="pdf-viewer.js?v=2"></script>
     <script src="class-explorer.js?v=3"></script>
     <script src="topic-workspace.js?v=1"></script>
-    <script src="script.js?v=14"></script>
+    <script src="script.js?v=20261216-igcse-pdf"></script>
     <script src="class-page.js?v=4"></script>
 </body>
 </html>

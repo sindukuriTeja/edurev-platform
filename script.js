@@ -49,12 +49,12 @@ function renderClassPage(classInfo, board) {
 
 
 function topicPdfBadge(key,chapter,ti){
-    if(fullSyllabus[key]?.board!=='icse'||typeof TextbookReader==='undefined')return '';
+    if(!['icse','igcse'].includes(fullSyllabus[key]?.board)||typeof TextbookReader==='undefined')return '';
     const file=TextbookReader.bookFile(key,chapter,ti);
     return file?`<small class="topic-pdf-label">${file.scope==='sample'?'PDF sample':'Full-text PDF'}</small>`:'';
 }
 function textbookPdfCoverage(subject){
-    if(subject.board!=='icse'||typeof TextbookReader==='undefined')return '';
+    if(!['icse','igcse'].includes(subject.board)||typeof TextbookReader==='undefined')return '';
     let linked=0,total=0;
     for(const chapter of subject.chapters)for(const [ti,topic]of chapter.topics.entries()){total++;if(TextbookReader.bookFile(subject.key,chapter,ti))linked++;}
     return `<p class="textbook-coverage-note">${linked?`${linked} of ${total} topics have verified PDF links. Public sample pages are labelled separately from complete texts.`:'No verified public textbook PDF has been found for this course yet.'}</p>`;
