@@ -35,3 +35,5 @@ curriculum-audit/igcse/catalogue.json
 curriculum-audit/olympiad/sources/
 curriculum-audit/olympiad/*-extraction.json
 curriculum-audit/olympiad/catalogue.json
+
+curriculum-audit/olympiad/books-research.json

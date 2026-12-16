@@ -49,3 +49,20 @@ Research HTML is kept in ignored `sources/`. `fetch-sof.py`, `fetch-national.py`
 - `node scripts/verify-olympiad-browser.cjs`: real Chromium navigation, filters, Hindi, Commerce, quiz scoring/reset, keyboard tabs, mobile overflow and in-site official PDF viewer.
 - `python scripts/verify-olympiad-links.py`: checks HTTP responses and PDF signatures for every unique linked paper/key; saves `paper-link-verification.json`.
 - Existing CBSE, CISCE and IGCSE regression checks retain their board-specific assertions. The CISCE isolation check no longer asserts that the intentionally replaced Olympiad catalogue is unchanged; Olympiad coverage now has its own exhaustive check.
+
+
+## Complete-book reading update
+
+Four complete publications are recorded in `olympiad-textbook-pdfs.js`, with book types clearly distinguished. No samples or syllabus PDFs are counted as textbooks.
+
+- Antti Laaksonen, *Competitive Programmer’s Handbook*, draft 3 July 2018, 296 PDF pages. IARCS recommends the author’s free book at https://cses.fi/book/. All 13 IARCS Basic Topics have reviewed PDF sections, shared across the 12 eligible school-grade selections (156 topic links). The PDF remains at https://cses.fi/book/book.pdf; no redistribution licence is assumed.
+- Ioana A. Zelko (compiler/editor), *IOAA Problem Book 2007–2026*, 982 PDF pages, publicly offered by IOAA at https://ioaastrophysics.org/resources/problems-from-past-ioaa. Five elementary-astronomy topics in each NSEA course have reviewed chapter links (15 topic links). This is a problem collection with available official solutions, not an NSEA theory textbook. Some original official solutions are unavailable, as the compiler explains. The complete PDF remains on IOAA’s CDN.
+- HBCSE’s full *INPhO Theory Problems and Solutions 2006–2009* (98 PDF pages) and *INBO Theory Papers 2005–2007* (95 PDF pages) are official external sources for their corresponding senior competitions. Both responded with `X-Frame-Options: SAMEORIGIN` and contain all-rights-reserved notices. The site does not proxy, rehost or embed them. Their cards explain the limitation and link to HBCSE. The Biology book contains papers, not worked solutions.
+
+The Chemistry download offered on the HBCSE book page is an OCSC sample-experiment collection, not the advertised complete textbook. It was inspected and is **not** counted or presented as a full textbook.
+
+All 74 SOF class-course book-recommendation pages were checked. Their exact organiser URLs and HTTP results are in `book-source-links.json`; paid recommendations are not implied to be free PDFs. MTG’s eBook FAQ requires purchase and its terms do not provide public redistribution permission. No MTG/Paid SOF book is supplied. Buying a personal copy is not treated as a public website licence.
+
+The book panel appears under Concept Explanations while preserving the twelve tabs. Unmatched topics explicitly say no verified embeddable full book is matched. A private-file reader option works without uploading the user’s PDF. Other boards retain their existing reader behaviour.
+
+`node scripts/verify-olympiad-books.cjs` validates every topic’s mapped/unmapped state, all 171 links, source hashes, page bounds, blocked-host handling, class-specific source links and metadata rejection. `node scripts/verify-olympiad-book-browser.cjs` checks actual source-hosted PDF responses, exact page jumps, attribution, unavailable-book states and mobile reader size. Research PDFs, extracted text and screenshots remain ignored; none are copied into the public deployment.

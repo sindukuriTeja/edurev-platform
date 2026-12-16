@@ -49,11 +49,12 @@ function renderClassPage(classInfo, board) {
 
 
 function topicPdfBadge(key,chapter,ti){
-    if(!['icse','igcse'].includes(fullSyllabus[key]?.board)||typeof TextbookReader==='undefined')return '';
+    if(!['icse','igcse','olympiad'].includes(fullSyllabus[key]?.board)||typeof TextbookReader==='undefined')return '';
     const file=TextbookReader.bookFile(key,chapter,ti);
     return file?`<small class="topic-pdf-label">${file.scope==='sample'?'PDF sample':'Full-text PDF'}</small>`:'';
 }
 function textbookPdfCoverage(subject){
+    if(subject.board==='olympiad'){const n=OlympiadTextbookPdfs.coverage(subject.key);return `<p class="textbook-coverage-note">${n.linked?`${n.linked} of ${n.total} topics have reviewed full-book PDF sections available in this website.`:'No embeddable full-book PDF is matched to this course.'} Open Concept Explanations for book sources, availability and reading options.</p>`;}
     if(!['icse','igcse'].includes(subject.board)||typeof TextbookReader==='undefined')return '';
     let linked=0,total=0;
     for(const chapter of subject.chapters)for(const [ti,topic]of chapter.topics.entries()){total++;if(TextbookReader.bookFile(subject.key,chapter,ti))linked++;}
@@ -62,7 +63,7 @@ function textbookPdfCoverage(subject){
 
 function curriculumSummary(subject) {
     if(!subject.academicYear)return '';
-    if(subject.board==='olympiad')return `<aside class="curriculum-note"><strong>${TopicWorkspace.inline(subject.name)} · ${subject.academicYear}</strong><p>${TopicWorkspace.inline(subject.coverageNote)}</p><p><strong>Eligibility:</strong> ${TopicWorkspace.inline(subject.eligibility)}</p><div class="curriculum-links"><a href="${subject.syllabusUrl}" target="_blank" rel="noopener noreferrer">Official syllabus ↗</a><a href="${subject.eligibilityUrl||subject.syllabusUrl}" target="_blank" rel="noopener noreferrer">Organiser rules ↗</a></div></aside>`;
+    if(subject.board==='olympiad')return `<aside class="curriculum-note"><strong>${TopicWorkspace.inline(subject.name)} · ${subject.academicYear}</strong><p>${TopicWorkspace.inline(subject.coverageNote)}</p><p><strong>Eligibility:</strong> ${TopicWorkspace.inline(subject.eligibility)}</p>${textbookPdfCoverage(subject)}<div class="curriculum-links"><a href="${subject.syllabusUrl}" target="_blank" rel="noopener noreferrer">Official syllabus ↗</a><a href="${subject.eligibilityUrl||subject.syllabusUrl}" target="_blank" rel="noopener noreferrer">Organiser rules ↗</a></div></aside>`;
     const cisce=subject.board==='icse',igcse=subject.board==='igcse';
     const label=igcse?`Cambridge IGCSE ${subject.subjectCode} · Exams ${subject.examYears} · Class ${subject.grade}`:cisce?`${subject.boardLabel} · ${subject.examYear?'Examination '+subject.examYear:'Framework curriculum'} · Class ${subject.grade}`:`CBSE ${subject.academicYear} · Class ${subject.grade}`;
     const description=igcse?'Official syllabus units and topic outlines. Core / Extended options and optional units follow the linked examination syllabus. Lesson notes and worked practice are supplementary; textbook chapters vary by publisher.':cisce?'Syllabus themes, skills and prescribed reading selections. Practice and lesson notes are original supplementary material.':subject.coverage==='units'?'Curriculum learning units and course requirements. These are not published textbook chapters.':'NCERT reference book contents. Topics follow published contents; chapters without a section list open as a whole lesson.';

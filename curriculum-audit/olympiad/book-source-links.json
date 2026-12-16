@@ -1,0 +1,593 @@
+[
+  {
+    "key": "olympiad_imo_1",
+    "url": "https://sofworld.org/imo/class-1/sof-international-mathematics-olympiad-imo-books-class-1",
+    "fallback": "https://sofworld.org/sof-international-mathematics-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Mathematics Olympiad (IMO) Books Class 1"
+  },
+  {
+    "key": "olympiad_imo_2",
+    "url": "https://sofworld.org/imo/class-2/sof-international-mathematics-olympiad-imo-books-class-2",
+    "fallback": "https://sofworld.org/sof-international-mathematics-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Mathematics Olympiad (IMO) Books Class 2"
+  },
+  {
+    "key": "olympiad_imo_3",
+    "url": "https://sofworld.org/imo/class-3/sof-international-mathematics-olympiad-imo-books-class-3",
+    "fallback": "https://sofworld.org/sof-international-mathematics-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Mathematics Olympiad (IMO) Books Class 3"
+  },
+  {
+    "key": "olympiad_imo_4",
+    "url": "https://sofworld.org/imo/class-4/sof-international-mathematics-olympiad-imo-books-class-4",
+    "fallback": "https://sofworld.org/sof-international-mathematics-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Mathematics Olympiad (IMO) Books Class 4"
+  },
+  {
+    "key": "olympiad_imo_5",
+    "url": "https://sofworld.org/imo/class-5/sof-international-mathematics-olympiad-imo-books-class-5",
+    "fallback": "https://sofworld.org/sof-international-mathematics-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Mathematics Olympiad (IMO) Books Class 5"
+  },
+  {
+    "key": "olympiad_imo_6",
+    "url": "https://sofworld.org/imo/class-6/sof-international-mathematics-olympiad-imo-books-class-6",
+    "fallback": "https://sofworld.org/sof-international-mathematics-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Mathematics Olympiad (IMO) Books Class 6"
+  },
+  {
+    "key": "olympiad_imo_7",
+    "url": "https://sofworld.org/imo/class-7/sof-international-mathematics-olympiad-imo-books-class-7",
+    "fallback": "https://sofworld.org/sof-international-mathematics-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Mathematics Olympiad (IMO) Books Class 7"
+  },
+  {
+    "key": "olympiad_imo_8",
+    "url": "https://sofworld.org/imo/class-8/sof-international-mathematics-olympiad-imo-books-class-8",
+    "fallback": "https://sofworld.org/sof-international-mathematics-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Mathematics Olympiad (IMO) Books Class 8"
+  },
+  {
+    "key": "olympiad_imo_9",
+    "url": "https://sofworld.org/imo/class-9/sof-international-mathematics-olympiad-imo-books-class-9",
+    "fallback": "https://sofworld.org/sof-international-mathematics-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Mathematics Olympiad (IMO) Books Class 9"
+  },
+  {
+    "key": "olympiad_imo_10",
+    "url": "https://sofworld.org/imo/class-10/sof-international-mathematics-olympiad-imo-books-class-10",
+    "fallback": "https://sofworld.org/sof-international-mathematics-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Mathematics Olympiad (IMO) Books Class 10"
+  },
+  {
+    "key": "olympiad_imo_11",
+    "url": "https://sofworld.org/imo/class-11/sof-international-mathematics-olympiad-imo-books-class-11",
+    "fallback": "https://sofworld.org/sof-international-mathematics-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Mathematics Olympiad (IMO) Books Class 11"
+  },
+  {
+    "key": "olympiad_imo_12",
+    "url": "https://sofworld.org/imo/class-12/sof-international-mathematics-olympiad-imo-books-class-12",
+    "fallback": "https://sofworld.org/sof-international-mathematics-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Mathematics Olympiad (IMO) Books Class 12"
+  },
+  {
+    "key": "olympiad_iso_1",
+    "url": "https://sofworld.org/iso/class-1/sof-international-science-olympiad-iso-books-class-1",
+    "fallback": "https://sofworld.org/sof-international-science-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Science Olympiad (ISO) Books Class 1"
+  },
+  {
+    "key": "olympiad_iso_2",
+    "url": "https://sofworld.org/iso/class-2/sof-international-science-olympiad-iso-books-class-2",
+    "fallback": "https://sofworld.org/sof-international-science-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Science Olympiad (ISO) Books Class 2"
+  },
+  {
+    "key": "olympiad_iso_3",
+    "url": "https://sofworld.org/iso/class-3/sof-international-science-olympiad-iso-books-class-3",
+    "fallback": "https://sofworld.org/sof-international-science-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Science Olympiad (ISO) Books Class 3"
+  },
+  {
+    "key": "olympiad_iso_4",
+    "url": "https://sofworld.org/iso/class-4/sof-international-science-olympiad-iso-books-class-4",
+    "fallback": "https://sofworld.org/sof-international-science-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Science Olympiad (ISO) Books Class 4"
+  },
+  {
+    "key": "olympiad_iso_5",
+    "url": "https://sofworld.org/iso/class-5/sof-international-science-olympiad-iso-books-class-5",
+    "fallback": "https://sofworld.org/sof-international-science-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Science Olympiad (ISO) Books Class 5"
+  },
+  {
+    "key": "olympiad_iso_6",
+    "url": "https://sofworld.org/iso/class-6/sof-international-science-olympiad-iso-books-class-6",
+    "fallback": "https://sofworld.org/sof-international-science-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Science Olympiad (ISO) Books Class 6"
+  },
+  {
+    "key": "olympiad_iso_7",
+    "url": "https://sofworld.org/iso/class-7/sof-international-science-olympiad-iso-books-class-7",
+    "fallback": "https://sofworld.org/sof-international-science-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Science Olympiad (ISO) Books Class 7"
+  },
+  {
+    "key": "olympiad_iso_8",
+    "url": "https://sofworld.org/iso/class-8/sof-international-science-olympiad-iso-books-class-8",
+    "fallback": "https://sofworld.org/sof-international-science-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Science Olympiad (ISO) Books Class 8"
+  },
+  {
+    "key": "olympiad_iso_9",
+    "url": "https://sofworld.org/iso/class-9/sof-international-science-olympiad-iso-books-class-9",
+    "fallback": "https://sofworld.org/sof-international-science-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Science Olympiad (ISO) Books Class 9"
+  },
+  {
+    "key": "olympiad_iso_10",
+    "url": "https://sofworld.org/iso/class-10/sof-international-science-olympiad-iso-books-class-10",
+    "fallback": "https://sofworld.org/sof-international-science-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Science Olympiad (ISO) Books Class 10"
+  },
+  {
+    "key": "olympiad_iso_11",
+    "url": "https://sofworld.org/iso/class-11/sof-international-science-olympiad-iso-books-class-11",
+    "fallback": "https://sofworld.org/sof-international-science-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Science Olympiad (ISO) Books Class 11"
+  },
+  {
+    "key": "olympiad_iso_12",
+    "url": "https://sofworld.org/iso/class-12/sof-international-science-olympiad-iso-books-class-12",
+    "fallback": "https://sofworld.org/sof-international-science-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Science Olympiad (ISO) Books Class 12"
+  },
+  {
+    "key": "olympiad_ieo_1",
+    "url": "https://sofworld.org/ieo/class-1/books-and-additional-reference-books-class-1",
+    "fallback": "https://sofworld.org/sof-international-english-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International English Olympiad (IEO) Books Class 1"
+  },
+  {
+    "key": "olympiad_ieo_2",
+    "url": "https://sofworld.org/ieo/class-2/books-and-additional-reference-books-class-2",
+    "fallback": "https://sofworld.org/sof-international-english-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International English Olympiad (IEO) Books Class 2"
+  },
+  {
+    "key": "olympiad_ieo_3",
+    "url": "https://sofworld.org/ieo/class-3/books-and-additional-reference-books-class-3",
+    "fallback": "https://sofworld.org/sof-international-english-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International English Olympiad (IEO) Books Class 3"
+  },
+  {
+    "key": "olympiad_ieo_4",
+    "url": "https://sofworld.org/ieo/class-4/books-and-additional-reference-books-class-4",
+    "fallback": "https://sofworld.org/sof-international-english-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International English Olympiad (IEO) Books Class 4"
+  },
+  {
+    "key": "olympiad_ieo_5",
+    "url": "https://sofworld.org/ieo/class-5/books-and-additional-reference-books-class-5",
+    "fallback": "https://sofworld.org/sof-international-english-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International English Olympiad (IEO) Books Class 5"
+  },
+  {
+    "key": "olympiad_ieo_6",
+    "url": "https://sofworld.org/ieo/class-6/books-and-additional-reference-books-class-6",
+    "fallback": "https://sofworld.org/sof-international-english-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International English Olympiad (IEO) Books Class 6"
+  },
+  {
+    "key": "olympiad_ieo_7",
+    "url": "https://sofworld.org/ieo/class-7/books-and-additional-reference-books-class-7",
+    "fallback": "https://sofworld.org/sof-international-english-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International English Olympiad (IEO) Books Class 7"
+  },
+  {
+    "key": "olympiad_ieo_8",
+    "url": "https://sofworld.org/ieo/class-8/books-and-additional-reference-books-class-8",
+    "fallback": "https://sofworld.org/sof-international-english-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International English Olympiad (IEO) Books Class 8"
+  },
+  {
+    "key": "olympiad_ieo_9",
+    "url": "https://sofworld.org/ieo/class-9/books-and-additional-reference-books-class-9",
+    "fallback": "https://sofworld.org/sof-international-english-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International English Olympiad (IEO) Books Class 9"
+  },
+  {
+    "key": "olympiad_ieo_10",
+    "url": "https://sofworld.org/ieo/class-10/books-and-additional-reference-books-class-10",
+    "fallback": "https://sofworld.org/sof-international-english-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International English Olympiad (IEO) Books Class 10"
+  },
+  {
+    "key": "olympiad_ieo_11",
+    "url": "https://sofworld.org/ieo/class-11/books-and-additional-reference-books",
+    "fallback": "https://sofworld.org/sof-international-english-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International English Olympiad (IEO) Books Class 11"
+  },
+  {
+    "key": "olympiad_ieo_12",
+    "url": "https://sofworld.org/ieo/class-12/books-and-additional-reference-books",
+    "fallback": "https://sofworld.org/sof-international-english-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International English Olympiad (IEO) Books Class 12"
+  },
+  {
+    "key": "olympiad_igko_1",
+    "url": "https://sofworld.org/igko/class-1/sof-international-general-knowledge-olympiad-igko-books-class-1",
+    "fallback": "https://sofworld.org/sof-international-general-knowledge-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International General Knowledge Olympiad (IGKO) Books Class 1"
+  },
+  {
+    "key": "olympiad_igko_2",
+    "url": "https://sofworld.org/igko/class-2/sof-international-general-knowledge-olympiad-igko-books-class-2",
+    "fallback": "https://sofworld.org/sof-international-general-knowledge-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International General Knowledge Olympiad (IGKO) Books Class 2"
+  },
+  {
+    "key": "olympiad_igko_3",
+    "url": "https://sofworld.org/igko/class-3/sof-international-general-knowledge-olympiad-igko-books-class-3",
+    "fallback": "https://sofworld.org/sof-international-general-knowledge-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International General Knowledge Olympiad (IGKO) Books Class 3"
+  },
+  {
+    "key": "olympiad_igko_4",
+    "url": "https://sofworld.org/igko/class-4/sof-international-general-knowledge-olympiad-igko-books-class-4",
+    "fallback": "https://sofworld.org/sof-international-general-knowledge-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International General Knowledge Olympiad (IGKO) Books Class 4"
+  },
+  {
+    "key": "olympiad_igko_5",
+    "url": "https://sofworld.org/igko/class-5/sof-international-general-knowledge-olympiad-igko-books-class-5",
+    "fallback": "https://sofworld.org/sof-international-general-knowledge-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International General Knowledge Olympiad (IGKO) Books Class 5"
+  },
+  {
+    "key": "olympiad_igko_6",
+    "url": "https://sofworld.org/igko/class-6/sof-international-general-knowledge-olympiad-igko-books-class-6",
+    "fallback": "https://sofworld.org/sof-international-general-knowledge-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International General Knowledge Olympiad (IGKO) Books Class 6"
+  },
+  {
+    "key": "olympiad_igko_7",
+    "url": "https://sofworld.org/igko/class-7/sof-international-general-knowledge-olympiad-igko-books-class-7",
+    "fallback": "https://sofworld.org/sof-international-general-knowledge-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International General Knowledge Olympiad (IGKO) Books Class 7"
+  },
+  {
+    "key": "olympiad_igko_8",
+    "url": "https://sofworld.org/igko/class-8/sof-international-general-knowledge-olympiad-igko-books-class-8",
+    "fallback": "https://sofworld.org/sof-international-general-knowledge-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International General Knowledge Olympiad (IGKO) Books Class 8"
+  },
+  {
+    "key": "olympiad_igko_9",
+    "url": "https://sofworld.org/igko/class-9/sof-international-general-knowledge-olympiad-igko-books-class-9",
+    "fallback": "https://sofworld.org/sof-international-general-knowledge-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International General Knowledge Olympiad (IGKO) Books Class 9"
+  },
+  {
+    "key": "olympiad_igko_10",
+    "url": "https://sofworld.org/igko/class-10/sof-international-general-knowledge-olympiad-igko-books-class-10",
+    "fallback": "https://sofworld.org/sof-international-general-knowledge-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International General Knowledge Olympiad (IGKO) Books Class 10"
+  },
+  {
+    "key": "olympiad_icso_1",
+    "url": "https://sofworld.org/icso/class-1/sof-international-computer-science-olympiad-icso-books-class-1",
+    "fallback": "https://sofworld.org/icso/icso-books-and-addition-reference-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Computer Science Olympiad (ICSO) Books Class 1"
+  },
+  {
+    "key": "olympiad_icso_2",
+    "url": "https://sofworld.org/icso/class-2/sof-international-computer-science-olympiad-icso-books-class-2",
+    "fallback": "https://sofworld.org/icso/icso-books-and-addition-reference-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Computer Science Olympiad (ICSO) Books Class 2"
+  },
+  {
+    "key": "olympiad_icso_3",
+    "url": "https://sofworld.org/icso/class-3/sof-international-computer-science-olympiad-icso-books-class-3",
+    "fallback": "https://sofworld.org/icso/icso-books-and-addition-reference-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Computer Science Olympiad (ICSO) Books Class 3"
+  },
+  {
+    "key": "olympiad_icso_4",
+    "url": "https://sofworld.org/icso/class-4/sof-international-computer-science-olympiad-icso-books-class-4",
+    "fallback": "https://sofworld.org/icso/icso-books-and-addition-reference-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Computer Science Olympiad (ICSO) Books Class 4"
+  },
+  {
+    "key": "olympiad_icso_5",
+    "url": "https://sofworld.org/icso/class-5/sof-international-computer-science-olympiad-icso-books-class-5",
+    "fallback": "https://sofworld.org/icso/icso-books-and-addition-reference-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Computer Science Olympiad (ICSO) Books Class 5"
+  },
+  {
+    "key": "olympiad_icso_6",
+    "url": "https://sofworld.org/icso/class-6/sof-international-computer-science-olympiad-icso-books-class-6",
+    "fallback": "https://sofworld.org/icso/icso-books-and-addition-reference-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Computer Science Olympiad (ICSO) Books Class 6"
+  },
+  {
+    "key": "olympiad_icso_7",
+    "url": "https://sofworld.org/icso/class-7/sof-international-computer-science-olympiad-icso-books-class-7",
+    "fallback": "https://sofworld.org/icso/icso-books-and-addition-reference-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Computer Science Olympiad (ICSO) Books Class 7"
+  },
+  {
+    "key": "olympiad_icso_8",
+    "url": "https://sofworld.org/icso/class-8/sof-international-computer-science-olympiad-icso-books-class-8",
+    "fallback": "https://sofworld.org/icso/icso-books-and-addition-reference-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Computer Science Olympiad (ICSO) Books Class 8"
+  },
+  {
+    "key": "olympiad_icso_9",
+    "url": "https://sofworld.org/icso/class-9/sof-international-computer-science-olympiad-icso-books-class-9",
+    "fallback": "https://sofworld.org/icso/icso-books-and-addition-reference-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Computer Science Olympiad (ICSO) Books Class 9"
+  },
+  {
+    "key": "olympiad_icso_10",
+    "url": "https://sofworld.org/icso/class-10/sof-international-computer-science-olympiad-icso-books-class-10",
+    "fallback": "https://sofworld.org/icso/icso-books-and-addition-reference-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Computer Science Olympiad (ICSO) Books Class 10"
+  },
+  {
+    "key": "olympiad_isso_3",
+    "url": "https://sofworld.org/isso/class-3/sof-international-social-studies-olympiad-isso-books-class-3",
+    "fallback": "https://sofworld.org/sof-international-social-studies-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Social Studies Olympiad (ISSO) Books Class 3"
+  },
+  {
+    "key": "olympiad_isso_4",
+    "url": "https://sofworld.org/isso/class-4/sof-international-social-studies-olympiad-isso-books-class-4",
+    "fallback": "https://sofworld.org/sof-international-social-studies-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Social Studies Olympiad (ISSO) Books Class 4"
+  },
+  {
+    "key": "olympiad_isso_5",
+    "url": "https://sofworld.org/isso/class-5/sof-international-social-studies-olympiad-isso-books-class-5",
+    "fallback": "https://sofworld.org/sof-international-social-studies-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Social Studies Olympiad (ISSO) Books Class 5"
+  },
+  {
+    "key": "olympiad_isso_6",
+    "url": "https://sofworld.org/isso/class-6/sof-international-social-studies-olympiad-isso-books-class-6",
+    "fallback": "https://sofworld.org/sof-international-social-studies-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Social Studies Olympiad (ISSO) Books Class 6"
+  },
+  {
+    "key": "olympiad_isso_7",
+    "url": "https://sofworld.org/isso/class-7/sof-international-social-studies-olympiad-isso-books-class-7",
+    "fallback": "https://sofworld.org/sof-international-social-studies-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Social Studies Olympiad (ISSO) Books Class 7"
+  },
+  {
+    "key": "olympiad_isso_8",
+    "url": "https://sofworld.org/isso/class-8/sof-international-social-studies-olympiad-isso-books-class-8",
+    "fallback": "https://sofworld.org/sof-international-social-studies-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Social Studies Olympiad (ISSO) Books Class 8"
+  },
+  {
+    "key": "olympiad_isso_9",
+    "url": "https://sofworld.org/isso/class-9/sof-international-social-studies-olympiad-isso-books-class-9",
+    "fallback": "https://sofworld.org/sof-international-social-studies-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Social Studies Olympiad (ISSO) Books Class 9"
+  },
+  {
+    "key": "olympiad_isso_10",
+    "url": "https://sofworld.org/isso/class-10/sof-international-social-studies-olympiad-isso-books-class-10",
+    "fallback": "https://sofworld.org/sof-international-social-studies-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Social Studies Olympiad (ISSO) Books Class 10"
+  },
+  {
+    "key": "olympiad_iho_3",
+    "url": "https://sofworld.org/iho/class-3/sof-international-hindi-olympiad-iho-books-class-3",
+    "fallback": "https://sofworld.org/sof-international-hindi-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Hindi Olympiad (IHO) Books Class 3"
+  },
+  {
+    "key": "olympiad_iho_4",
+    "url": "https://sofworld.org/iho/class-4/sof-international-hindi-olympiad-iho-books-class-4",
+    "fallback": "https://sofworld.org/sof-international-hindi-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Hindi Olympiad (IHO) Books Class 4"
+  },
+  {
+    "key": "olympiad_iho_5",
+    "url": "https://sofworld.org/iho/class-5/sof-international-hindi-olympiad-iho-books-class-5",
+    "fallback": "https://sofworld.org/sof-international-hindi-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Hindi Olympiad (IHO) Books Class 5"
+  },
+  {
+    "key": "olympiad_iho_6",
+    "url": "https://sofworld.org/iho/class-6/sof-international-hindi-olympiad-iho-books-class-6",
+    "fallback": "https://sofworld.org/sof-international-hindi-olympiad-books",
+    "status": 200,
+    "classSpecific": true
+  },
+  {
+    "key": "olympiad_iho_7",
+    "url": "https://sofworld.org/iho/class-7/sof-international-hindi-olympiad-iho-books-class-7",
+    "fallback": "https://sofworld.org/sof-international-hindi-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Hindi Olympiad (IHO) Books Class 7"
+  },
+  {
+    "key": "olympiad_iho_8",
+    "url": "https://sofworld.org/iho/class-8/sof-international-hindi-olympiad-iho-books-class-8",
+    "fallback": "https://sofworld.org/sof-international-hindi-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Hindi Olympiad (IHO) Books Class 8"
+  },
+  {
+    "key": "olympiad_iho_9",
+    "url": "https://sofworld.org/iho/class-9/sof-international-hindi-olympiad-iho-books-class-9",
+    "fallback": "https://sofworld.org/sof-international-hindi-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Hindi Olympiad (IHO) Books Class 9"
+  },
+  {
+    "key": "olympiad_iho_10",
+    "url": "https://sofworld.org/iho/class-10/sof-international-hindi-olympiad-iho-books-class-10",
+    "fallback": "https://sofworld.org/sof-international-hindi-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "SOF International Hindi Olympiad (IHO) Books Class 10"
+  },
+  {
+    "key": "olympiad_ico_11",
+    "url": "https://sofworld.org/icso/class-11/books-and-additional-reference-books-class-11",
+    "fallback": "https://sofworld.org/sof-international-commerce-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "Books and Additional Reference Books Class 11"
+  },
+  {
+    "key": "olympiad_ico_12",
+    "url": "https://sofworld.org/icso/class-12/books-and-additional-reference-books-class-12",
+    "fallback": "https://sofworld.org/sof-international-commerce-olympiad-books",
+    "classSpecific": true,
+    "status": 200,
+    "pageTitle": "Books and Additional Reference Books Class 12"
+  }
+]

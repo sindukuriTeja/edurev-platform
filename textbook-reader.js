@@ -15,6 +15,7 @@
         if(file&&file.title.trim().toLowerCase()===chapter.title.trim().toLowerCase())return file;
         const publisher=window.PublisherPdfs?.resolve(key,chapter,topicIndex);if(publisher)return publisher;
         const igcse=window.IgcseTextbookPdfs?.resolve(key,chapter,topicIndex);if(igcse)return igcse;
+        const olympiad=window.OlympiadTextbookPdfs?.resolve(key,chapter,topicIndex);if(olympiad)return olympiad;
         const hosted=window.TextbookService?.resolve(key,chapter);if(hosted)return hosted;
         if(subject?.academicYear==='2026–27'&&!chapter.pdfUnavailable&&chapter.bookCode&&chapter.pdfIndex&&!isStaticHost()&&/^https?:$/.test(window.location.protocol))return {file:'api/ncert-pdf?file='+chapter.bookCode+String(chapter.pdfIndex).padStart(2,'0')+'.pdf',remote:true,edition:chapter.bookTitle+' · '+subject.academicYear};
         return null;
@@ -88,7 +89,7 @@
         el('textbookLesson').hidden=true;
         el('textbookNotesTab').setAttribute('aria-pressed','false');
         el('textbookPdfTab').setAttribute('aria-pressed','true');
-        el('textbookReaderMessage').textContent=published?.publisherHosted&&!imported?`Publisher sample PDF · ${published.bookTitle} · ${published.publisher}. ${published.coverageNote} ${published.edition}.`:imported?`Reading your selected PDF: ${imported.name}${imported.scope==='book'?' (whole book)':''}. It stays in this browser session.`:`Original ${published.scope==='full-text'?'full-text':published.scope==='book'?'textbook':'chapter'} PDF · ${published.bookTitle?published.bookTitle+' · ':''}${published.edition}. ${published.remote?"Loaded from NCERT into this website’s reader.":"This file is bundled with the website."}`;
+        el('textbookReaderMessage').textContent=published?.sourceHosted&&!imported?`Complete source-hosted book · ${published.bookTitle} · ${published.publisher} · ${published.edition}. Matched section: ${published.bookSection}, PDF page ${page}. ${published.coverageNote}`:published?.publisherHosted&&!imported?`Publisher sample PDF · ${published.bookTitle} · ${published.publisher}. ${published.coverageNote} ${published.edition}.`:imported?`Reading your selected PDF: ${imported.name}${imported.scope==='book'?' (whole book)':''}. It stays in this browser session.`:`Original ${published.scope==='full-text'?'full-text':published.scope==='book'?'textbook':'chapter'} PDF · ${published.bookTitle?published.bookTitle+' · ':''}${published.edition}. ${published.remote?"Loaded from NCERT into this website’s reader.":"This file is bundled with the website."}`;
     }
     function render(preferOriginal=false) {
         el('textbookReader').classList.remove('reader-show-contents');
