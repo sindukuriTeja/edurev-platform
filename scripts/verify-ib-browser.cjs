@@ -1,0 +1,20 @@
+const fs=require('fs'),path=require('path'),assert=require('assert/strict');
+const root=process.env.EDULEARN_ROOT||path.resolve(__dirname,'..');
+const {chromium}=require(process.env.PLAYWRIGHT_RUNTIME||'C:/Users/HP/aivorah/wt-e2e-run/node_modules/playwright-core');
+const base=process.env.EDULEARN_URL||'http://127.0.0.1:8091/';
+(async()=>{const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE||'C:/Users/HP/AppData/Local/ms-playwright/chromium-1255/chrome-win64/chrome.exe'});try{
+ const page=await browser.newPage({viewport:{width:1440,height:1050}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base+'#learn/ib/1');await page.locator('.chapter-header').first().waitFor();assert.equal(await page.locator('.subject-chip').count(),7);assert.match(await page.locator('.curriculum-note').innerText(),/PYP/);
+ await page.locator('.chapter-header').first().click();await page.locator('.topic-item:visible').first().click();assert.equal(await page.locator('.topic-resource-tab').count(),8);
+ await page.locator('.topic-resource-tab').nth(2).click();assert.ok((await page.locator('.res-sol:visible').innerText()).length>100);
+ await page.locator('.topic-resource-tab').nth(4).click();assert.ok(await page.locator('.res-wsol:visible').count());
+ await page.locator('.topic-resource-tab').nth(5).click();const answer=await page.locator('.quiz-q').first().getAttribute('data-ans');await page.locator('.quiz-q').first().locator(`[data-oi="${answer}"]`).click();assert.ok(await page.locator('.quiz-opt.correct').count());
+ await page.locator('.topic-resource-tab').nth(7).click();await page.getByRole('button',{name:'Start activity',exact:true}).click();assert.ok(await page.locator('#practiceForm').isVisible());
+ await page.goto(base+'#learn/ib/6');await page.locator('.chapter-header').first().waitFor();assert.equal(await page.locator('.subject-chip').count(),9);assert.match(await page.locator('.curriculum-note').innerText(),/MYP/);
+ await page.goto(base+'#learn/ib/11');await page.locator('#subjectGroup').waitFor();assert.equal(await page.locator('.subject-chip').count(),15);
+ await page.selectOption('#subjectGroup','cp');assert.equal(await page.locator('.subject-chip:visible').count(),6);assert.match(await page.locator('.curriculum-note').innerText(),/CP/);assert.match(page.url(),/cp_/);
+ await page.selectOption('#subjectGroup','dp');assert.equal(await page.locator('.subject-chip:visible').count(),9);assert.match(await page.locator('.curriculum-note').innerText(),/DP/);
+ const dir=path.join(root,'curriculum-audit/ib/sources');fs.mkdirSync(dir,{recursive:true});await page.screenshot({path:path.join(dir,'desktop.png')});
+ await page.setViewportSize({width:390,height:844});await page.goto(base+'#learn/ib/12');await page.locator('.chapter-header').first().waitFor();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Mobile page fits');await page.screenshot({path:path.join(dir,'mobile.png')});
+ assert.deepEqual(errors,[]);console.log(JSON.stringify({result:'PASS',base,checks:'Chromium: PYP/MYP/DP/CP, programme filters and automatic selection, eight tabs, worked solutions, quiz feedback, activity launch, mobile width and no page errors'}));
+}finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,97 @@
+{
+  "reviewedOn": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://ibo.org/programmes/primary-years-programme/how-the-pyp-works",
+      "error": "403 Client Error: Forbidden for url: https://ibo.org/programmes/primary-years-programme/how-the-pyp-works"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/career-related-programme/curriculum/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/career-related-programme/curriculum/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/career-related-programme/curriculum/career-related-studies/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/career-related-programme/curriculum/career-related-studies/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/dp-core/creativity-activity-and-service/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/diploma-programme/curriculum/dp-core/creativity-activity-and-service/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/dp-core/extended-essay/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/diploma-programme/curriculum/dp-core/extended-essay/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/dp-core/theory-of-knowledge/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/diploma-programme/curriculum/dp-core/theory-of-knowledge/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/language-acquisition/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/diploma-programme/curriculum/language-acquisition/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/mathematics/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/diploma-programme/curriculum/mathematics/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/sciences/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/diploma-programme/curriculum/sciences/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/studies-in-language-and-literature/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/diploma-programme/curriculum/studies-in-language-and-literature/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/the-arts/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/diploma-programme/curriculum/the-arts/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/middle-years-programme/curriculum/arts/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/middle-years-programme/curriculum/arts/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/middle-years-programme/curriculum/design/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/middle-years-programme/curriculum/design/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/middle-years-programme/curriculum/individuals-and-societies/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/middle-years-programme/curriculum/individuals-and-societies/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/middle-years-programme/curriculum/language-acquisition/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/middle-years-programme/curriculum/language-acquisition/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/middle-years-programme/curriculum/language-and-literature/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/middle-years-programme/curriculum/language-and-literature/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/middle-years-programme/curriculum/mathematics/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/middle-years-programme/curriculum/mathematics/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/middle-years-programme/curriculum/myp-projects/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/middle-years-programme/curriculum/myp-projects/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/middle-years-programme/curriculum/physical-and-health-education/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/middle-years-programme/curriculum/physical-and-health-education/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/middle-years-programme/curriculum/science/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/middle-years-programme/curriculum/science/"
+    },
+    {
+      "url": "https://www.ibo.org/programmes/primary-years-programme/curriculum/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/programmes/primary-years-programme/curriculum/"
+    },
+    {
+      "url": "https://www.ibo.org/university-admission/latest-curriculum-updates/cp-core-components-updates/",
+      "error": "403 Client Error: Forbidden for url: https://www.ibo.org/university-admission/latest-curriculum-updates/cp-core-components-updates/"
+    }
+  ]
+}

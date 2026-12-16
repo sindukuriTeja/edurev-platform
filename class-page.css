@@ -43,3 +43,5 @@
 @media(max-width:850px) {
     .class-page #classModalContent[data-board="igcse"] .subjects-grid { max-height: 240px; }
 }
+
+.ib-programme-label{display:block;font-size:.78rem;font-weight:600;color:#6d28d9;margin-top:5px}.ib-programme-note{border-color:#c4b5fd}.ib-programme-note p{line-height:1.7}

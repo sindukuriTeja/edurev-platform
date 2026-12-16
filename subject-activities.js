@@ -72,6 +72,7 @@
         return [...new Set((sentence.match(/[\p{L}\p{M}][\p{L}\p{M}-]*/gu)||[]).filter(word=>word.length>=4 && !stopwords.has(word.toLowerCase())))];
     }
     function build({key, chapter, topic, topicIndex = 0}) {
+        if(fullSyllabus[key]?.board==='ib')return IbResources.activity({key,chapter,topic,topicIndex});
         if(fullSyllabus[key]?.board && ['icse','igcse'].includes(fullSyllabus[key].board))return CisceResources.activity({key,chapter,topic,topicIndex});
         if(window.PhysicalEducation?.matches(key))return PhysicalEducation.activity({key,chapter,topic,topicIndex});
         const subject = typeof fullSyllabus !== 'undefined' ? fullSyllabus[key] : null;
