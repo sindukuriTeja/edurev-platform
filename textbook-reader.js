@@ -36,7 +36,7 @@
         return `<header><span class="reader-kicker">EduLearn lesson notes · ${esc(subject.title)}</span><h2>${esc(topic)}</h2><p>${chapter.bookTitle ? esc(chapter.bookTitle) + " · " : ""}${chapter.bookSection ? esc(chapter.bookSection) + " · " : ""}Chapter ${esc(chapter.bookChapterNo||chapter.no)} · ${esc(chapter.title)}</p></header>
             <p class="reader-attribution">These are the website’s supplementary lesson notes, not the original published textbook.</p>
             ${illustration}<section aria-label="Chapter concepts"><h3>Chapter concepts</h3><ul>${(chapter.concepts||[]).map(c=>`<li>${esc(c)}</li>`).join('')}</ul></section>
-            <section class="reader-explanation" aria-label="Lesson explanation">${format(resources.textbook.content)}</section>`;
+            <section class="reader-explanation" aria-label="Lesson explanation">${typeof TopicWorkspace!=='undefined'?TopicWorkspace.format(resources.textbook.content):format(resources.textbook.content)}</section>`;
     }
     function renderContents() {
         const subject=getSubject(current.key);

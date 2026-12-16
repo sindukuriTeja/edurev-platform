@@ -3,7 +3,7 @@
     'use strict';
     const names=['Textbook','Practice Questions','Practice Question Solutions','Worksheets','Worksheet Solutions','Quiz','Test','Activity'];
     const icons=['📖','✍️','✓','📝','🔑','🧠','📋','✦'];
-    const descriptions=['Read the lesson and explore its key ideas.','Build confidence, one question at a time.','Review the reasoning behind your answers.','Put your learning into practice.','Check your working and learn from each step.','Test your understanding with quick questions.','Bring together what you have learned.','Explore the topic through guided, visual activities.'];
+    const descriptions=['Study explanations, key vocabulary, worked examples and recap answers.','Build confidence, one question at a time.','Review the reasoning behind your answers.','Put your learning into practice.','Check your working and learn from each step.','Test your understanding with quick questions.','Bring together what you have learned.','Explore the topic through guided, visual activities.'];
     const esc=x=>String(x==null?'':x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     function inline(value){return esc(value).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');}
     function format(value){

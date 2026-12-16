@@ -89,5 +89,5 @@
   const course=fullSyllabus[key],p=choose(course,topic,chapter),type=SubjectActivities.category(key,course.title);
   return {type,lesson:{t:topic,c:chapter.title,co:p.note,lang:course.slug==='hindi'?'hi-IN':course.slug==='sanskrit'?'sa-IN':'en-IN',activityName:'Explore and apply · '+p.name,e:[{q:'Supporting ideas for this activity',steps:[p.note,p.pairs[0].q,p.pairs[0].a]}],p:p.pairs.slice(0,4).map((x,i)=>{const options=[x.a,p.pairs[(i+1)%p.pairs.length].a,p.pairs[(i+2)%p.pairs.length].a];const n=(i+topicIndex)%3;options.push(...options.splice(0,n));return {q:x.q,prompt:'Choose the supported answer',stage:'Apply your understanding',options,answer:x.a,explanation:x.a};})}};
  }
- window.CisceResources={build,activity};
+ window.CisceResources={build,activity,choose};
 })();

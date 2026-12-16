@@ -1125,12 +1125,17 @@ function getTemplateType(key) {
 }
 
 // ===== Main generation function =====
-function generateTopicResources(topicStr, chapter, subjectKey, topicIndex) {
+function generateBaseTopicResources(topicStr, chapter, subjectKey, topicIndex) {
   if (typeof fullSyllabus !== 'undefined' && fullSyllabus[subjectKey]?.board === 'ib') return IbResources.build(topicStr,chapter,subjectKey,topicIndex);
   if (typeof fullSyllabus !== 'undefined' && fullSyllabus[subjectKey]?.board === 'olympiad') return OlympiadResources.build(topicStr,chapter,subjectKey,topicIndex);
   if (typeof fullSyllabus !== 'undefined' && fullSyllabus[subjectKey]?.board && ['icse','igcse'].includes(fullSyllabus[subjectKey].board)) return CisceResources.build(topicStr,chapter,subjectKey,topicIndex);
   if (typeof fullSyllabus !== 'undefined' && fullSyllabus[subjectKey]?.academicYear === '2026–27') return CbseResources.build(topicStr,chapter,subjectKey,topicIndex);
   return InlineSolutions.complete(buildResources(topicStr, chapter, subjectKey, topicIndex), topicStr, chapter, subjectKey);
+}
+
+function generateTopicResources(topicStr, chapter, subjectKey, topicIndex) {
+  const resource = generateBaseTopicResources(topicStr, chapter, subjectKey, topicIndex);
+  return typeof LessonNotes !== 'undefined' ? LessonNotes.enhance(resource, topicStr, chapter, subjectKey, topicIndex) : resource;
 }
 
 // Export
